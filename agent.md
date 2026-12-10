@@ -787,3 +787,288 @@ Before implementation or public publication, the owner must approve:
 - The first ranking's evaluation period and publication date.
 
 Until these decisions are approved, treat all weights, thresholds, examples, and workflows in this section as planning proposals only. No person or company should be scored, ranked, contacted, or publicly described as a ranking candidate based solely on this planning document.
+
+## 16. Automation and human-review operating model
+
+### 16.1 Operating principle
+
+Use automation for repetitive, objective, traceable tasks; use AI to organize information and assist reviewers; retain human authority over identity, evidence credibility, professional quality, ranking decisions, disputes, and publication.
+
+The system may collect evidence, extract facts, flag inconsistencies, calculate provisional scores, and prepare reviewer recommendations. It must not independently declare a person or company verified as an SEO expert, approve a ranking, or publish an editorial ranking without human authorization.
+
+The suggested target of automating approximately 70–80% of repetitive administrative work is an initial planning target, not a measured commitment. Trust and accuracy take priority over automation coverage.
+
+Use three operating levels:
+
+1. **Automated:** deterministic checks, workflow routing, reminders, calculations, and routine data processing.
+2. **AI-assisted:** extraction, summarization, comparison, anomaly flags, and preliminary recommendations that cite the submitted evidence.
+3. **Human-approved:** credibility judgments, verification decisions, final criterion scores, eligibility, appeals, and publication.
+
+### 16.2 Profile submission and directory administration
+
+**Suitable for automation**
+- Account registration and supported sign-in flows.
+- Required-field, format, and basic consistency validation.
+- Profile completion indicators.
+- Website URL reachability, HTTPS, redirect, and basic page availability checks.
+- Social/profile link format checks.
+- Potential duplicate detection using names, domains, email addresses, and profile URLs.
+- Submission receipts, status updates, and routine reminders.
+- Change history and audit-event creation.
+
+**Requires human review**
+- Confirming whether two similar records refer to the same person or company.
+- Assessing whether a profile is relevant to the directory and meets eligibility rules.
+- Investigating impersonation, suspicious submissions, misleading claims, or unusual links.
+- Deciding whether submitted profile text and images may lawfully and appropriately be published.
+- Approving first publication and material profile changes.
+
+Automated duplicate detection must create a review flag, not merge or reject profiles conclusively. A successful website or social-link check proves availability or control only to the extent of the check; it does not prove professional competence.
+
+### 16.3 Account, ownership, and verification workflows
+
+**Suitable for automation**
+- Email verification links or one-time codes.
+- Supported OAuth authentication.
+- Claim-request intake and status tracking.
+- Secure evidence-upload intake, file-type/size checks, malware scanning where supported, and access logging.
+- Reminders for incomplete verification requests.
+- Updating workflow status after a reviewer records a decision.
+- Recording what verification method was used and when.
+
+**Requires human review**
+- Determining whether a claimant is the person named in a profile.
+- Confirming that a company representative is authorized to claim a company profile.
+- Reviewing identity or business documents under a documented, privacy-conscious policy.
+- Assessing whether a portfolio or case study belongs to the claimant and what their contribution was.
+- Resolving conflicting ownership claims and suspected impersonation.
+
+Email verification proves access to an email address. OAuth proves access to an account. Neither alone proves legal identity, business authority, ownership of every linked website, SEO expertise, or the accuracy of profile claims.
+
+Keep the following concepts separate: account authentication, profile ownership/claim, identity verification, business verification, evidence review, and ranking eligibility.
+
+### 16.4 Evidence intake and processing
+
+**Suitable for automation**
+- Accepting supported evidence formats and recording metadata.
+- Extracting dates, metrics, URLs, labels, and other relevant fields from submitted files.
+- Parsing submitted Search Console or analytics exports where the format is supported.
+- Calculating descriptive before/after changes and clearly stating the comparison periods.
+- Organizing evidence by project and ranking criterion.
+- Detecting missing fields, inconsistent dates, repeated files, and possible duplicate testimonials.
+- Preparing a checklist of claims that lack supporting material.
+- Recording evidence source, submission date, review date, and access permissions.
+
+**AI-assisted**
+- Summarizing case studies into problem, context, professional contribution, actions, results, and limitations.
+- Extracting technical issues and proposed solutions from audit samples.
+- Mapping evidence to the relevant scoring criteria.
+- Identifying claims that appear inconsistent across submitted materials.
+- Drafting reviewer notes and questions for clarification.
+- Suggesting preliminary criterion ratings with an explanation and direct references to the supplied evidence.
+
+**Requires human review**
+- Deciding whether evidence is authentic, relevant, sufficient, and appropriately attributed.
+- Evaluating the professional's actual contribution rather than the wider team's or client's work.
+- Assessing causality and context behind traffic, ranking, indexing, lead, or revenue changes.
+- Checking whether comparison periods and measurement methods are fair.
+- Confirming client references and testimonials where needed.
+- Deciding whether an apparent inconsistency is an error, a reasonable difference in context, or a material concern.
+- Determining whether evidence can be used without disclosing confidential or personal information.
+
+A metric calculation is not proof of causation. AI extraction is not authentication. Automated checks and AI recommendations must retain links to source evidence and disclose uncertainty.
+
+### 16.5 Ranking calculations and recommendations
+
+**Suitable for automation**
+- Applying the approved 0–5 ratings and criterion weights.
+- Calculating criterion points and provisional totals.
+- Checking whether the minimum evidence gate is satisfied based on reviewer-recorded evidence statuses.
+- Producing score sheets and comparison views.
+- Identifying ties, missing ratings, expired reviews, and material score changes.
+- Maintaining dated score and methodology-version history.
+
+**AI-assisted**
+- Preparing a rationale draft for a reviewer-assigned rating.
+- Highlighting evidence gaps or differences between reviewers.
+- Comparing a candidate's evidence with the published rubric.
+- Suggesting questions that would help resolve an ambiguous assessment.
+
+**Requires human review and approval**
+- Confirming eligibility and whether the evidence gate is genuinely met.
+- Assigning or approving criterion-level ratings.
+- Resolving reviewer disagreements and conflicts of interest.
+- Approving shortlist decisions, tie outcomes, and final ranking positions.
+- Approving any change to the methodology or its weights.
+
+The calculation engine must not invent ratings or convert missing evidence into a positive score. No automated score change may silently alter a public ranking.
+
+### 16.6 Publication and public profile updates
+
+**Suitable for automation after approval**
+- Generating ranking tables from explicitly approved records.
+- Sorting candidates according to approved scores and tie rules.
+- Preparing profile and ranking page data from approved fields.
+- Generating appropriate metadata and structured data from visible, approved facts.
+- Displaying evaluation periods, methodology versions, and last-reviewed dates.
+- Sending publication and review notifications.
+- Tracking correction requests and scheduled reassessment dates.
+
+**AI-assisted**
+- Drafting concise profile summaries and evidence-based ranking descriptions.
+- Checking drafts for unsupported superlatives, inconsistent claims, and missing qualifications.
+
+**Requires human approval**
+- Approving public profile summaries and ranking descriptions.
+- Confirming that published claims match reviewed evidence.
+- Approving the final ranking order and publication.
+- Approving material corrections, suspensions, removals, and appeal outcomes.
+
+A ranking must never be published merely because a scheduled job completed or a score crossed a threshold. Publication requires an explicit recorded editorial approval.
+
+### 16.7 Monitoring and periodic reassessment
+
+**Suitable for automation**
+- Reminders for the proposed six-month ranking review.
+- Notifications when a profile owner submits a material update.
+- Periodic checks for broken public links and unavailable websites.
+- Flags for stale evidence, expired verification checks, or incomplete records.
+- Monitoring for changes to public profile URLs and other approved public facts.
+- Queueing records that need a reviewer decision.
+
+**Requires human review**
+- Deciding whether a changed website or profile affects eligibility or score.
+- Assessing new evidence and material complaints.
+- Deciding whether a listing or ranking entry should be corrected, suspended, or removed.
+- Approving a reassessment and any resulting public change.
+
+A broken link or automated alert is a reason to investigate, not automatic proof of misconduct or loss of professional quality.
+
+### 16.8 AI reviewer assistant safeguards
+
+AI may assist with extraction, organization, summaries, rubric mapping, missing-evidence flags, and draft recommendations. For every recommendation, it should:
+- Cite or identify the exact submitted evidence used.
+- Separate observed facts from interpretation.
+- State missing context and uncertainty.
+- Avoid filling gaps with assumptions or outside claims that have not been reviewed.
+- Preserve the original source and extracted text for reviewer comparison.
+- Allow the human reviewer to accept, edit, or reject the recommendation.
+- Record that the output was AI-assisted where relevant to the audit trail.
+
+AI must not independently:
+- Verify a person's legal identity or a company's legal status.
+- Authenticate a case study, testimonial, client relationship, or claimed result.
+- Decide that a person has acted dishonestly or committed misconduct.
+- Assign a final public ranking score or position.
+- Resolve an appeal or ownership dispute.
+- Publish, suspend, or remove a profile or ranking entry without authorized human approval.
+
+Do not send confidential client evidence, identity documents, or other sensitive material to an AI service unless the service, access controls, retention terms, and lawful basis have been reviewed and approved.
+
+### 16.9 Recommended workflow
+
+1. Person or company submits a profile or claim.
+2. Automated validation checks required fields, formats, links, and possible duplicates.
+3. A human reviewer assesses eligibility and approves, rejects, or requests corrections.
+4. The profile is published with accurate ownership and verification labels.
+5. A candidate submits ranking evidence through a controlled private workflow.
+6. Automated processing extracts supported facts, calculates descriptive metrics, and organizes evidence.
+7. AI may prepare evidence summaries, rubric mapping, and questions for the reviewer.
+8. A human reviewer assesses evidence quality, context, attribution, and criterion ratings.
+9. A second reviewer independently checks shortlisted, disputed, unusually high-scoring, or otherwise sensitive cases.
+10. The system calculates the provisional weighted score from approved ratings.
+11. An authorized editor checks conflicts, eligibility, methodology compliance, and candidate-facing factual corrections.
+12. An authorized editor explicitly approves the ranking for publication.
+13. The publication process generates public pages only from approved records.
+14. Automated reminders and monitoring identify records due for reassessment.
+15. Human reviewers reassess material changes, appeals, and periodic reviews.
+
+### 16.10 Separate workflow statuses
+
+Do not overload one status field to represent different kinds of approval. Maintain distinct status dimensions.
+
+| Dimension | Suggested statuses |
+|---|---|
+| Profile | Draft, Pending Review, Approved, Rejected, Suspended, Withdrawn |
+| Claim / ownership | Unclaimed, Claim Pending, Claimed, Disputed |
+| Identity | Not Requested, Pending, Verified, Rejected, Expired |
+| Business | Not Requested, Pending, Verified, Rejected, Expired |
+| Evidence | Not Submitted, Submitted, Processing, Ready for Review, Reviewed, Insufficient, Rejected |
+| Ranking eligibility | Not Evaluated, Eligible, Ineligible, More Information Required |
+| Ranking review | Not Started, In Review, Second Review, Changes Requested, Approved, Rejected |
+| Publication | Unpublished, Approved to Publish, Published, Correction Pending, Suspended, Withdrawn |
+
+Record who changed each status, when, why, and which evidence or policy version supported the decision. A status transition must be permission-controlled and auditable.
+
+### 16.11 Human-review levels and escalation
+
+One authorized moderator may handle routine profile corrections and straightforward submissions under documented rules.
+
+Require a second independent reviewer or senior editorial approval for:
+- National or major category ranking shortlists.
+- Unusually high or borderline scores.
+- Significant disagreement between reviewers.
+- Disputed ownership, identity, or business claims.
+- Appeals and material complaints.
+- Potential conflicts of interest.
+- Material changes that could substantially alter a published position.
+- Suspension or removal decisions involving a published ranking entry.
+
+A reviewer must disclose relevant personal, professional, financial, client, employment, or competitive relationships and recuse themselves when impartiality could reasonably be affected.
+
+### 16.12 Data separation and access controls
+
+Keep public directory content separate from private operational and evidence data.
+
+Potentially public, after approval:
+- Approved profile fields.
+- Public portfolio and case-study links.
+- Explicit verification labels and their defined scope.
+- Approved ranking position, score (if approved), methodology version, and review date.
+
+Private by default:
+- Identity and business documents.
+- Private evidence files and raw exports.
+- Client-confidential information.
+- Reviewer notes and internal deliberations.
+- Draft scores and unapproved recommendations.
+- Claim disputes, appeals, and moderation records.
+- Private contact details and account information.
+
+Apply least-privilege access, secure file handling, retention limits, deletion procedures, and audit logging. Do not place private evidence, identity documents, internal notes, or unapproved scores in a public repository or static-site build.
+
+The exact technical architecture and vendors remain undecided unless separately approved. This section defines operating requirements, not a technology-stack decision.
+
+### 16.13 Initial automation priority
+
+Recommended order for a future approved implementation:
+
+1. Profile form validation and submission tracking.
+2. Duplicate detection with human confirmation.
+3. Email/account verification and claim-request workflow.
+4. Secure evidence intake and metadata tracking.
+5. Evidence organization and deterministic metric extraction.
+6. Reviewer dashboard and audit trail.
+7. AI-assisted evidence summaries and rubric mapping, with source references.
+8. Human-entered criterion ratings and automated weighted calculations.
+9. Second-review and editorial-approval workflow.
+10. Approved-content publication and scheduled reassessment reminders.
+
+Do not begin these implementation tasks until the owner approves a defined implementation scope. Validate privacy, security, reliability, and reviewer workload before enabling automated processing of real candidate data.
+
+### 16.14 Decisions requiring owner approval
+
+Before implementation, approve:
+- Which profile checks are mandatory and which are advisory.
+- Accepted authentication and claim-verification methods.
+- Evidence formats, storage, retention, and deletion rules.
+- Which metrics may be extracted automatically and how they are calculated.
+- Whether and which AI services may process submitted evidence.
+- Reviewer roles, permissions, and second-review triggers.
+- Which score fields are private and which may be public.
+- Who can grant final publication approval.
+- Monitoring frequency and reassessment escalation rules.
+- The technical architecture, vendors, costs, and data-processing arrangements.
+
+Until these decisions and an implementation scope are approved, this section is an operational planning proposal only. It does not authorize account creation, evidence collection, candidate assessment, verification, ranking, publication, or application development.
+

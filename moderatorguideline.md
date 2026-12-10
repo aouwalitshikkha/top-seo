@@ -229,7 +229,159 @@ Only trained and authorized reviewers may approve identity or business verificat
 - [ ] Verification scope and limitations are recorded.
 - [ ] The result does not imply SEO expertise or guaranteed performance.
 
-## 9. Ranking evidence review
+
+## 9. Identity verification and fake-profile detection
+
+Identity verification answers whether the applicant is a real person who controls the identity and accounts they claim to control. It does not, by itself, prove SEO expertise, work quality, honesty, or ranking eligibility.
+
+Keep these decisions separate:
+
+1. **Person exists:** There is reasonable evidence that the applicant is a real individual.
+2. **Account control:** The applicant can demonstrate control of the submitted email, phone number, website, or professional account.
+3. **Identity consistency:** The submitted name and professional history are reasonably consistent across independent sources.
+4. **Professional verification:** Relevant SEO work and experience have been reviewed separately under Sections 10–11.
+5. **Ranking assessment:** The candidate meets the ranking evidence gate and is assessed under the approved rubric.
+
+A person may be genuine while having little public online history. Lack of a website, few followers, a new LinkedIn account, or publishing mainly in Bangla is not proof that a person is fake.
+
+### 9.1 Identity verification levels
+
+Use separate statuses rather than a single vague “verified” label. These levels are proposed and require owner approval before launch.
+
+| Level | Status | Minimum meaning |
+|---|---|---|
+| 0 | Unverified | A profile was submitted, but identity checks have not been completed. |
+| 1 | Contact verified | Control of at least one approved contact channel has been confirmed. Record whether email, phone, or both were checked. |
+| 2 | Identity reviewed | A trained reviewer has completed an approved independent identity-consistency check, such as a live interaction plus cross-checks of relevant professional accounts. |
+| 3 | Professional verified | Identity has been reviewed and relevant professional background/work evidence has also been reviewed. This is not a ranking or quality guarantee. |
+
+Do not award a higher level merely because an applicant submits more documents. Record exactly what was checked and what the status means.
+
+### 9.2 Contact-channel checks
+
+Where the system supports it, use:
+- A one-time verification link sent to the applicant's email.
+- An SMS or phone verification process for the submitted mobile number.
+- A domain-control challenge for a claimed personal or company website.
+- A confirmation through an established official company channel for company representatives.
+
+Record the channel, date, outcome, and verification method. Never ask applicants to disclose passwords or one-time codes to a moderator. An OTP confirms access to a channel at that time; it does not establish legal identity.
+
+### 9.3 Independent professional identity cross-check
+
+Compare relevant details across sources supplied by the applicant or available publicly and lawfully:
+
+- Name and professional identity.
+- LinkedIn or other professional profile history.
+- Personal portfolio or professional website.
+- Company team page or official company profile, where relevant.
+- Public articles, tutorials, presentations, or other attributed work.
+- Employment, role, and project dates.
+- Professional contact details and stated Bangladesh connection.
+
+Look for reasonable consistency, not identical wording or a large digital footprint. A difference in spelling, transliteration, former name, employment dates, or account history should be clarified rather than treated automatically as deception.
+
+Record source URLs, access dates, what each source supports, and any limitations. Do not access private accounts, closed groups, or restricted material without the applicant's permission and an approved process.
+
+### 9.4 Live identity check
+
+A short video call may be used when stronger assurance is needed or when submitted details conflict. It should be conducted by an authorized reviewer using an approved process.
+
+The reviewer may:
+1. Ask the applicant to introduce themselves and confirm the profile being reviewed.
+2. Ask them to explain their professional history and the accounts or work they submitted.
+3. Ask them to demonstrate control of a claimed portfolio or professional account without sharing passwords.
+4. Ask clarifying questions about inconsistencies.
+5. Record the date, reviewer, method, outcome, and limitations.
+
+A live call can support a finding that a real person controls the submitted identity. It does not independently prove legal identity, employment, client results, or SEO competence. Do not record the call unless the owner has approved a lawful, secure recording and retention process. A written review note is normally sufficient.
+
+### 9.5 Bangladesh connection review
+
+Apply the same approved eligibility criteria to every applicant. Depending on the final policy, relevant evidence may include Bangladesh-based employment or business activity, local client work, professional activity in Bangladesh, or an association with a Bangladesh-based company.
+
+Do not require a home address or identity-document number as a routine directory condition. Do not reject a genuine professional solely because they work remotely, serve international clients, or live outside a major city. If the applicant's connection is unclear, request a proportionate clarification.
+
+### 9.6 Suspicious signals and proportionate action
+
+| Signal | Appropriate moderator response |
+|---|---|
+| Profile photo appears copied or used by another person | Check the source where practical; ask the applicant to clarify or use another verification method. |
+| Names, roles, or employment dates conflict | Request clarification and record the explanation. |
+| Applicant cannot demonstrate control of a claimed account | Keep that account or claim unverified; offer an alternative approved method. |
+| Portfolio or case study appears copied or fabricated | Request original context or corroboration; escalate material concerns. |
+| Multiple profiles share details or appear coordinated | Check for duplicates and ask for clarification; do not assume fraud from similarity alone. |
+| Claimed client or employer cannot corroborate the relationship | Mark the claim unverified or request alternative evidence. |
+| Applicant refuses a reasonable, published verification requirement | Keep the relevant status unverified or decline only if the requirement is mandatory and the applicant has had a fair opportunity. |
+| Credible evidence of impersonation or forged material | Preserve the relevant review references, restrict approval if authorized, and escalate to a senior reviewer. |
+
+One warning sign is not proof of fraud. Moderators must distinguish **unverified**, **inconsistent**, **suspected**, and **confirmed**. Do not publicly call someone fake, fraudulent, or dishonest based only on suspicion.
+
+### 9.7 Identity documents and sensitive data
+
+NID, passport, or other government identity documents must not be a routine requirement for directory listing or ranking.
+
+Do not collect identity-document images through ordinary forms, email, Facebook Messenger, or other unsecured channels. Do not ask applicants to post documents publicly.
+
+Document-based checks may be introduced only after the owner approves:
+- A clear purpose and lawful basis.
+- A secure collection and verification method, preferably through a suitable verification provider.
+- Strict role-based access.
+- Data minimization, masking, retention, and deletion rules.
+- A process for handling incidents and applicant requests.
+
+Do not store full document numbers or copies when a verification outcome is sufficient. Never place identity documents, document numbers, private contact details, or sensitive reviewer notes in GitHub, public profile content, or the static website repository.
+
+If no approved secure process exists, do not collect the documents. Use the approved non-document verification methods or leave the status unverified.
+
+### 9.8 Identity review checklist
+
+- [ ] Applicant and profile being reviewed are clearly identified.
+- [ ] Verification method is approved and proportionate.
+- [ ] Email and/or phone control is checked where required.
+- [ ] Relevant professional accounts and sources are cross-checked.
+- [ ] Inconsistencies are clarified rather than assumed to be fraud.
+- [ ] Bangladesh eligibility is assessed under the same approved criteria.
+- [ ] Any live check is documented without unnecessary recording.
+- [ ] No passwords or OTPs were requested or retained.
+- [ ] Sensitive documents were not collected through an unapproved channel.
+- [ ] Evidence, method, date, reviewer, outcome, and limitations are recorded.
+- [ ] Identity status is kept separate from SEO expertise and ranking status.
+
+### 9.9 Identity decision outcomes
+
+Use the narrowest accurate outcome:
+
+- **Contact verified:** The applicant demonstrated control of the specified contact channel.
+- **Identity reviewed:** The approved identity-consistency process was completed with no material unresolved issue.
+- **More information required:** A reasonable clarification or additional check is needed.
+- **On hold / escalated:** There is a material conflict, suspected impersonation, or issue outside the reviewer's authority.
+- **Not verified:** The available evidence did not establish the requested status. This is not automatically a finding of fraud.
+- **Declined for misrepresentation:** Use only when adequate evidence supports a material false representation and the applicant has had a fair opportunity to respond.
+
+Record the exact reason and evidence. Do not expose private investigation details in public profile notes.
+
+### 9.10 Moderator identity-review record
+
+For each identity review, record:
+
+| Field | Required information |
+|---|---|
+| Applicant/profile ID | Internal record identifier |
+| Submitted identity | Name as submitted |
+| Contact checks | Email and/or phone result; never the OTP |
+| Sources checked | Relevant URLs or approved verification references |
+| Live check | Whether completed, date, and reviewer; no recording by default |
+| Inconsistencies | Specific discrepancy and applicant response |
+| Bangladesh eligibility | Meets, pending, or does not meet the approved rule |
+| Outcome | Exact identity status and scope |
+| Reviewer | Authorized moderator ID |
+| Date | Review date |
+| Limitations | What the process did not establish |
+| Next action | Approve status, request clarification, hold, or escalate |
+
+
+## 10. Ranking evidence review
 
 Only trained ranking reviewers should assess evidence and assign scores.
 

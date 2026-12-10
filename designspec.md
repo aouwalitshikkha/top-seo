@@ -1,0 +1,433 @@
+# Top SEO Bangladesh — Design Specification
+
+**Document type:** Product and interface design requirements  
+**Status:** Proposed design specification for owner review  
+**Scope:** Planning and design only; no frontend implementation is authorized  
+**Related documents:** [agent.md](./agent.md) · [moderatorguideline.md](./moderatorguideline.md)
+
+---
+
+## 1. Design objective
+
+Design Top SEO Bangladesh as a credible, independent, evidence-led directory that helps businesses discover and evaluate Bangladesh-based SEO professionals and SEO companies.
+
+The MVP should make it easy to:
+- Find relevant professionals and companies.
+- Understand each provider's services, experience, and areas of expertise.
+- Review useful public profile information.
+- Distinguish owner-provided information from information that has been checked.
+- Submit a new listing or request ownership of an existing profile.
+
+The design must communicate trust without implying that every listed person or company has been fully verified or ranked.
+
+## 2. Product phases and design boundaries
+
+The design must reflect the approved release sequence.
+
+| Phase | Product scope | Design treatment |
+|---|---|---|
+| **Phase 1 — Directory MVP** | Homepage, professional/company directories, profiles, search and filters, submission and claim requests, basic status explanations, About/Transparency | Design in detail now |
+| **Phase 2 — Trust and rankings** | Expanded verification, evidence review, ranking pages, score breakdowns, appeals, moderator/editor workflows | Reserve design patterns; detailed screens later |
+| **Phase 3 — Resources** | Guides, interviews, research, educational resources, events | Future phase; not required for MVP |
+| **Phase 4 — Community** | Discussions, Q&A, member contributions, networking, community moderation | Final phase; explicitly excluded from MVP |
+
+### MVP exclusions
+
+Do not include the following in MVP navigation, homepage sections, page templates, dashboards, or interactive prototypes:
+- Community feed, discussions, Q&A, messaging, or member networking.
+- Community member profiles or community activity streams.
+- Public rankings, leaderboards, rank numbers, or numeric ranking scores.
+- Ranking score breakdowns or ranking appeals.
+- A resources hub, blog library, research library, or event directory.
+
+Do not add “coming soon” community UI by default. Community may be considered in a later design cycle. Keep the underlying design language extensible without spending MVP screen space on future functionality.
+
+## 3. Brand and visual direction
+
+### 3.1 Recommended direction
+
+Use a **modern editorial directory** direction:
+- Professional, calm, credible, and information-led.
+- More like a carefully curated professional directory than a social network.
+- Clear typography and strong information hierarchy.
+- Structured cards and comparison-friendly layouts.
+- Restrained use of color, badges, shadows, and decorative graphics.
+- Real profile information and evidence should be more prominent than marketing slogans.
+
+The public directory should feel editorial and approachable. Any future administrative interface may use a more utilitarian SaaS-style layout, but it is not an MVP public-facing design deliverable.
+
+### 3.2 Suggested visual tokens — provisional
+
+These are starting recommendations, not approved final brand decisions.
+
+| Token | Suggested value | Intended use |
+|---|---|---|
+| Deep navy | `#142B45` | Primary text, navigation, strong headings |
+| Blue | `#2563EB` | Primary actions and interactive links |
+| Light background | `#F1F5F9` | Page sections and subtle surfaces |
+| White | `#FFFFFF` | Cards and primary content surfaces |
+| Muted text | Accessible neutral grey | Supporting information |
+| Borders | Light neutral grey | Card and control boundaries |
+
+Use accessible contrast for text, controls, focus states, and status indicators. Do not rely on color alone to communicate a status.
+
+### 3.3 Typography
+
+Recommended starting point:
+- Inter or Manrope for Latin-script interface text.
+- Noto Sans Bengali when Bangla text is displayed.
+- Clear, readable body sizes and restrained heading scale.
+- Avoid very small metadata, especially on mobile.
+
+The initial interface language is English. The design should not prevent later Bangla support, and Bangla names or submitted content must render correctly.
+
+### 3.4 Logo and brand assets
+
+The final logo, symbol, wordmark, tagline, and brand assets have not yet been approved. Do not invent a permanent identity or build the visual system around an unapproved logo. Use a neutral text wordmark in early wireframes.
+
+## 4. Information architecture — MVP
+
+### Public navigation
+
+Recommended MVP navigation:
+1. Home
+2. SEO Professionals
+3. SEO Companies
+4. Submit a Listing
+5. Claim a Profile
+6. About / Transparency
+
+Categories and locations should primarily work as directory filters and useful landing pages where enough real listings exist. Do not create thin category or location pages just to fill navigation.
+
+Verification explanations may live within About / Transparency or as a concise policy page. Rankings, Resources, and Community must not appear as active MVP destinations.
+
+### Primary user journeys
+
+**Business visitor**
+1. Arrives at the homepage.
+2. Chooses professionals or companies, or searches directly.
+3. Applies relevant filters.
+4. Opens a profile.
+5. Reviews services, experience, specializations, portfolio, and status explanations.
+6. Uses a provider-selected public contact method or website link.
+
+**Professional or company owner**
+1. Opens Submit a Listing or Claim a Profile.
+2. Selects individual or company.
+3. Completes the relevant form or identifies the existing profile.
+4. Receives a clear submission/claim status and next-step explanation.
+5. Can later request corrections or updates through the approved process.
+
+**Visitor checking trust**
+1. Sees a status label on a listing or profile.
+2. Opens an explanation of exactly what that status means.
+3. Understands what was checked and what was not checked.
+4. Is not led to believe that a listing badge guarantees skill, results, or ranking.
+
+## 5. MVP page requirements
+
+### 5.1 Homepage
+
+Purpose: explain the directory and route visitors to the right discovery path.
+
+Recommended sections:
+1. Header with logo/wordmark and MVP navigation.
+2. Hero with a clear value proposition, short supporting explanation, and search entry point.
+3. Two primary discovery paths: SEO Professionals and SEO Companies.
+4. Search by name, specialization, service, or location.
+5. A small selection of directory profiles only when real, approved listings exist.
+6. Short explanation of how the directory works and what listing/verification labels mean.
+7. Clear Submit a Listing and Claim a Profile calls to action.
+8. About / Transparency link and concise editorial-independence statement.
+9. Footer with policies, contact route, and essential navigation.
+
+Do not display invented featured profiles, fabricated statistics, fake review counts, ranking badges, or empty “top professional” sections. If there are not enough approved profiles, use an honest directory introduction and discovery prompt instead.
+
+### 5.2 SEO Professionals directory
+
+Required elements:
+- Page title and concise explanation of who appears in the directory.
+- Search field.
+- Filters for location, specialization, services, industries, and experience where reliable data exists.
+- Sort options such as name or recently updated; do not offer “highest ranked” in MVP.
+- Result count based on actual results.
+- Profile cards with consistent information hierarchy.
+- Clear empty state and reset-filters action.
+- Pagination or an equally clear result-navigation pattern.
+
+Professional card content may include:
+- Authorized profile image or initials fallback.
+- Name and professional headline.
+- Location.
+- A small number of relevant specializations.
+- Concise description.
+- Selected service or industry context.
+- Accurate listing/claim status, if available.
+- Link to the full profile.
+
+Do not use star ratings, review counts, numerical scores, rank positions, or popularity indicators.
+
+### 5.3 SEO Companies directory
+
+Required elements:
+- Page title and concise explanation.
+- Search field.
+- Filters for location, services, specializations, industries, and markets served where data supports them.
+- Sort options that do not imply a ranking.
+- Company cards with consistent information hierarchy.
+- Result count, empty state, reset-filters action, and pagination.
+
+Company card content may include:
+- Authorized logo or neutral fallback.
+- Company name.
+- Headquarters or Bangladesh operating location, where confirmed.
+- Short company description.
+- Main SEO services and specializations.
+- Industries or markets served, where supported.
+- Accurate listing/business status.
+- Link to company profile.
+
+Do not rank companies by team size, office appearance, advertising, or paid placement.
+
+### 5.4 Individual professional profile
+
+Recommended content order:
+1. Profile header: name, headline, location, image/initials, and accurate status labels.
+2. Short professional overview.
+3. Specializations and services.
+4. Industries and markets served.
+5. Experience and relevant work history, where supplied and appropriately labelled.
+6. Portfolio and case studies, where authorized and available.
+7. Public articles, talks, teaching, or other contributions when supported by links.
+8. Public contact links selected by the professional.
+9. Last updated/reviewed information and correction/report route.
+
+Use clear labels such as “Provided by the professional” and “Reviewed by Top SEO Bangladesh” where appropriate. Do not imply independent verification of every profile field.
+
+Do not show a ranking score, ranking position, or score breakdown in MVP.
+
+### 5.5 Company profile
+
+Recommended content order:
+1. Company header: authorized logo, company name, location, website, and accurate status.
+2. Company overview.
+3. SEO services and specializations.
+4. Industries and markets served.
+5. Team information only where supplied and appropriate to publish.
+6. Portfolio and case studies, with permission and context.
+7. Public contact channels.
+8. Last updated/reviewed information and correction/report route.
+
+Distinguish company-declared information from independently checked facts. Do not imply that every team member or every claimed service has been verified.
+
+Do not show a company ranking score or position in MVP.
+
+### 5.6 Submit a Listing
+
+The page should first explain eligibility and the review process, then let the user choose:
+- Individual SEO professional.
+- SEO company.
+
+Form design requirements:
+- Ask only for information needed to create a useful directory record.
+- Group fields into understandable sections.
+- Explain required versus optional fields.
+- Provide inline validation and clear error messages.
+- Explain consent and intended public display before submission.
+- Warn users not to submit confidential client information or sensitive identity documents through an ordinary listing form.
+- Confirm receipt without implying approval or verification.
+- Provide a clear next-step message.
+
+The final field list, consent language, and data handling must be approved before implementation.
+
+### 5.7 Claim a Profile
+
+The page should:
+- Explain what claiming a profile means.
+- Let the claimant locate the relevant individual or company profile.
+- Explain that claim approval establishes control or authority, not SEO expertise or ranking.
+- Explain the approved evidence/contact method without asking for sensitive documents through an insecure channel.
+- Confirm receipt and show a neutral pending-review state.
+
+Do not design an identity-document upload flow until secure collection, access, retention, and deletion policies are approved.
+
+### 5.8 About / Transparency
+
+Explain in plain language:
+- What Top SEO Bangladesh is and who it serves.
+- The directory's Bangladesh focus.
+- How listings are submitted, claimed, reviewed, corrected, and removed.
+- What each MVP status means and does not mean.
+- The difference between directory inclusion, profile ownership, identity/business verification, evidence review, and future rankings.
+- Editorial independence and the separation of paid promotion from trust labels or future ranking decisions.
+- How to report an error or request a correction.
+
+The MVP transparency page should not present unapproved ranking weights as an active methodology.
+
+## 6. Status and trust presentation
+
+Status labels must be specific, neutral, and explained. Use text plus an optional restrained icon; never rely on color alone.
+
+Potential MVP labels, subject to the approved workflow:
+- **Listed:** a directory record is published.
+- **Claim pending:** an ownership request is being reviewed.
+- **Claimed:** control of the profile or authority to represent the company has been established under the applicable process.
+- **Unverified:** the relevant identity/business details have not been independently checked.
+
+Only display labels that correspond to an actual recorded state. Do not display “Verified Expert”, “Top SEO”, “Trusted”, or similar broad endorsements unless a separately approved process justifies the exact claim.
+
+Keep future identity/business verification and evidence-reviewed statuses visually distinct from basic claim status.
+
+## 7. Reusable design components
+
+MVP component inventory:
+- Public header and footer.
+- Search input and search suggestions, if supported.
+- Filter controls and active-filter chips.
+- Professional profile card.
+- Company profile card.
+- Profile header.
+- Specialization/service chips.
+- Status label with explanatory tooltip or linked explanation.
+- Contact/link list.
+- Case-study/portfolio item.
+- Submission form fields and grouped form sections.
+- Form validation and submission confirmation.
+- Empty state and no-results state.
+- Pagination.
+- Breadcrumbs where useful.
+- Report/correction link.
+- Consent and privacy notice.
+- Loading, error, and unavailable states.
+
+Design components to be consistent across professional and company experiences while allowing the two profile types to retain distinct fields and content.
+
+## 8. Responsive behavior
+
+Design mobile-first, then adapt for tablet and desktop.
+
+### Mobile
+- Compact header and simple navigation.
+- Search remains prominent.
+- Filters open in a usable drawer or expandable panel.
+- Cards use a clear single-column layout.
+- Avoid dense multi-column profile details.
+- Keep important contact and submission actions easy to reach.
+- Ensure forms are comfortable to complete on a phone.
+
+### Tablet
+- Use flexible card grids where space permits.
+- Keep filter controls visible or easily accessible.
+- Preserve readable line lengths and spacing.
+
+### Desktop
+- Use a clear content-width system.
+- Directory pages may use a main results column with a filter sidebar.
+- Profile pages should use a readable main column and optional supporting information column only when it improves scanning.
+- Avoid excessive empty space or oversized hero sections.
+
+All layouts must support keyboard navigation, visible focus states, readable contrast, and accessible form labels.
+
+## 9. Content and microcopy principles
+
+- Use clear, direct English.
+- Prefer specific explanations over marketing claims.
+- Avoid “best”, “top”, “leading”, “number one”, or “trusted expert” unless a published and approved methodology supports the claim.
+- Explain the difference between submitted, claimed, checked, and verified information.
+- Do not use fake testimonials, client logos, statistics, or placeholder rankings.
+- Keep empty states helpful and honest.
+- Use neutral wording for pending, declined, or unverified states.
+- Allow Bangla names and Bangla-language portfolio links/content to display correctly.
+
+## 10. Future-phase design reservations
+
+These are not MVP screens or commitments. They are recorded to avoid design decisions that would make later phases unnecessarily difficult.
+
+### Phase 2 — Trust and rankings
+Later design work may add:
+- Verification and evidence submission experiences.
+- Evidence-review status and explanation.
+- Individual and company ranking pages using separately approved methodologies.
+- Score breakdowns, methodology notes, evaluation dates, and appeals.
+- Moderator/editor dashboard for submissions, claims, evidence, rankings, and audit history.
+
+Do not design final ranking cards or dashboard workflows until the scoring and moderation rules are approved.
+
+### Phase 3 — Resources
+Later design work may add:
+- Resource index and topic categories.
+- Article, interview, research, and guide templates.
+- Editorial attribution, citations, update dates, and correction information.
+- Event/seminar information where justified.
+
+### Phase 4 — Community
+Community is the final phase. Later design work may add:
+- Member discussions and Q&A.
+- Contribution and profile participation.
+- Networking and member interaction.
+- Reporting, moderation, safety, and dispute interfaces.
+
+Do not include community feeds, discussion controls, messaging, or community moderation in the MVP prototype.
+
+## 11. MVP design deliverables
+
+The design phase should produce:
+1. Confirmed MVP sitemap and navigation.
+2. User-flow diagrams for discovery, profile viewing, submission, and claiming.
+3. Low-fidelity wireframes for all MVP page types.
+4. A reusable visual design system and component inventory.
+5. High-fidelity desktop and mobile designs for the homepage, directories, profiles, submission, claim, and About / Transparency pages.
+6. Key interaction states: default, hover/focus, loading, empty, validation error, pending, and confirmation.
+7. Responsive behavior notes.
+8. Accessibility and content-design review.
+9. A prototype for the main visitor and listing-owner journeys.
+10. Owner review and written design approval before frontend implementation.
+
+## 12. Design review checklist
+
+Before approving MVP design, confirm:
+- [ ] The first impression clearly explains the directory's purpose.
+- [ ] Professionals and companies are easy to distinguish.
+- [ ] Search and filters are easy to find and use.
+- [ ] Profile cards show useful facts without implying a ranking.
+- [ ] Profile pages distinguish supplied information from reviewed information.
+- [ ] Status labels are accurate, restrained, and explained.
+- [ ] Submission and claim flows explain what happens next.
+- [ ] Forms do not request unnecessary or sensitive information.
+- [ ] No community or resources functionality is presented as MVP.
+- [ ] No public ranking or numeric score is presented as live in MVP.
+- [ ] Mobile layouts are complete and usable.
+- [ ] Keyboard access, focus states, contrast, and form labels are addressed.
+- [ ] Empty, error, pending, and confirmation states are designed.
+- [ ] No fabricated profiles, testimonials, statistics, or client logos appear.
+- [ ] The design is consistent with agent.md and moderatorguideline.md.
+
+## 13. Decisions still open for owner approval
+
+The following design choices remain open and must not be treated as final brand decisions:
+- Final logo, wordmark, and tagline.
+- Final color palette and typography.
+- Whether the public interface uses a light theme exclusively or supports a dark theme.
+- Exact card density and directory layout.
+- Final search and filter field priority.
+- Exact MVP form fields and consent language.
+- Whether profile images/logos are optional and what fallback style to use.
+- Exact status vocabulary and visual treatment.
+- Final page copy and homepage content order.
+
+**Recommended starting point:** light editorial directory, restrained navy/blue palette, accessible neutral surfaces, and a simple text wordmark until brand assets are approved.
+
+---
+
+## 14. Authorization boundary
+
+This document authorizes design planning only. It does not authorize:
+- Frontend or backend coding.
+- Application scaffolding or infrastructure configuration.
+- Database or technology-stack selection.
+- Real profile collection, scraping, publication, or outreach.
+- Live identity verification or evidence collection.
+- Ranking publication.
+- Community or resource feature implementation.
+
+Obtain explicit owner approval for a defined implementation scope before beginning development.

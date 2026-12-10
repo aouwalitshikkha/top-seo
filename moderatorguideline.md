@@ -5,6 +5,8 @@
 **Related document:** [agent.md](./agent.md)  
 **Status:** Proposed policy. The project owner must approve it before moderators use it for live decisions.
 
+**Release scope:** This handbook covers directory moderation for the MVP and the planned trust/ranking workflows in Phase 2. Ranking, identity-evidence, and expanded verification procedures must not be activated until their policies and permissions are approved. Resources are Phase 3. Community is Phase 4 and is not part of the MVP or this handbook's initial operational scope; a separate community moderation policy is required before that phase.
+
 ---
 
 ## 1. Purpose
@@ -809,3 +811,43 @@ The project owner must approve:
 - Any recognition or award categories.
 
 Until these decisions are approved, this handbook is a proposed operating guide only. It does not authorize live candidate review, collection of evidence, identity-document processing, ranking, or publication.
+
+
+## 21. Release-phase boundaries and activation
+
+This handbook must be applied according to the approved product phases. A procedure being documented here does not mean that the corresponding feature is live or authorized for operation.
+
+### Phase 1 — Directory MVP
+
+MVP moderators may handle only the approved directory workflows:
+- Review individual and company listing submissions.
+- Check profile completeness, directory relevance, duplicate concerns, and obvious policy issues.
+- Review basic claim and correction requests only to the extent that the owner-approved MVP process supports them.
+- Request clarification, approve, hold, or decline within assigned permissions.
+- Record decisions and protect private information.
+
+MVP moderators must not:
+- Assign or publish ranking scores or positions.
+- Present profile approval or a basic claim check as proof of SEO expertise.
+- Run the full evidence-ranking process before Phase 2 is approved.
+- Operate a public discussion forum, member messaging, Q&A, or community moderation queue.
+
+### Phase 2 — Trust and editorial rankings
+
+The identity, evidence, ranking, second-review, and appeal procedures in this handbook may be activated only after the owner approves:
+- The applicable verification and ranking methodologies.
+- Evidence collection, secure storage, access, retention, and deletion rules.
+- Moderator training and role permissions.
+- The ranking publication and appeal process.
+
+Until then, these sections remain proposed procedures. No public ranking or score may be published.
+
+### Phase 3 — Resources and industry information
+
+Editorial resources, guides, interviews, and research are not directory moderation or community features. Any editorial review process should follow a separately approved content policy, including sourcing, attribution, corrections, and sponsorship disclosure.
+
+### Phase 4 — Community
+
+Community is the final planned phase. Before enabling discussions, Q&A, member contributions, or networking, create and approve a separate community moderation policy covering participation rules, reporting, harassment, spam, impersonation, privacy, appeals, enforcement, and moderator safety.
+
+Do not treat this directory/ranking handbook as sufficient authorization or a complete operating policy for a future community platform.

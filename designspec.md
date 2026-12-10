@@ -58,7 +58,7 @@ The public directory should feel editorial and approachable. Any future administ
 
 ### 3.2 Suggested visual tokens — provisional
 
-These are starting recommendations, not approved final brand decisions.
+The owner selected this proposed direction for the high-fidelity MVP design. Treat these values as the working design baseline; they may be tuned during visual review, but do not switch to a different visual direction without approval.
 
 | Token | Suggested value | Intended use |
 |---|---|---|
@@ -406,18 +406,17 @@ Before approving MVP design, confirm:
 
 ## 13. Decisions still open for owner approval
 
-The following design choices remain open and must not be treated as final brand decisions:
-- Final logo, wordmark, and tagline.
-- Final color palette and typography.
-- Whether the public interface uses a light theme exclusively or supports a dark theme.
-- Exact card density and directory layout.
+Selected working direction: light editorial directory, restrained navy/blue palette, accessible neutral surfaces, Inter/Manrope with Noto Sans Bengali, and a simple text wordmark until brand assets are approved.
+
+The following details remain open for owner approval:
+- Final logo, symbol, wordmark treatment, and tagline.
+- Whether the public interface should remain light-only or later support a dark theme.
+- Exact card density and directory layout after visual review.
 - Final search and filter field priority.
 - Exact MVP form fields and consent language.
 - Whether profile images/logos are optional and what fallback style to use.
 - Exact status vocabulary and visual treatment.
 - Final page copy and homepage content order.
-
-**Recommended starting point:** light editorial directory, restrained navy/blue palette, accessible neutral surfaces, and a simple text wordmark until brand assets are approved.
 
 ---
 
@@ -433,3 +432,180 @@ This document authorizes design planning only. It does not authorize:
 - Community or resource feature implementation.
 
 Obtain explicit owner approval for a defined implementation scope before beginning development.
+
+
+## 15. High-fidelity MVP visual specification
+
+**Status:** Working visual direction selected by the owner; detailed screen designs remain subject to review.  
+**Design mode:** Light editorial directory.  
+**Reference baseline:** Navy-and-blue palette, neutral surfaces, clear typography, restrained component styling.  
+**Scope:** Public-facing Phase 1 MVP only.
+
+### 15.1 Design principles
+
+- Prioritize clarity, credibility, and useful information over decoration.
+- Use a consistent centered content grid and predictable spacing.
+- Give search and discovery more visual weight than promotional content.
+- Use navy for structure and typography; blue for primary actions and links.
+- Use white cards on a pale neutral page background, with subtle borders rather than heavy shadows.
+- Keep status indicators neutral and descriptive; do not make an unverified listing look endorsed.
+- Avoid star ratings, numeric scores, ranking labels, follower counts, and fabricated social proof.
+- Do not add community, resources, ranking, or dashboard UI to the MVP screens.
+
+### 15.2 Working design tokens
+
+| Token | Working value | Usage |
+|---|---|---|
+| Navy 900 | `#142B45` | Main headings, navigation text, footer |
+| Blue 600 | `#2563EB` | Primary buttons, links, selected controls |
+| Blue 700 | `#1D4ED8` | Hover/active primary actions |
+| Page background | `#F1F5F9` | Main page canvas and alternate sections |
+| Surface | `#FFFFFF` | Cards, forms, navigation surface |
+| Text primary | `#172B3A` | Body text and important metadata |
+| Text secondary | `#64748B` | Supporting text and labels |
+| Border | `#E2E8F0` | Card edges, dividers, input boundaries |
+| Focus | `#2563EB` | Visible keyboard focus ring |
+| Success / warning / error | Accessible semantic tones | Only for actual system states, always paired with text |
+
+Typography:
+- Latin: Inter as the primary UI family; Manrope may be used for display headings if visual consistency is maintained.
+- Bengali: Noto Sans Bengali.
+- Body text: target 16px desktop and mobile, with comfortable line-height.
+- Supporting metadata: generally no smaller than 13–14px.
+- Use a restrained heading scale; avoid oversized marketing-style hero typography.
+
+Spacing and shape:
+- Use a consistent 4px base spacing scale.
+- Main content maximum width: approximately 1200px, adjusted where long profile content needs a narrower reading measure.
+- Card radius: 12–16px.
+- Input and button radius: 8–10px.
+- Borders: 1px neutral border; shadows should be subtle and reserved for elevated overlays.
+- Button heights: target at least 44px for comfortable touch use.
+
+### 15.3 Shared public shell
+
+**Desktop**
+- White header with text wordmark at left and compact navigation at right.
+- Primary navigation links: Home, SEO Professionals, SEO Companies, About.
+- “Submit a Listing” as the primary navigation action.
+- “Claim a Profile” remains accessible as a secondary link or contextual action.
+- Main content aligned to a centered grid with consistent gutters.
+- Footer on a navy or very dark neutral surface, containing essential navigation, transparency, contact, and policy links only.
+
+**Mobile**
+- Compact header with wordmark and accessible menu control.
+- Navigation opens as a simple vertical panel.
+- Primary action remains easy to reach without crowding the header.
+- Avoid adding a bottom navigation bar; this is a directory, not a social app.
+
+### 15.4 Homepage high-fidelity layout
+
+1. Header and navigation.
+2. Hero on a white or very light neutral surface:
+   - Eyebrow: “Bangladesh SEO Directory” or equivalent plain descriptor.
+   - Main heading explains that visitors can discover SEO professionals and companies in Bangladesh.
+   - One concise supporting paragraph explaining the directory's purpose and evidence-aware approach.
+   - Prominent search field with a clear search action.
+   - Two clear discovery links/cards: “Find SEO Professionals” and “Find SEO Companies”.
+3. Short “How the directory works” section with three simple steps: discover, review profiles, contact providers.
+4. A small directory preview only when approved real listings exist. Otherwise show a useful explanation and directory links, not empty placeholder cards.
+5. Trust and transparency explanation with a link to the full policy.
+6. Submit a Listing and Claim a Profile calls to action.
+7. Footer.
+
+Do not use invented counts such as “500+ experts”, fake testimonials, client logos, or “top-rated” labels.
+
+### 15.5 Directory page layouts
+
+**Desktop**
+- Page heading and short explanatory copy.
+- Search input across the top of the content area.
+- Two-column layout: filter sidebar and results area.
+- Results header shows the actual result count and a neutral sort control.
+- Cards use a consistent compact editorial layout with name, headline/company descriptor, location, a few specializations, short summary, status if recorded, and “View profile”.
+- Pagination below results.
+
+**Mobile**
+- Heading and search first.
+- Filter button opens a drawer or expandable panel with applied-filter count.
+- Active filters appear as removable chips.
+- Single-column result cards.
+- Sort control remains available without consuming excessive vertical space.
+
+Filters must only be offered where the underlying data is collected consistently. Never show a filter that produces misleading or empty taxonomy values.
+
+### 15.6 Profile page layouts
+
+**Individual profile**
+- Top profile panel: image/initials, name, professional headline, location, and factual status label.
+- Main content column: overview, services, specializations, industries/markets, experience, portfolio/case studies, public contributions.
+- Supporting panel: website and selected public contact links, plus last-updated information.
+- On mobile, stack the supporting panel after the profile summary and before long-form details where appropriate.
+- Use explicit attribution labels where needed, such as “Information provided by the professional”.
+
+**Company profile**
+- Top panel: logo/fallback, company name, location, website, and factual status label.
+- Main content: overview, services, specializations, industries/markets, team details where approved, case studies.
+- Supporting panel: public contact routes and last-updated information.
+- Never imply that all employees, clients, projects, or claimed services have been independently verified.
+
+### 15.7 Submission and claim screens
+
+- Use a narrow centered form column with a clear page title, brief explanation, and progress/section cues only if the form is genuinely multi-step.
+- Group fields into logical sections and show required/optional labels.
+- Keep labels above fields; do not rely on placeholder text as the only label.
+- Provide inline validation near the affected field and a concise summary for submission-level errors.
+- Explain public visibility and consent before the final submit action.
+- Confirmation state must say the request was received, not approved.
+- Claim flow must state that profile control/representation is separate from SEO expertise or ranking.
+- Do not add identity-document upload in MVP.
+
+### 15.8 About / Transparency screen
+
+- Editorial page layout with a clear title and readable content width.
+- Use a contents list or section links only if the page becomes long.
+- Explain directory purpose, listing review, claim meaning, status definitions, corrections, and editorial independence.
+- Use compact neutral status examples to explain terms; do not present unapproved Phase 2 ranking methodology as active.
+
+### 15.9 Component states and interaction treatment
+
+Every interactive component must have:
+- Default state.
+- Hover state where relevant.
+- Keyboard focus state with visible contrast.
+- Disabled state when unavailable.
+- Loading state for asynchronous actions.
+- Error state with actionable explanation.
+- Success/confirmation state only after the action is actually accepted.
+
+Forms additionally require required/optional indicators, invalid input styling, field-level help, submission-level error handling, and a confirmation screen.
+
+Status labels should be small, text-led, and neutral. Use color only as a secondary cue. “Claim pending” must not visually resemble “Claimed”; “Listed” must not resemble “Verified”.
+
+### 15.10 Accessibility and responsive acceptance
+
+- All pages usable at 320px viewport width without horizontal page scrolling.
+- Touch targets should generally be at least 44 by 44px.
+- All form fields have programmatic labels and clear instructions.
+- Keyboard users can reach every interactive control in a logical order.
+- Focus indicators remain visible against all surfaces.
+- Text and control contrast meet WCAG 2.2 AA where applicable.
+- Information is not communicated by color alone.
+- Respect reduced-motion preferences; avoid unnecessary animation.
+- Layouts remain usable at 200% zoom.
+- Bengali names and text do not clip or break layout.
+
+### 15.11 High-fidelity review sequence
+
+Review in this order:
+1. Homepage desktop and mobile.
+2. Professional directory desktop and mobile.
+3. Company directory desktop and mobile.
+4. Individual profile desktop and mobile.
+5. Company profile desktop and mobile.
+6. Submit listing and claim flows, including errors and confirmations.
+7. About / Transparency page.
+8. Shared component states and accessibility pass.
+
+The design is ready for owner review when all MVP screens, mobile adaptations, and key states are represented consistently. Frontend implementation still requires a separate explicit authorization.
+

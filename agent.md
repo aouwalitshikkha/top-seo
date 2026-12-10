@@ -127,23 +127,31 @@ A company profile may include:
 
 Do not classify a general digital marketing agency as an SEO company solely because it mentions SEO. Require evidence that SEO is a meaningful service.
 
-### 4.3 Suggested top-level navigation
+### 4.3 Navigation by release phase
 
+**Phase 1 — Directory MVP**
 - Home
 - SEO Professionals
 - SEO Companies
-- Rankings
-- Categories
-- Locations
-- Resources
-- Community (future capability)
+- Categories and locations, where useful listing coverage exists
 - Submit a Listing
 - Claim a Profile
-- About
-- Verification Policy
-- Ranking Methodology
+- About / Transparency
+- Basic verification-status explanations
 
-Navigation and page availability must follow the approved release scope; this list is a product proposal, not an instruction to build every section in the first release.
+**Phase 2 — Trust and rankings**
+- Rankings
+- Ranking Methodology
+- Expanded Verification Policy and evidence-review information
+
+**Phase 3 — Resources and industry information**
+- Resources
+- Guides, research, interviews, and event information
+
+**Phase 4 — Community**
+- Community and member participation features
+
+Do not display inactive Phase 2–4 destinations as if they are available MVP features. Navigation should expose only capabilities that have actually launched. The phase sequence is intentional: community is the final major product phase and is excluded from the MVP.
 
 ### 4.4 Suggested specialization taxonomy
 
@@ -231,20 +239,24 @@ A possible evaluation framework for later validation is:
 
 These weights are **provisional recommendations only**. They are not approved as a final scoring formula. Validate the criteria, feasibility, fairness, and evidence requirements before using them publicly. Do not assign numeric scores where evidence is insufficient.
 
-### 5.5 Community and professional network
-The hybrid vision may include professional contributions, educational resources, discussions, interviews, events, and knowledge sharing.
+### 5.5 Community and professional network — Phase 4
 
-Community features are not automatically part of the first release. Before enabling user-generated content, define:
+Community is part of the long-term product vision but is explicitly the **last major delivery phase**. It is not part of the Directory MVP, Phase 2 trust/ranking work, or Phase 3 resources work.
+
+Potential future features may include professional discussions, Q&A, knowledge sharing, member contributions, networking, and community events. Before this phase is approved, define:
 - Who can participate and under what account rules.
-- Moderation and reporting processes.
+- Moderation, reporting, appeals, and escalation processes.
 - Rules against spam, fake credentials, undisclosed promotion, harassment, and manipulated reviews.
-- Privacy and consent requirements.
+- Privacy, consent, data-retention, and user-safety requirements.
 - How conflicts of interest and commercial relationships are disclosed.
 
-Do not launch public reviews or ratings without a clear moderation, authenticity, dispute, and anti-manipulation policy.
+Do not design or present community feeds, discussion boards, member messaging, Q&A, or community moderation interfaces as MVP features. Do not launch public reviews or ratings without a separate authenticity, dispute, moderation, and anti-manipulation policy.
 
-### 5.6 Resources and industry information
-Potential resources include Bangladesh SEO market explainers, interviews, research, practical guides, and directory methodology updates. Publish only original or properly sourced material. Clearly distinguish research findings, estimates, opinions, and sponsored content.
+### 5.6 Resources and industry information — Phase 3
+
+Resources are a separate growth phase after the directory MVP and trust/ranking phase. Potential content includes Bangladesh SEO market explainers, interviews, research, practical guides, educational material, and directory updates.
+
+Resources are not required for MVP launch. Publish only original or properly sourced material. Clearly distinguish research findings, estimates, opinions, and sponsored content.
 
 ## 6. Trust, editorial independence, and commercial rules
 
@@ -292,63 +304,86 @@ Search visibility matters, but it must follow a useful product rather than drive
 - Measure crawl/indexing health and user outcomes; do not treat indexing or ranking as guaranteed.
 - Treat AI search visibility as a possible future research area, not a promise or substitute for useful directory information.
 
-## 9. Proposed delivery phases
+## 9. Approved delivery sequence and phase boundaries
 
-These phases are a recommended sequence, subject to owner approval.
+The owner has clarified the release order. The sequence below is the current product plan and supersedes any earlier wording that grouped community with the initial growth phase. It is a planning decision, not implementation authorization.
 
-### Phase 0 — Product definition and validation
-- Confirm the value proposition and directory eligibility.
-- Validate demand with businesses and SEO professionals.
-- Finalize taxonomy and geographic coverage.
-- Define submission, claim, verification, privacy, correction, and removal policies.
-- Decide whether initial listings are manually curated, self-submitted, or both.
-- Validate ranking methodology before publishing rankings.
-- Decide the minimum viable release and success measures.
+### Phase 0 — Product definition and design
+- Confirm directory eligibility, taxonomy, and geographic coverage.
+- Define profile submission, claim, correction, privacy, and removal rules.
+- Complete information architecture, wireframes, visual design, and responsive specifications.
+- Define MVP acceptance criteria and launch measures.
+- Keep all work in planning/design documentation until implementation is separately authorized.
 
 ### Phase 1 — Directory MVP
-Potential scope:
-- Separate professional and company listing types.
-- Public profile pages.
-- Browse, search, and useful filters.
-- Submission and admin review.
-- Basic claim and correction requests.
-- Clear listing and verification statuses.
-- Core policy and methodology pages.
-- Basic analytics and operational monitoring.
+The MVP is a useful, trustworthy directory—not a ranking platform or community platform.
+
+Included:
+- Homepage and directory discovery.
+- Separate SEO professional and SEO company directories.
+- Individual and company public profile pages.
+- Search and practical filters.
+- Profile submission and claim requests.
+- Basic profile review and correction/removal request handling.
+- Clear, limited listing/claim status indicators and explanations.
+- About / Transparency and essential policy information.
+- Responsive layouts, accessibility, analytics, and operational basics.
+
+MVP exclusions:
+- Public ranking lists, leaderboards, rank positions, and numeric ranking scores.
+- Full evidence-based ranking assessment and ranking appeals.
+- Resources hub, editorial guides, research library, and interviews.
+- Community feeds, discussions, Q&A, messaging, member networking, and community moderation.
+
+The MVP may communicate what a status means, but must not imply that a basic claim or contact check certifies professional skill or SEO results. Do not expose ranking placeholders as if rankings are live.
 
 ### Phase 2 — Trust and editorial rankings
-- More complete verification workflows.
-- Evidence-backed case studies.
-- Editorial ranking pages with published methodology.
-- Review dates, correction/appeal workflow, and ranking history where useful.
+- Expanded identity and business verification workflows.
+- Structured evidence submission and review.
+- Evidence-backed case studies and evidence-quality labels.
+- Individual ranking methodology and a separately approved company methodology.
+- Ranking pages, specialist rankings, score breakdowns, review dates, and methodology disclosures.
+- Ranking correction/appeal workflow, second review, and audit history.
+- Moderator and editorial dashboard capabilities required for these workflows.
 
-### Phase 3 — Community and growth
-- Professional contributions and community features.
-- Interviews, resources, and industry research.
-- Optional commercial features with clear sponsorship labels.
-- Additional discovery features based on measured user needs.
+Do not activate public rankings until the methodology, eligibility, evidence gate, reviewer permissions, and publication process are approved.
 
-Do not assume all proposed capabilities belong in the MVP. Prioritize a small, trustworthy directory before adding complex community or monetization features.
+### Phase 3 — Resources and industry information
+- SEO guides, explainers, interviews, educational resources, and industry research.
+- Event and seminar information where useful and properly sourced.
+- Professional contributions as editorial/resource content, with consent and attribution.
+- Clearly labelled sponsored material only if a commercial policy is approved.
 
-## 10. Proposed MVP acceptance criteria
+This phase is not a dependency for launching the directory MVP or Phase 2 rankings.
 
-A future MVP should not be considered ready until the approved scope demonstrates that:
+### Phase 4 — Community (final phase)
+- Member discussions and Q&A.
+- Knowledge sharing and member contributions.
+- Professional networking and community participation.
+- Community moderation, reporting, safety, and dispute workflows.
 
-- A visitor can distinguish professionals from companies.
-- A visitor can find relevant listings using search and useful filters.
-- Each public profile clearly identifies its listing type and provides meaningful, non-misleading information.
-- Listing status and verification meaning are visible and understandable.
-- A person or authorized representative can submit a listing or claim a profile.
-- Submissions and edits are reviewed before publication.
+Community is deliberately last. No community UI or user-generated discussion functionality belongs in the MVP or earlier phases. Future architecture/design may avoid blocking this phase, but must not expand the MVP to include it.
+
+Do not assume optional commercial features belong to any phase without separate approval.
+
+## 10. Directory MVP acceptance criteria
+
+The MVP is limited to the directory and its essential ownership/update workflows. It should not be considered ready until the approved scope demonstrates that:
+
+- A visitor can clearly distinguish individual SEO professionals from SEO companies.
+- A visitor can browse and find relevant listings using search and useful filters.
+- Each public profile has a clear purpose and meaningful, non-misleading information.
+- Listing and claim statuses are explained accurately; no status implies SEO expertise has been certified unless that specific review has occurred.
+- A person or authorized company representative can submit a listing or request to claim a profile.
+- Submissions and profile changes are reviewed before publication.
 - Users can report inaccurate information and request corrections or removal.
-- Administrative users can review, approve, reject, and update submissions with an audit trail.
-- Private verification evidence and non-public personal data are not exposed.
-- Sponsored placements, if enabled, are clearly distinguished from organic directory results and editorial rankings.
-- Editorial rankings, if included, have a published methodology and supporting evidence.
-- Important pages are accessible, mobile-usable, secure, and technically testable.
-- The project has documented tests for its critical workflows before launch.
+- Authorized administrators can review, approve, request information, decline, and update directory submissions with an audit trail.
+- Private evidence and non-public personal/business data are not exposed.
+- Any paid placement, if separately approved, is clearly labelled and does not affect organic directory order or editorial judgment.
+- Core pages are accessible, mobile-usable, responsive, secure, and technically testable.
+- Critical MVP workflows have documented test cases before launch.
 
-These criteria must be narrowed and made testable against the final approved MVP scope before implementation.
+MVP release gate: there must be no public ranking scores or rank positions, no resources hub requirement, and no community/discussion functionality. Ranking acceptance criteria belong to Phase 2; resources to Phase 3; community to Phase 4.
 
 ## 11. Measurement and success
 
@@ -376,7 +411,7 @@ Do not silently decide these items:
 - Final verification levels and acceptable evidence.
 - Final ranking criteria, scoring weights, review cadence, and appeals.
 - Whether public reviews or ratings will exist.
-- MVP feature boundary and launch criteria.
+- Detailed launch criteria and acceptance tests for the approved Directory MVP scope.
 - Business model, pricing, advertising, and premium features.
 - Technology stack, architecture, hosting, and deployment.
 - Legal/privacy requirements and document-retention policy.
@@ -397,7 +432,7 @@ Do not silently decide these items:
 
 ## 14. Current instruction
 
-The owner has approved the **hybrid directory/community/rankings direction**, serving both businesses and SEO professionals, listing both Bangladesh-based individuals and companies, with English as the initial language.
+The owner has approved the **hybrid long-term directory/rankings/community direction**, serving both businesses and SEO professionals, listing both Bangladesh-based individuals and companies, with English as the initial interface/content language. The owner has also confirmed the release order: Directory MVP first; trust and rankings second; resources and industry information third; community last. Community is explicitly excluded from MVP.
 
 This file records the current strategy and proposed requirements. **Planning documentation is the only authorized work at this stage. Do not begin implementation.** Wait for the owner's next instruction and obtain explicit approval of a defined implementation scope before coding or configuring anything.
 

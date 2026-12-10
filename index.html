@@ -29,9 +29,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    html { scroll-behavior: smooth; }
+    :root { color-scheme: light; --navy: #142B45; --blue: #2563EB; --page: #F1F5F9; --border: #E2E8F0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
     body { font-family: Inter, "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif; }
-    :focus-visible { outline: 3px solid #2563EB; outline-offset: 3px; }
+    :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
     .hero-grid {
       background-image: linear-gradient(rgba(37,99,235,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(37,99,235,.055) 1px, transparent 1px);
       background-size: 34px 34px;
@@ -39,12 +41,12 @@
     }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
+<body class="bg-[#F1F5F9] text-[#172B3A] antialiased">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-4 focus:py-3 focus:text-navy-900 focus:shadow-soft">Skip to content</a>
 
   <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur">
-    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
-      <a href="#" class="flex items-center gap-3" aria-label="Top SEO Bangladesh home">
+    <div class="mx-auto flex max-w-[1200px] items-center justify-between px-5 py-4 lg:px-8">
+      <a href="#main" class="flex items-center gap-3" aria-label="Top SEO Bangladesh home">
         <span class="grid h-10 w-10 place-items-center rounded-xl bg-navy-900 text-sm font-extrabold tracking-tight text-white">TS</span>
         <span class="leading-tight">
           <span class="block text-base font-extrabold tracking-tight text-navy-900">Top SEO</span>
@@ -84,13 +86,13 @@
     <section class="relative isolate overflow-hidden bg-white">
       <div class="hero-grid absolute inset-0 -z-10"></div>
       <div class="absolute -right-28 -top-32 -z-10 h-96 w-96 rounded-full bg-blue-100/70 blur-3xl"></div>
-      <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 sm:py-24 lg:grid-cols-[1.08fr_.92fr] lg:px-8 lg:py-28">
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 py-16 sm:py-20 lg:grid-cols-[1.08fr_.92fr] lg:px-8 lg:py-24">
         <div class="max-w-2xl">
           <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[.13em] text-brand-700">
             <span class="h-1.5 w-1.5 rounded-full bg-brand-600"></span>
             Bangladesh SEO Directory
           </div>
-          <h1 class="text-4xl font-extrabold leading-[1.12] tracking-tight text-navy-900 sm:text-5xl lg:text-[3.65rem]">
+          <h1 class="text-[2.35rem] font-extrabold leading-[1.14] sm:text-5xl tracking-tight text-navy-900 sm:text-5xl lg:text-[3.25rem]">
             Find SEO Professionals and Companies in <span class="text-brand-600">Bangladesh.</span>
           </h1>
           <p class="mt-6 max-w-xl text-base leading-8 text-slate-600 sm:text-lg">
@@ -149,7 +151,7 @@
       <div class="mx-auto grid max-w-7xl gap-8 px-5 py-9 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div class="flex gap-3">
           <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white text-brand-600 shadow-sm"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"/><path stroke-linecap="round" d="M4 17a2.5 2.5 0 0 1 2.5-2.5H20"/></svg></span>
-          <div><h3 class="text-sm font-bold text-navy-900">A focused directory</h3><p class="mt-1 text-xs leading-5 text-slate-500">Professionals and companies in one place.</p></div>
+          <div><h3 class="text-sm font-bold text-navy-900">A curated directory</h3><p class="mt-1 text-xs leading-5 text-slate-500">Professionals and companies in one place.</p></div>
         </div>
         <div class="flex gap-3">
           <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white text-brand-600 shadow-sm"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3 4.5 6v5.5c0 4.6 3.2 7.8 7.5 9.5 4.3-1.7 7.5-4.9 7.5-9.5V6L12 3Z"/><path stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/></svg></span>
@@ -243,7 +245,7 @@
   <footer id="footer" class="bg-[#10243A] text-slate-300">
     <div class="mx-auto grid max-w-7xl gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_.7fr_.7fr] lg:px-8">
       <div>
-        <a href="#" class="inline-flex items-center gap-3 text-white">
+        <a href="#main" class="inline-flex items-center gap-3 text-white">
           <span class="grid h-10 w-10 place-items-center rounded-xl bg-white/10 text-sm font-extrabold">TS</span>
           <span><span class="block font-extrabold tracking-tight">Top SEO</span><span class="block text-[10px] font-semibold uppercase tracking-[.16em] text-slate-400">Bangladesh</span></span>
         </a>

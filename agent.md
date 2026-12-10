@@ -1072,3 +1072,130 @@ Before implementation, approve:
 
 Until these decisions and an implementation scope are approved, this section is an operational planning proposal only. It does not authorize account creation, evidence collection, candidate assessment, verification, ranking, publication, or application development.
 
+## 17. Bangladesh-specific community contribution and recognition
+
+### 17.1 Recognize how the local SEO community shares knowledge
+
+The directory and ranking methodology should reflect the ways SEO professionals in Bangladesh actually contribute to the industry. Professional knowledge sharing does not happen only through personal websites, blogs, international publications, or formal conferences.
+
+Relevant contributions may take place through:
+- Facebook posts, educational threads, tutorials, discussions, and live sessions.
+- Helpful answers and sustained participation in relevant Facebook SEO groups and communities.
+- Practical problem-solving and peer support in online communities.
+- Seminars, workshops, meetups, webinars, conferences, and university or training events.
+- Invited talks, panel discussions, demonstrations, and technical presentations.
+- Mentoring, teaching, training sessions, and knowledge-sharing initiatives.
+- Articles, research, podcasts, videos, newsletters, and other public platforms.
+
+Use a platform-neutral approach. Do not assume that a contribution is less valuable because it was published on Facebook rather than on a personal website or an international publication.
+
+### 17.2 How Facebook and social-platform contributions should be assessed
+
+Facebook can be an important source of evidence for professional knowledge sharing in Bangladesh. Consider relevant public posts, tutorials, technical explanations, live sessions, group discussions, and helpful answers where they can be reviewed fairly.
+
+Assess:
+- Technical accuracy and usefulness.
+- Originality and depth of the explanation.
+- Whether the contribution helps others understand or solve a real SEO problem.
+- Consistency and sustained contribution over time.
+- Relevance to the professional's claimed specialization.
+- Evidence that the account or content belongs to, or was created by, the candidate.
+- Whether the content is educational and constructive rather than primarily promotional.
+
+Do not award points based on:
+- Follower or friend counts.
+- Likes, reactions, comments, shares, or views alone.
+- Membership in a large Facebook group.
+- Admin or moderator status by itself.
+- Viral reach or controversy.
+- Repeated promotional posts or engagement-exchange activity.
+- Screenshots of engagement numbers without reviewable content and context.
+
+A useful technical post with modest reach may be more valuable than a popular post with little educational substance. Do not require candidates to make private Facebook profiles or closed-group content public. Candidates may submit links or evidence for confidential reviewer assessment, subject to privacy and platform rules.
+
+Where content is in Bangla, reviewers should be able to assess it in Bangla or use a reliable translation process. Do not disadvantage a candidate merely because their useful contribution is in Bangla rather than English.
+
+### 17.3 How speaking, seminars, and event participation should be assessed
+
+Recognize professionals who contribute as speakers, trainers, panelists, workshop leaders, mentors, or technical demonstrators.
+
+Possible evidence:
+- Event organizer or institution announcement.
+- Official event page, agenda, speaker profile, or archived event listing.
+- Organizer confirmation.
+- Presentation slides, session materials, recordings, or photographs where authorized.
+- A description of the topic, audience, date, and the candidate's role.
+- Evidence of repeated teaching, mentoring, or workshop delivery.
+
+Distinguish the nature of participation:
+- Speaker or presenter.
+- Panelist or discussion contributor.
+- Workshop or training facilitator.
+- Host or moderator.
+- Attendee or participant.
+
+Do not treat attendance as equivalent to speaking. Do not award points merely for the number of event appearances, event size, a prestigious-sounding event name, or a photograph on a stage. Assess the substance, relevance, quality, and evidence of the contribution. An organizer-confirmed small technical workshop may be more meaningful than an unverified claim of speaking at a large event.
+
+Do not imply that an event appearance proves SEO expertise by itself. It is evidence of knowledge sharing and professional contribution, not a substitute for project evidence or technical assessment.
+
+### 17.4 Apply these contributions within the existing ranking model
+
+Facebook activity, community participation, speaking, teaching, and other knowledge-sharing work should normally be assessed under **Knowledge and industry contribution (10 points)** in the individual professional scoring model.
+
+Do not create extra points on top of the 100-point model simply because a candidate is active on multiple platforms. Do not count the same contribution more than once across articles, social posts, presentations, and event records.
+
+The existing criterion should assess quality, usefulness, originality, accuracy, relevance, and consistency—not popularity or quantity. A candidate who contributes mainly through Facebook or local Bangladeshi events should have a fair opportunity to demonstrate this criterion.
+
+Candidates should not be penalized for having limited public content if they demonstrate expertise through strong project evidence and other criteria. Public speaking and social-media activity are not mandatory eligibility requirements.
+
+### 17.5 Evidence review and fair access
+
+For each submitted contribution, record:
+- Platform or event type.
+- Link, title, date, and topic.
+- Candidate's role and claimed contribution.
+- Whether the material is publicly accessible or privately submitted for review.
+- Evidence source and verification method.
+- Reviewer's assessment of quality and relevance.
+- Any limitations, translation needs, or uncertainty.
+
+Reviewers may use public links, organizer confirmations, submitted materials, or other reasonable corroboration. A screenshot alone should not be treated as conclusive proof if the underlying contribution or event can reasonably be checked.
+
+Respect privacy, consent, copyright, and platform access rules. Do not scrape private groups, access closed communities without authorization, or publish private discussions and member details. Do not require candidates to disclose private group membership or personal conversations.
+
+### 17.6 Future discovery and community recognition features
+
+Potential future directory features may include:
+- A knowledge-sharing or community-contribution section on professional profiles.
+- Links to selected educational Facebook posts, videos, articles, and technical discussions.
+- A speaking and event history with verified roles and dates.
+- Separate recognition for educators, speakers, researchers, mentors, and community contributors.
+- Interviews or community spotlights that explain a person's contribution with context.
+
+These should be optional profile features, not automatic ranking boosts. Any recognition label must have published criteria and supporting evidence. Do not create a popularity leaderboard based on social engagement.
+
+### 17.7 Automation boundaries for social and event evidence
+
+Automation may:
+- Check whether a submitted public URL is reachable.
+- Record submitted links, dates, titles, and evidence metadata.
+- Detect repeated links or duplicate submissions.
+- Extract event details from submitted public pages for reviewer confirmation.
+- Prepare a contribution portfolio for the reviewer.
+
+AI may summarize submitted posts, presentations, or event materials and suggest how they relate to the rubric. It must cite the supplied material and indicate uncertainty.
+
+Human reviewers must determine whether the contribution is genuinely the candidate's, whether the content is useful and technically sound, what role the candidate played at an event, and how much weight it deserves. Do not use automated scraping or engagement metrics to assign contribution scores.
+
+### 17.8 Decisions requiring owner approval
+
+Before launch, approve:
+- Which social platforms and community formats may be submitted as evidence.
+- Whether private or closed-group evidence may be reviewed and under what consent and privacy safeguards.
+- Accepted evidence for speaker, trainer, panelist, mentor, and organizer roles.
+- How Bangla-language contributions will be reviewed consistently.
+- Whether community contribution and speaking recognition will appear on public profiles.
+- Whether any separate awards or recognition categories will be introduced.
+
+Until approved, this section is a planning proposal. It does not authorize scraping social platforms, joining private groups, contacting event organizers, collecting candidate data, or assigning ranking scores.
+

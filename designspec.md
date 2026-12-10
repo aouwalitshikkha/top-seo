@@ -436,7 +436,7 @@ Obtain explicit owner approval for a defined implementation scope before beginni
 
 ## 15. High-fidelity MVP visual specification
 
-**Status:** Working visual direction selected by the owner; detailed screen designs remain subject to review.  
+**Status:** Visual baseline approved by the owner on 10 December 2026; detailed page content and component specifications continue below.  
 **Design mode:** Light editorial directory.  
 **Reference baseline:** Navy-and-blue palette, neutral surfaces, clear typography, restrained component styling.  
 **Scope:** Public-facing Phase 1 MVP only.
@@ -608,4 +608,104 @@ Review in this order:
 8. Shared component states and accessibility pass.
 
 The design is ready for owner review when all MVP screens, mobile adaptations, and key states are represented consistently. Frontend implementation still requires a separate explicit authorization.
+
+
+
+## 16. Homepage visual baseline approval and component specification
+
+**Approval record:** The owner approved the navy-and-blue editorial visual baseline and the refined homepage desktop/mobile concept on 10 December 2026. This approval covers the visual direction and homepage layout as a design baseline; it is not approval to begin frontend implementation or to publish unreviewed content.
+
+### 16.1 Approved visual decisions
+
+- Use the light editorial direction with navy and blue as the primary brand colors.
+- Use a white header, restrained typography, pale neutral surfaces, subtle borders, and clear primary/secondary actions.
+- Use a desktop horizontal navigation and a compact mobile header with an accessible menu.
+- Use a two-column desktop hero with concise directory-focused copy and optional Bangladesh-relevant imagery; stack the hero vertically on mobile.
+- Keep discovery paths for professionals and companies equally clear.
+- Use service/expertise tiles as a secondary discovery route.
+- Keep the listing submission and profile-claim actions visible without making them dominate the page.
+- Keep the design calm and informational; avoid social-network patterns and promotional clutter.
+
+### 16.2 Homepage component order
+
+1. **Global header**
+   - Text wordmark.
+   - Links: Home, SEO Professionals, SEO Companies, About.
+   - Search entry point where it does not duplicate the hero search.
+   - “Submit a Listing” primary action.
+   - “Claim a Profile” secondary action.
+   - Mobile menu with keyboard and screen-reader support.
+
+2. **Hero**
+   - Eyebrow: “Bangladesh SEO Directory”.
+   - Suggested headline: “Find SEO Professionals and Companies in Bangladesh”.
+   - Supporting copy: “Discover SEO professionals and agencies in Bangladesh, compare their expertise, and connect with the right partner for your business.”
+   - Primary action: “Find Professionals”.
+   - Secondary action: “Find Companies”.
+   - Optional contextual image. It must not obscure text, reduce contrast, or make the page feel like a tourism site.
+   - The hero does not need a large global search field if the two clear discovery actions are retained; if search is included, it must search the actual supported directory fields.
+
+3. **Directory explanation strip**
+   - Four concise value statements, with no numerical claims:
+     - “Curated Directory” — SEO professionals and companies in one place.
+     - “Clear Listing Process” — submission and review steps are explained.
+     - “Transparent Information” — profile information and its source are clearly labelled.
+     - “Bangladesh Focused” — built around the local SEO and digital industry.
+   - Do not say every profile is verified, every claim is approved, or every listing has been independently reviewed unless the relevant workflow actually establishes that fact.
+
+4. **Explore by Expertise**
+   - Display a compact set of supported categories, such as Technical SEO, Local SEO, E-commerce SEO, International SEO, Content SEO, and AI Search / GEO.
+   - Each tile links to a working directory filter or a category page only when sufficient approved listings exist.
+   - Do not display category counts unless generated from current published records.
+
+5. **Listing-owner call to action**
+   - Heading: “List Your Profile or Company”.
+   - Short explanation of who can submit a listing.
+   - Actions: “Submit a Listing” and “Claim Your Profile”.
+   - Do not imply that submission guarantees publication or verification.
+
+6. **How the directory works**
+   - Step 1: Discover professionals or companies.
+   - Step 2: Review profile details and understand what information is owner-provided or checked.
+   - Step 3: Contact a provider using their chosen public contact method.
+   - Do not claim a formal verification process is complete in MVP if only basic listing review is active.
+
+7. **Transparency statement**
+   - Concise explanation that listing inclusion is not a ranking or endorsement.
+   - Link to About / Transparency for review, claim, correction, and status explanations.
+
+8. **Footer**
+   - Essential directory links, About / Transparency, contact route, and approved policy links.
+   - No Resources or Community destinations in MVP.
+
+### 16.3 Homepage content and data safeguards
+
+- Do not show invented directory totals, profile counts, company counts, review counts, or user statistics.
+- Do not show sample names, portraits, company logos, testimonials, client logos, case studies, or profile cards as if they were real listings.
+- If the directory has no approved public profiles yet, replace featured-profile sections with a useful explanation and discovery links.
+- Do not use “Verified Profiles”, “Verified Experts”, “Top SEO”, “Best”, or similar endorsement language as a generic homepage claim.
+- Any future status shown on the homepage must be tied to an actual recorded status and linked to its plain-language explanation.
+- Do not display star ratings, rank positions, public scores, or popularity indicators in MVP.
+- Use authentic, properly licensed imagery or a neutral abstract visual; do not treat generated sample profile content as real directory data.
+
+### 16.4 Desktop and mobile acceptance
+
+**Desktop**
+- The hero uses a balanced text/image composition with enough space for the heading and both discovery actions.
+- The value strip is concise and does not resemble a fabricated KPI dashboard.
+- Expertise tiles form a clean, responsive row or grid.
+- Listing-owner actions are visible but secondary to visitor discovery.
+- Sections use consistent content width and spacing.
+
+**Mobile**
+- Header, hero heading, supporting copy, and discovery actions appear in a clear vertical sequence.
+- Primary and secondary actions are full-width or otherwise comfortably tappable.
+- Hero image follows the actions or is cropped to a low-height supporting visual.
+- Value statements wrap into a readable grid or stack; no horizontal scrolling.
+- Expertise tiles use a two-column grid where space allows, otherwise a single column.
+- Listing-owner actions remain visible and do not interrupt the main discovery journey.
+
+### 16.5 Approval boundary and remaining review
+
+The owner has approved the visual baseline, not every final word, image asset, category, or data field. Final copy, logo/wordmark, imagery licensing, exact category availability, and actual directory data remain subject to review. The next design task is to finalize the homepage content and component-level states, then apply the approved visual system to the remaining MVP screens.
 

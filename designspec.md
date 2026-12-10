@@ -3,7 +3,7 @@
 **Document type:** Product and interface design requirements  
 **Status:** Proposed design specification for owner review  
 **Scope:** Planning and design only; no frontend implementation is authorized  
-**Related documents:** [agent.md](./agent.md) · [moderatorguideline.md](./moderatorguideline.md)
+**Related documents:** [agent.md](./agent.md) · [moderatorguideline.md](./moderatorguideline.md) · [wireframes.md](./wireframes.md)
 
 ---
 
@@ -370,6 +370,8 @@ Community is the final phase. Later design work may add:
 Do not include community feeds, discussion controls, messaging, or community moderation in the MVP prototype.
 
 ## 11. MVP design deliverables
+
+The low-fidelity page layouts, sitemap, and core interaction flows are documented in [wireframes.md](./wireframes.md). Review that document alongside this specification before high-fidelity design begins.
 
 The design phase should produce:
 1. Confirmed MVP sitemap and navigation.

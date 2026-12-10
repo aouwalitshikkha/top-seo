@@ -400,3 +400,390 @@ Do not silently decide these items:
 The owner has approved the **hybrid directory/community/rankings direction**, serving both businesses and SEO professionals, listing both Bangladesh-based individuals and companies, with English as the initial language.
 
 This file records the current strategy and proposed requirements. **Planning documentation is the only authorized work at this stage. Do not begin implementation.** Wait for the owner's next instruction and obtain explicit approval of a defined implementation scope before coding or configuring anything.
+
+
+## 15. Detailed SEO professional ranking plan (proposed — not yet approved for publication)
+
+This section expands the editorial ranking requirements into an operational planning framework for the individual SEO professional ranking. It is a proposal for validation, not a final public policy and not an instruction to publish rankings or assign scores now.
+
+### 15.1 Ranking purpose and principles
+
+The ranking should help businesses identify SEO professionals with demonstrated ability and help credible professionals receive recognition for their work.
+
+The ranking must:
+- Prioritize demonstrated SEO ability and evidence over popularity.
+- Reward quality and relevance of work, not the number of claims a person makes.
+- Be fair to specialists, independent consultants, in-house professionals, educators, and emerging professionals.
+- Compare like with like where possible.
+- Be transparent about criteria, evidence limits, evaluation dates, and editorial judgment.
+- Avoid implying that a score guarantees future results or predicts how Google will rank a client's website.
+- Remain independent of paid listings, advertising, sponsorships, and subscription status.
+
+The primary ranking should measure demonstrated professional capability. Public recognition and reputation may contribute, but must remain a limited part of the score.
+
+### 15.2 Proposed overall score: 100 points
+
+Use the following initial weighting for an individual SEO professional. These weights replace the earlier rough 25/20/20/15/10/10 proposal in Section 5.4 for planning purposes. They remain provisional until tested and approved.
+
+| Criterion | Weight | What is evaluated |
+|---|---:|---|
+| Proven SEO results | 30 | Quality and credibility of documented outcomes, organic performance improvements, conversions or leads where relevant, and successful resolution of SEO problems |
+| Technical and strategic expertise | 20 | Ability to diagnose, explain, and plan SEO work across relevant technical, content, analytical, and strategic areas |
+| Case studies and project experience | 15 | Quality, complexity, relevance, clarity, and verifiability of completed projects |
+| Professional experience | 10 | Relevant responsibilities, depth of hands-on work, and consistency of professional practice |
+| Knowledge and industry contribution | 10 | Original research, useful articles, educational material, talks, mentoring, and constructive community contribution |
+| Professional reputation | 10 | Credible independent references, authentic client feedback, and relevant professional recommendations |
+| Transparency and professional conduct | 5 | Accuracy of claims, disclosure of limitations and conflicts, ethical practices, and clarity about the person's own contribution |
+| **Total** | **100** | |
+
+Do not award points simply because a professional has many followers, a large personal website, a high domain authority, many backlinks, a large number of certificates, or a long list of clients. Evaluate relevance and evidence quality.
+
+### 15.3 Scoring scale and calculation
+
+Reviewers should assign a criterion-level evidence rating from 0 to 5:
+
+| Rating | Label | General interpretation |
+|---:|---|---|
+| 0 | No evidence | No usable evidence was submitted or found |
+| 1 | Very limited | Unsupported assertion or weak, incomplete evidence |
+| 2 | Basic | Some relevant evidence, but important context or corroboration is missing |
+| 3 | Good | Relevant evidence with reasonable context and a clear explanation |
+| 4 | Strong | Detailed, consistent evidence with meaningful corroboration |
+| 5 | Excellent | High-quality, specific, well-contextualized evidence with strong independent corroboration where feasible |
+
+Calculate criterion points as:
+
+**Criterion points = (criterion rating ÷ 5) × criterion weight**
+
+Add the seven criterion results to produce a score out of 100. Retain the individual criterion ratings and evidence notes; never store only the final total.
+
+A score of 0 means no evidence was available for that criterion. It does not automatically mean the professional lacks that capability. The public methodology must explain this distinction.
+
+Do not calculate or publish an overall score if the minimum evidence threshold in Section 15.7 is not met. Show “Insufficient evidence for ranking” instead.
+
+### 15.4 Detailed assessment guidance
+
+#### A. Proven SEO results — 30 points
+
+Evaluate:
+- Whether the starting situation and problem are clearly described.
+- Whether the professional explains their own role and the work they personally performed.
+- Whether results are supported by relevant dated evidence.
+- Whether changes are measured over an appropriate period.
+- Whether seasonality, migrations, algorithm updates, brand demand, paid campaigns, and other possible influences are acknowledged where relevant.
+- Whether business outcomes such as qualified leads or conversions are included when available and appropriate.
+- Whether the evidence is consistent with the explanation.
+
+Potential evidence:
+- Redacted Google Search Console exports or screenshots with dates and filters.
+- Redacted analytics reports where appropriate.
+- Before-and-after organic search data with comparable periods.
+- Documented technical fixes and subsequent validation.
+- Client-approved outcome summaries or references.
+- Publicly accessible case studies with enough context to assess the claim.
+
+Do not treat a traffic increase alone as proof that one person caused the increase. Do not require every project to disclose confidential revenue, conversion, or client data.
+
+#### B. Technical and strategic expertise — 20 points
+
+Evaluate relevant ability to:
+- Diagnose crawling, indexing, rendering, canonicalization, duplication, and site architecture issues.
+- Explain technical SEO trade-offs and prioritize fixes.
+- Conduct useful technical audits and communicate actionable recommendations.
+- Develop content, information architecture, internal linking, and search-intent strategies.
+- Use measurement and analysis appropriately.
+- Work with relevant tools and data without treating tool scores as proof of expertise.
+- Explain the limits and uncertainty of SEO recommendations.
+
+Evidence may include anonymized audit excerpts, technical explanations, diagnostic case studies, original research, presentations, or structured work samples. Do not require access to a client's private systems.
+
+#### C. Case studies and project experience — 15 points
+
+Evaluate:
+- Relevance and complexity of projects.
+- Clear problem, context, scope, actions, and outcome.
+- Clarity about the professional's own contribution versus the wider team.
+- Evidence supporting the claims.
+- Lessons learned, limitations, and what did not work.
+- Relevance to the claimed specialization.
+
+Repeated descriptions of the same project should not be counted as multiple independent projects.
+
+#### D. Professional experience — 10 points
+
+Evaluate:
+- Relevant roles and responsibilities.
+- Breadth or depth of hands-on SEO work.
+- Experience with different site types, industries, or technical environments where relevant.
+- Continuity and recency of relevant work.
+- Evidence or references supporting material claims.
+
+Years of experience alone should not determine the score. Do not assume that a person with more years is automatically more capable than a newer specialist.
+
+#### E. Knowledge and industry contribution — 10 points
+
+Evaluate the usefulness, originality, accuracy, and relevance of:
+- Technical articles and tutorials.
+- Original research and analysis.
+- Conference or seminar presentations.
+- Teaching, mentoring, and educational resources.
+- Constructive professional community contributions.
+
+Follower counts, post frequency, engagement totals, and self-published promotional content are not substitutes for quality. Do not require professionals to be public speakers or frequent content creators to qualify.
+
+#### F. Professional reputation — 10 points
+
+Evaluate:
+- Authentic, relevant client references.
+- Independent recommendations with identifiable context.
+- Credible testimonials that can be checked or corroborated.
+- Evidence of reliable communication and professional delivery.
+- Patterns of substantiated complaints or unresolved concerns, handled fairly and with a right of response.
+
+Do not use anonymous or unverifiable reviews as decisive evidence. Do not allow a competitor's allegation to reduce a score without a documented, fair review process. Do not publish allegations or private disputes as ranking explanations.
+
+#### G. Transparency and professional conduct — 5 points
+
+Evaluate:
+- Accurate representation of qualifications, clients, results, and experience.
+- Disclosure of team involvement and subcontracted work.
+- Clear distinction between verified facts and personal claims.
+- Appropriate permission to use client names, logos, screenshots, and case studies.
+- Disclosure of commercial relationships and conflicts of interest.
+- Professional handling of corrections and evidence requests.
+
+### 15.5 Evidence quality and verification
+
+For every material claim, record:
+- Claim being evaluated.
+- Evidence type and source.
+- Date or period covered.
+- Whether evidence is public, owner-submitted, client-confirmed, or independently corroborated.
+- Reviewer assessment and limitations.
+- Whether sensitive information was redacted.
+- Review date and evidence expiry/recheck date where appropriate.
+
+Use a practical evidence classification:
+
+1. **Self-reported:** supplied by the professional without corroboration.
+2. **Document-supported:** supported by relevant documents, screenshots, exports, or work samples.
+3. **Independently corroborated:** checked against a credible independent source or confirmed by an authorized client/reference.
+4. **Publicly verifiable:** can be checked through a reliable public source.
+
+These evidence labels describe the evidence, not the person's overall quality. Do not expose confidential evidence publicly. Publish only an appropriate summary of what was reviewed.
+
+A claimed profile, identity-verified badge, or business-verified badge must not automatically increase the ranking score. Identity verification establishes identity; it does not establish SEO ability.
+
+### 15.6 Eligibility for the individual professional ranking
+
+Before a professional is considered, require:
+- A profile that meets the published individual listing eligibility rules.
+- A credible connection to Bangladesh under the directory's approved geographic policy.
+- A sufficiently complete professional profile.
+- At least one relevant project, work sample, or other substantive evidence of SEO practice.
+- Agreement to the ranking's evidence, privacy, and editorial rules.
+- No unresolved material issue that makes fair evaluation impossible.
+
+The exact minimum evidence threshold, eligible professional categories, and geographic connection test require owner approval before launch.
+
+Do not exclude a capable professional solely because they are freelance, work remotely, are employed in-house, are early-career, or have limited public visibility. If evidence is insufficient, use “Insufficient evidence for ranking” rather than a negative judgment.
+
+### 15.7 Minimum evidence gate
+
+A numerical score should be published only when:
+- The profile has enough information to identify the professional and their relevant work.
+- At least one meaningful project or work sample has been reviewed.
+- The reviewer can assess the professional's own contribution.
+- There is sufficient evidence to score the major criteria fairly.
+- The evidence is not obviously contradictory, misleading, or unlawfully obtained.
+
+A possible launch rule to test is: evidence must be available for Proven SEO Results and at least three other criteria, including at least one project or technical work sample. This is a proposal, not an approved threshold.
+
+Where the minimum gate is not met:
+- Do not assign a public overall score.
+- Do not place the person in a numbered ranking.
+- Allow the person to improve the profile and submit additional evidence.
+- Explain what type of evidence is missing without exposing internal reviewer notes.
+
+### 15.8 Separate rankings by specialization
+
+The overall ranking should not be the only way users discover expertise. Create specialization rankings only when there are enough eligible candidates and enough comparable evidence.
+
+Potential categories:
+- Technical SEO.
+- Local SEO.
+- E-commerce SEO.
+- International SEO.
+- Enterprise SEO.
+- Programmatic SEO.
+- Content SEO.
+- SEO analytics and measurement.
+- Semantic SEO.
+- AI Search / GEO.
+
+For a specialization ranking:
+- Define the specialization and its boundaries.
+- Use the same core principles but assess specialization-specific evidence more deeply.
+- Require relevant projects or work samples in that specialization.
+- Avoid publishing a category page with too few credible candidates.
+- State that a specialization ranking is not a general ranking of all SEO ability.
+
+A professional may appear in multiple specializations only when the evidence supports each one.
+
+### 15.9 Emerging professional recognition
+
+An optional “Emerging SEO Professionals” list may recognize people with a shorter professional history but promising, well-supported work.
+
+This should be a separate recognition program, not a shortcut into the main ranking. Define an experience window and eligibility rules before use. Evaluate quality of work, learning, transparency, and evidence rather than age or social popularity. Do not label people “best” based only on potential.
+
+### 15.10 Tie-breaking and close scores
+
+If two candidates have equal or nearly equal scores:
+1. Compare evidence quality and corroboration.
+2. Compare the Proven SEO Results criterion.
+3. Compare the relevant specialization evidence for the ranking in question.
+4. Have a second reviewer independently assess the candidates.
+5. If a meaningful distinction cannot be supported, publish a shared position or alphabetical ordering rather than inventing a difference.
+
+Do not use paid status, profile completeness unrelated to ranking evidence, follower count, or submission date as tie-breakers.
+
+### 15.11 Review process and editorial governance
+
+Recommended workflow:
+1. Confirm candidate eligibility.
+2. Gather and classify evidence.
+3. Assign a primary reviewer.
+4. Score each criterion with written rationale.
+5. Conduct a second review for shortlisted candidates and any disputed or unusually high/low scores.
+6. Check conflicts of interest.
+7. Give candidates a reasonable opportunity to correct factual errors before publication.
+8. Approve the final ranking through an editorial decision.
+9. Publish the methodology, evaluation period, last-reviewed date, and evidence limitations.
+10. Retain an internal audit record.
+
+Reviewers must disclose personal, professional, financial, client, employment, or competitive relationships that could affect impartiality. A conflicted reviewer must not score or approve the affected candidate.
+
+Do not allow a candidate to buy, negotiate, or exchange favors for a ranking position. Commercial staff must not control editorial scoring.
+
+### 15.12 Review frequency, updates, and appeals
+
+Proposed operating policy:
+- Review published rankings at least every six months.
+- Reassess sooner when credible new evidence, a material correction, a profile change, or a substantiated complaint could affect eligibility or scoring.
+- Display the evaluation period and last-reviewed date.
+- Keep a dated record of score changes and ranking methodology versions.
+- Do not silently change a published score.
+- Provide a clear factual correction and appeal channel.
+- Have a different reviewer examine an appeal where practical.
+- Explain the outcome to the affected professional.
+- Remove or suspend a ranking entry when eligibility or evidence can no longer be responsibly supported.
+
+A ranking is an editorial assessment at a point in time, not a permanent certification.
+
+### 15.13 Public ranking page and profile display
+
+A public ranking entry may display:
+- Rank or shared position.
+- Professional name and profile link.
+- Professional headline and location.
+- Main specialization.
+- Overall score, only if the scoring system and minimum evidence gate are approved and met.
+- Short evidence-based editorial summary.
+- Verification status with a clear explanation.
+- Evaluation period and last-reviewed date.
+- Link to the ranking methodology and correction/appeal policy.
+
+Avoid exposing:
+- Private evidence files.
+- Client confidential data.
+- Personal contact details not approved for publication.
+- Internal reviewer deliberations.
+- Sensitive identity documents.
+- Unsubstantiated negative comments.
+
+Consider showing criterion-level scores only if the evidence and explanation are sufficiently robust. A total score without context may create false precision.
+
+### 15.14 Commercial independence and prohibited ranking advantages
+
+The following must never directly increase an editorial score or guarantee a ranking:
+- Paid subscription or premium profile.
+- Sponsored or featured placement.
+- Advertising spend.
+- Referral commissions.
+- Reciprocal links.
+- Social follower counts or raw engagement.
+- Domain Rating, Domain Authority, or backlink counts on their own.
+- Number of profile views or directory reviews.
+- Unverified claims of client count, revenue, traffic, or ranking wins.
+- Personal relationships with the directory owner or reviewers.
+
+If the directory later sells promotion, label it clearly and display it separately from organic ranking positions. The same scoring rules must apply to paying and non-paying candidates.
+
+### 15.15 Fairness, limitations, and safeguards
+
+Recognize that SEO outcomes depend on many factors, including client resources, website history, competition, implementation capacity, market conditions, and search-engine changes. A professional may make strong contributions without having full control over the final outcome.
+
+Therefore:
+- Assess the quality of reasoning and work as well as outcomes.
+- Consider project context and the professional's actual level of control.
+- Do not penalize someone merely because a client did not implement recommendations.
+- Do not reward someone for results they cannot reasonably attribute to their own work.
+- Provide equivalent evidence options for people whose clients cannot disclose analytics publicly.
+- Allow redacted evidence and private review.
+- Avoid bias toward large agencies, famous clients, English-only publications, or people with high public visibility.
+- Use consistent criteria and reviewer guidance.
+- Monitor scoring patterns for systematic bias.
+- Make clear that the ranking is not a guarantee, certification, hiring recommendation, or endorsement of every service offered.
+
+### 15.16 Separate framework for SEO companies
+
+Do not apply the individual professional score unchanged to companies. A company ranking needs its own approved methodology because the unit being evaluated is a team and organization rather than one person's expertise.
+
+Potential company criteria to research and design separately:
+- Demonstrated client outcomes and case-study evidence.
+- Team capability and relevant specialist coverage.
+- Delivery process, quality assurance, and reporting.
+- Relevant industry and technical experience.
+- Client references and reputation.
+- Transparency, contracts, communication, and ethical conduct.
+- Business identity and operational legitimacy.
+
+A company must not receive a higher score simply because it has more employees, a larger office, a larger advertising budget, or a more famous brand. Identify which team members performed the work in submitted case studies. Keep company verification separate from performance assessment.
+
+### 15.17 Pilot and validation before public launch
+
+Do not publish a national ranking immediately using untested weights.
+
+Recommended pilot:
+1. Build a small, diverse test cohort of approximately 20–30 consenting or otherwise appropriately researched professionals.
+2. Include different experience levels, specializations, work models, and geographic locations.
+3. Collect evidence using the same instructions for every candidate.
+4. Have at least two reviewers score a sample independently.
+5. Compare reviewer agreement and investigate large scoring differences.
+6. Check whether the model unfairly favors public visibility, agency employment, large clients, or one specialization.
+7. Test whether evidence can realistically be checked without collecting excessive personal or confidential data.
+8. Adjust the criteria and weights based on documented findings.
+9. Publish the final methodology and effective date before the first public ranking.
+10. Reassess the model after the first review cycle.
+
+Do not imply that a pilot score is an official public ranking. Do not publish candidate information without an appropriate lawful basis and privacy review.
+
+### 15.18 Ranking policy decisions requiring owner approval
+
+Before implementation or public publication, the owner must approve:
+- The final purpose and name of each ranking.
+- Eligibility rules and Bangladesh connection criteria.
+- Final weights and criterion definitions.
+- Minimum evidence gate.
+- Whether public numerical scores will be shown.
+- Whether criterion-level scores will be shown.
+- Accepted evidence and private-review procedures.
+- Reviewer count, independence, and conflict-of-interest rules.
+- Tie-breaking and appeal procedures.
+- Review cadence and methodology versioning.
+- Candidate notification and consent/privacy approach.
+- Whether an emerging-professional list will exist.
+- Separate methodology and minimum candidate count for company rankings.
+- The first ranking's evaluation period and publication date.
+
+Until these decisions are approved, treat all weights, thresholds, examples, and workflows in this section as planning proposals only. No person or company should be scored, ranked, contacted, or publicly described as a ranking candidate based solely on this planning document.

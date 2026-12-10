@@ -437,7 +437,7 @@ The proposed threshold in agent.md—evidence for Proven SEO Results and at leas
 
 If the gate is not met, use **Insufficient evidence for ranking**. Do not assign zero to every criterion merely because evidence is missing.
 
-## 10. Individual ranking scorecard — 100 points
+## 11. Individual ranking scorecard — 100 points
 
 Use the individual scoring model in agent.md. Until the owner approves the final methodology, these weights are provisional and must not be used for an official public ranking.
 
@@ -561,7 +561,7 @@ For every criterion, record:
 
 A score sheet containing only numbers is incomplete.
 
-## 11. Facebook, Bangla, seminars, and local community evidence
+## 12. Facebook, Bangla, seminars, and local community evidence
 
 Bangladesh's SEO community may share knowledge mainly through Facebook and local events. Personal websites and international publications must not be treated as the only acceptable evidence.
 
@@ -586,7 +586,7 @@ Record the event, date, topic, audience, and candidate's role. A stage photograp
 
 The same contribution may be shared as a Facebook post, video, and seminar presentation. Do not award points multiple times as if these were separate contributions unless the candidate demonstrates distinct work or value in each format.
 
-## 12. Fairness and conflicts of interest
+## 13. Fairness and conflicts of interest
 
 ### 12.1 Prohibited scoring influences
 
@@ -624,7 +624,7 @@ If yes or uncertain:
 - Discuss large differences using evidence and criterion definitions.
 - Preserve initial reviews and the final resolution.
 
-## 13. Company ranking is separate
+## 14. Company ranking is separate
 
 Do not use the individual scorecard to rank SEO companies.
 
@@ -641,7 +641,7 @@ Identify the team members who performed the work. Do not assume the company owne
 
 Until a company-specific methodology is approved, moderators may review company directory eligibility but must not invent a company ranking score.
 
-## 14. Second review and escalation
+## 15. Second review and escalation
 
 A second independent review or senior editorial decision is required for:
 - Candidates shortlisted for a national or major category ranking.
@@ -656,7 +656,7 @@ A second independent review or senior editorial decision is required for:
 
 Escalate immediately if a case involves threats, doxxing, sensitive personal information, suspected fraud, legal requests, or risk of harm. Do not investigate beyond your authority or share the material broadly.
 
-## 15. Appeals and corrections
+## 16. Appeals and corrections
 
 Candidates should be able to:
 - Correct factual errors in a profile.
@@ -677,7 +677,7 @@ Appeal process:
 
 An appeal is not a negotiation over a preferred score or ranking position. Do not promise a changed result.
 
-## 16. Required review record
+## 17. Required review record
 
 Every substantive moderation or ranking decision should record:
 
@@ -698,7 +698,7 @@ Every substantive moderation or ranking decision should record:
 
 Keep private evidence and reviewer notes in restricted storage. Never put confidential evidence or internal reviewer deliberations in public profile content.
 
-## 17. Moderator message templates
+## 18. Moderator message templates
 
 ### 17.1 Profile approved
 
@@ -774,7 +774,7 @@ We have received your request for reconsideration. The matter will be reviewed u
 
 We will communicate the outcome and the reason for the decision.
 
-## 18. Moderator training and quality assurance
+## 19. Moderator training and quality assurance
 
 Before reviewing live submissions, moderators should:
 - Read agent.md, this handbook, and the approved public policies.
@@ -794,7 +794,7 @@ During operation:
 
 If reviewers consistently disagree, improve the rubric or evidence instructions rather than forcing artificial agreement.
 
-## 19. Owner decisions required before operational use
+## 20. Owner decisions required before operational use
 
 The project owner must approve:
 - Final eligibility rules for individuals and companies.

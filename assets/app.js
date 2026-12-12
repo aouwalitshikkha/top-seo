@@ -419,6 +419,38 @@
     });
   }
 
+  /* ----------------------------------------------------------- vote flow */
+  var voteForm = document.getElementById("voteForm");
+  if (voteForm) {
+    var voteConfirmation = document.getElementById("voteConfirmation");
+    var voteNomineeName = document.getElementById("voteNomineeName");
+    var voteNomineeField = document.getElementById("voteNomineeField");
+
+    voteForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      var selected = voteForm.querySelector('input[name="nominee"]:checked');
+      if (!selected) {
+        voteForm.reportValidity();
+        return;
+      }
+
+      if (voteNomineeName) voteNomineeName.textContent = selected.getAttribute("data-nominee-name") || "";
+      if (voteNomineeField) voteNomineeField.textContent = selected.getAttribute("data-nominee-field") || "";
+
+      voteForm.hidden = true;
+      if (!voteConfirmation) return;
+      voteConfirmation.hidden = false;
+
+      var heading = voteConfirmation.querySelector("h2");
+      if (heading) {
+        heading.setAttribute("tabindex", "-1");
+        heading.focus({ preventScroll: true });
+      }
+      voteConfirmation.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
   /* -------------------------------------------------- correction request */
   var correctionForm = document.getElementById("correctionForm");
   if (correctionForm) {

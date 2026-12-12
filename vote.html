@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142B45">
+  <meta name="description" content="Vote for the BD SEO Award 2026 People's Choice. Choose one of the six field winners. One verified vote per person; the vote is separate from the editorial awards.">
+  <title>People's Choice Vote 2026 — BD SEO Award</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/tailwind.config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body class="bg-[#F1F5F9] text-[#172B3A] antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-4 focus:py-3 focus:text-navy-900 focus:shadow-soft">Skip to content</a>
+
+  <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-5 py-3.5 lg:px-8">
+      <a href="index.html" class="flex items-center gap-2.5" aria-label="BD SEO Award — home">
+        <span class="grid h-10 w-10 place-items-center rounded-xl bg-navy-900 text-[13px] font-extrabold tracking-tight text-white">BD</span>
+        <span class="leading-tight">
+          <span class="block text-[15px] font-extrabold tracking-tight text-navy-900">BD SEO Award</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-[.18em] text-slate-500">Bangladesh</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-0.5 lg:flex" aria-label="Main navigation">
+        <a class="rounded-lg px-2.5 py-2 text-[13px] font-semibold text-slate-600 transition hover:bg-slate-50 hover:text-brand-700 xl:px-3 xl:text-sm" href="index.html">Home</a>
+        <a class="rounded-lg bg-slate-50 px-2.5 py-2 text-[13px] font-semibold text-navy-900 xl:px-3 xl:text-sm" href="awards.html" aria-current="page">Awards</a>
+        <a class="rounded-lg px-2.5 py-2 text-[13px] font-semibold text-slate-600 transition hover:bg-slate-50 hover:text-brand-700 xl:px-3 xl:text-sm" href="professionals.html">SEO Professionals</a>
+        <a class="rounded-lg px-2.5 py-2 text-[13px] font-semibold text-slate-600 transition hover:bg-slate-50 hover:text-brand-700 xl:px-3 xl:text-sm" href="companies.html">SEO Companies</a>
+        <a class="rounded-lg px-2.5 py-2 text-[13px] font-semibold text-slate-600 transition hover:bg-slate-50 hover:text-brand-700 xl:px-3 xl:text-sm" href="resources.html">Resources</a>
+        <a class="rounded-lg px-2.5 py-2 text-[13px] font-semibold text-slate-600 transition hover:bg-slate-50 hover:text-brand-700 xl:px-3 xl:text-sm" href="about.html">About</a>
+      </nav>
+
+      <div class="hidden items-center gap-2 lg:flex">
+        <a href="claim-profile.html" class="hidden rounded-lg px-3 py-2 text-sm font-semibold text-navy-900 transition hover:bg-slate-50 hover:text-brand-700 xl:inline-flex">Claim a Profile</a>
+        <a href="submit-listing.html" class="inline-flex rounded-lg bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700">Submit a Listing</a>
+      </div>
+
+      <button id="menuButton" type="button" class="grid h-11 w-11 place-items-center rounded-lg border border-slate-200 text-navy-900 transition hover:bg-slate-50 lg:hidden" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg id="menuOpenIcon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="menuCloseIcon" hidden aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+
+    <div id="mobileMenu" hidden class="border-t border-slate-100 bg-white px-5 py-4 lg:hidden">
+      <nav class="mx-auto flex max-w-[1200px] flex-col gap-1" aria-label="Mobile navigation">
+        <a class="rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" href="index.html">Home</a>
+        <a class="rounded-lg bg-slate-50 px-3 py-3 text-sm font-semibold text-navy-900" href="awards.html" aria-current="page">Awards</a>
+        <a class="rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" href="professionals.html">SEO Professionals</a>
+        <a class="rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" href="companies.html">SEO Companies</a>
+        <a class="rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" href="resources.html">Resources</a>
+        <a class="rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" href="about.html">About &amp; transparency</a>
+        <a class="rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" href="claim-profile.html">Claim a Profile</a>
+        <a class="mt-2 rounded-lg bg-brand-600 px-4 py-3 text-center text-sm font-semibold text-white hover:bg-brand-700" href="submit-listing.html">Submit a Listing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="border-b border-slate-200 bg-white">
+      <div class="mx-auto max-w-[1200px] px-5 pt-8 pb-10 lg:px-8">
+        <nav aria-label="Breadcrumb" class="text-[13px] text-slate-600">
+          <ol class="flex flex-wrap items-center gap-2">
+            <li><a class="transition hover:text-brand-700" href="index.html">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a class="transition hover:text-brand-700" href="awards.html">Awards 2026</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page" class="font-semibold text-navy-900">People's Choice vote</li>
+          </ol>
+        </nav>
+        <div class="mt-6 grid gap-8 lg:grid-cols-[1.2fr_.8fr] lg:items-end">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-[.16em] text-brand-600">Audience vote</p>
+            <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-navy-900 sm:text-4xl lg:text-5xl">People's Choice 2026</h1>
+            <p class="mt-4 text-base leading-7 text-slate-600">Vote for the 2026 field winner whose work you found most useful. The People's Choice is a separate audience recognition; it does not change editorial scores, winners or rankings.</p>
+          </div>
+          <dl class="grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-5 text-sm sm:grid-cols-2">
+            <div>
+              <dt class="text-[11px] font-bold uppercase tracking-wide text-slate-500">Voting period</dt>
+              <dd class="mt-1 font-semibold text-navy-900">10 – 31 Dec 2026</dd>
+            </div>
+            <div>
+              <dt class="text-[11px] font-bold uppercase tracking-wide text-slate-500">One vote per person</dt>
+              <dd class="mt-1 font-semibold text-navy-900">Verified email required</dd>
+            </div>
+            <div>
+              <dt class="text-[11px] font-bold uppercase tracking-wide text-slate-500">Results</dt>
+              <dd class="mt-1 font-semibold text-navy-900">Published 8 Jan 2027</dd>
+            </div>
+            <div>
+              <dt class="text-[11px] font-bold uppercase tracking-wide text-slate-500">Nominees</dt>
+              <dd class="mt-1 font-semibold text-navy-900">Six 2026 field winners</dd>
+            </div>
+            <div class="sm:col-span-2">
+              <a href="awards.html" class="inline-flex items-center gap-1 text-[13px] font-bold text-brand-600 transition hover:text-brand-700">See the 2026 awards <span aria-hidden="true">→</span></a>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <div class="mx-auto max-w-[1200px] px-5 py-10 lg:px-8">
+      <div class="flex items-start gap-3 rounded-xl border border-blue-100 bg-blue-50 px-4 py-3 text-[13px] leading-5 text-navy-900" role="note">
+        <svg class="mt-0.5 h-4 w-4 shrink-0 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 11v5M12 8h.01"/></svg>
+        <p><span class="font-bold">Template preview:</span> nominees, dates and rules are sample content. This form does not record votes; it demonstrates the voting flow.</p>
+      </div>
+
+      <div class="mt-8 grid gap-8 lg:grid-cols-[1fr_320px] lg:items-start">
+        <div class="min-w-0">
+          <form id="voteForm" class="rounded-3xl border border-slate-200 bg-white p-5 sm:p-8">
+            <fieldset>
+              <legend class="text-xl font-extrabold tracking-tight text-navy-900">Choose one nominee</legend>
+              <p class="mt-2 text-sm leading-6 text-slate-600">Nominees are listed by award field, not ranked. Select one person; you can change your selection before submitting.</p>
+
+              <div class="mt-5 grid gap-3 sm:grid-cols-2">
+                <label class="block cursor-pointer">
+                  <input type="radio" name="nominee" value="ayesha-rahman" data-nominee-name="Ayesha Rahman" data-nominee-field="Technical SEO" class="peer sr-only" required>
+                  <span class="flex h-full items-start gap-3.5 rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-blue-300 peer-checked:border-brand-600 peer-checked:ring-2 peer-checked:ring-brand-600/20 peer-focus-visible:outline peer-focus-visible:outline-3 peer-focus-visible:outline-brand-600">
+                    <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-blue-50 text-sm font-extrabold text-brand-700">AR</span>
+                    <span class="min-w-0">
+                      <span class="block text-[11px] font-bold uppercase tracking-wide text-slate-500">Technical SEO · 2026 winner</span>
+                      <span class="mt-1 block font-bold text-navy-900">Ayesha Rahman</span>
+                      <span class="mt-0.5 block text-[13px] leading-5 text-slate-500">Technical SEO Consultant · Dhaka</span>
+                    </span>
+                  </span>
+                </label>
+
+                <label class="block cursor-pointer">
+                  <input type="radio" name="nominee" value="tanvir-hossain" data-nominee-name="Tanvir Hossain" data-nominee-field="Local SEO" class="peer sr-only" required>
+                  <span class="flex h-full items-start gap-3.5 rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-blue-300 peer-checked:border-brand-600 peer-checked:ring-2 peer-checked:ring-brand-600/20 peer-focus-visible:outline peer-focus-visible:outline-3 peer-focus-visible:outline-brand-600">
+                    <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-blue-50 text-sm font-extrabold text-brand-700">TH</span>
+                    <span class="min-w-0">
+                      <span class="block text-[11px] font-bold uppercase tracking-wide text-slate-500">Local SEO · 2026 winner</span>
+                      <span class="mt-1 block font-bold text-navy-900">Tanvir Hossain</span>
+                      <span class="mt-0.5 block text-[13px] leading-5 text-slate-500">Local SEO Specialist · Chattogram</span>
+                    </span>
+                  </span>
+                </label>
+
+                <label class="block cursor-pointer">
+                  <input type="radio" name="nominee" value="rakib-hasan" data-nominee-name="Rakib Hasan" data-nominee-field="E-commerce SEO" class="peer sr-only" required>
+                  <span class="flex h-full items-start gap-3.5 rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-blue-300 peer-checked:border-brand-600 peer-checked:ring-2 peer-checked:ring-brand-600/20 peer-focus-visible:outline peer-focus-visible:outline-3 peer-focus-visible:outline-brand-600">
+                    <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-blue-50 text-sm font-extrabold text-brand-700">RH</span>
+                    <span class="min-w-0">
+                      <span class="block text-[11px] font-bold uppercase tracking-wide text-slate-500">E-commerce SEO · 2026 winner</span>
+                      <span class="mt-1 block font-bold text-navy-900">Rakib Hasan</span>
+                      <span class="mt-0.5 block text-[13px] leading-5 text-slate-500">E-commerce SEO Consultant · Sylhet</span>
+                    </span>
+                  </span>
+                </label>
+
+                <label class="block cursor-pointer">
+                  <input type="radio" name="nominee" value="nusrat-jahan" data-nominee-name="Nusrat Jahan" data-nominee-field="Content SEO" class="peer sr-only" required>
+                  <span class="flex h-full items-start gap-3.5 rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-blue-300 peer-checked:border-brand-600 peer-checked:ring-2 peer-checked:ring-brand-600/20 peer-focus-visible:outline peer-focus-visible:outline-3 peer-focus-visible:outline-brand-600">
+                    <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-blue-50 text-sm font-extrabold text-brand-700">NJ</span>
+                    <span class="min-w-0">
+                      <span class="block text-[11px] font-bold uppercase tracking-wide text-slate-500">Content SEO · 2026 winner</span>
+                      <span class="mt-1 block font-bold text-navy-900">Nusrat Jahan</span>
+                      <span class="mt-0.5 block text-[13px] leading-5 text-slate-500">Content SEO Strategist · Dhaka</span>
+                    </span>
+                  </span>
+                </label>
+
+                <label class="block cursor-pointer">
+                  <input type="radio" name="nominee" value="farhana-akter" data-nominee-name="Farhana Akter" data-nominee-field="International SEO" class="peer sr-only" required>
+                  <span class="flex h-full items-start gap-3.5 rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-blue-300 peer-checked:border-brand-600 peer-checked:ring-2 peer-checked:ring-brand-600/20 peer-focus-visible:outline peer-focus-visible:outline-3 peer-focus-visible:outline-brand-600">
+                    <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-blue-50 text-sm font-extrabold text-brand-700">FA</span>
+                    <span class="min-w-0">
+                      <span class="block text-[11px] font-bold uppercase tracking-wide text-slate-500">International SEO · 2026 winner</span>
+                      <span class="mt-1 block font-bold text-navy-900">Farhana Akter</span>
+                      <span class="mt-0.5 block text-[13px] leading-5 text-slate-500">International SEO Lead · Dhaka</span>
+                    </span>
+                  </span>
+                </label>
+
+                <label class="block cursor-pointer">
+                  <input type="radio" name="nominee" value="imran-chowdhury" data-nominee-name="Imran Chowdhury" data-nominee-field="AI Search / GEO" class="peer sr-only" required>
+                  <span class="flex h-full items-start gap-3.5 rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-blue-300 peer-checked:border-brand-600 peer-checked:ring-2 peer-checked:ring-brand-600/20 peer-focus-visible:outline peer-focus-visible:outline-3 peer-focus-visible:outline-brand-600">
+                    <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-blue-50 text-sm font-extrabold text-brand-700">IC</span>
+                    <span class="min-w-0">
+                      <span class="block text-[11px] font-bold uppercase tracking-wide text-slate-500">AI Search / GEO · 2026 winner</span>
+                      <span class="mt-1 block font-bold text-navy-900">Imran Chowdhury</span>
+                      <span class="mt-0.5 block text-[13px] leading-5 text-slate-500">SEO Analytics Consultant · Khulna</span>
+                    </span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="mt-6 grid gap-4 border-t border-slate-100 pt-6 sm:grid-cols-2">
+              <div class="sm:col-span-2">
+                <label for="voteEmail" class="block text-[13px] font-semibold text-navy-900">Email address <span class="text-rose-600" aria-hidden="true">*</span></label>
+                <input id="voteEmail" name="voteEmail" type="email" required autocomplete="email" class="mt-1.5 min-h-11 w-full rounded-lg border border-slate-300 bg-white px-3.5 text-[15px] text-navy-900">
+                <p class="mt-1.5 text-[12px] leading-5 text-slate-500">Used only to verify your vote and prevent duplicate voting. Never shown publicly.</p>
+              </div>
+            </div>
+
+            <label class="mt-4 flex items-start gap-3 text-sm leading-6 text-slate-600">
+              <input type="checkbox" name="voteConsent" required class="mt-1 h-4 w-4 shrink-0 accent-brand-600">
+              <span>I confirm this is my own single vote and I agree to the voting rules. I understand the People's Choice is separate from the editorial awards. <span class="text-rose-600" aria-hidden="true">*</span></span>
+            </label>
+
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <p class="text-[13px] leading-5 text-slate-600">One verified vote per person. Voting closes 31 Dec 2026.</p>
+              <button type="submit" class="inline-flex min-h-12 items-center justify-center rounded-lg bg-brand-600 px-6 py-3 text-sm font-bold text-white transition hover:bg-brand-700">Cast your vote</button>
+            </div>
+            <p class="mt-3 text-[11px] leading-4 text-slate-500">Template preview: no vote is recorded and no email is sent.</p>
+          </form>
+
+          <div id="voteConfirmation" hidden class="rounded-3xl border border-emerald-200 bg-white p-6 sm:p-8" role="status">
+            <span class="grid h-12 w-12 place-items-center rounded-2xl bg-emerald-50 text-emerald-700">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>
+            </span>
+            <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-navy-900" tabindex="-1">Vote received (preview)</h2>
+            <p class="mt-2 text-sm leading-6 text-slate-600">This is a template preview, so nothing was recorded. In the finished site, a verification email would be sent; the vote would count only after confirmation, and duplicate votes from the same person would be rejected.</p>
+            <dl class="mt-5 grid gap-3 rounded-2xl bg-slate-50 p-5 text-sm sm:grid-cols-2">
+              <div>
+                <dt class="text-[11px] font-bold uppercase tracking-wide text-slate-500">Nominee</dt>
+                <dd id="voteNomineeName" class="mt-1 font-bold text-navy-900"></dd>
+              </div>
+              <div>
+                <dt class="text-[11px] font-bold uppercase tracking-wide text-slate-500">Field</dt>
+                <dd id="voteNomineeField" class="mt-1 font-bold text-navy-900"></dd>
+              </div>
+            </dl>
+            <p class="mt-4 text-[13px] leading-5 text-slate-500">Results are published 8 Jan 2027. Votes are not shown live and never affect editorial scores.</p>
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+              <a href="awards.html" class="inline-flex min-h-11 items-center justify-center rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-brand-700">Back to the awards</a>
+              <a href="vote.html" class="inline-flex min-h-11 items-center justify-center rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-bold text-navy-900 transition hover:border-brand-600 hover:text-brand-700">Voting rules</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="space-y-4 lg:sticky lg:top-24">
+          <div class="rounded-2xl border border-slate-200 bg-white p-5">
+            <h2 class="text-sm font-bold text-navy-900">Voting rules</h2>
+            <ul class="mt-3 space-y-2.5 text-[13px] leading-5 text-slate-600">
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>One vote per person, per verified email address.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Votes must be confirmed by email before they count.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Automated, bulk or paid votes are removed.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Live totals are not shown, to limit manipulation.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Ties are published as a shared result.</li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl border border-blue-100 bg-blue-50 p-5">
+            <h2 class="text-sm font-bold text-navy-900">Separate from the awards</h2>
+            <p class="mt-2 text-[13px] leading-5 text-slate-600">The People's Choice is audience recognition. It is not part of the seven-criteria rubric and never changes an editorial score, shortlist or position.</p>
+            <a href="methodology.html" class="mt-3 inline-flex items-center gap-1 text-[13px] font-bold text-brand-600 hover:text-brand-700">Award methodology <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-white p-5">
+            <h2 class="text-sm font-bold text-navy-900">Previous People's Choice</h2>
+            <ul class="mt-3 space-y-3 text-[13px]">
+              <li class="flex items-center justify-between gap-2"><span class="text-slate-600">2025 · Tanvir Hossain</span><a class="font-semibold text-brand-600 hover:text-brand-700" href="awards-2025.html">Archive</a></li>
+              <li class="flex items-center justify-between gap-2"><span class="text-slate-600">2024 · Nusrat Jahan</span><a class="font-semibold text-brand-600 hover:text-brand-700" href="awards-2024.html">Archive</a></li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <h2 class="text-sm font-bold text-navy-900">Privacy</h2>
+            <p class="mt-2 text-[13px] leading-5 text-slate-600">Your email is used only for verification and duplicate-vote prevention, then handled under the approved retention policy. It is never published or sold.</p>
+            <a href="verification.html#privacy" class="mt-3 inline-flex items-center gap-1 text-[13px] font-bold text-brand-600 hover:text-brand-700">Privacy rules <span aria-hidden="true">→</span></a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-[#10243A] text-slate-300">
+    <div class="mx-auto grid max-w-[1200px] gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_.7fr_.7fr] lg:px-8">
+      <div>
+        <a href="index.html" class="on-dark inline-flex items-center gap-3 text-white">
+          <span class="grid h-10 w-10 place-items-center rounded-xl bg-white/10 text-[13px] font-extrabold">BD</span>
+          <span><span class="block font-extrabold tracking-tight">BD SEO Award</span><span class="block text-[10px] font-semibold uppercase tracking-[.18em] text-slate-400">Bangladesh</span></span>
+        </a>
+        <p class="mt-4 max-w-sm text-sm leading-6 text-slate-400">Independent editorial awards and a national directory of SEO professionals and companies.</p>
+        <p class="mt-3 text-[13px] leading-5 text-slate-500">Template preview — winners, profiles and articles are fictional samples.</p>
+      </div>
+      <nav aria-label="Explore">
+        <h2 class="text-sm font-bold text-white">Explore</h2>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li><a class="on-dark transition hover:text-white" href="awards.html">Awards 2026</a></li>
+          <li><a class="on-dark transition hover:text-white" href="vote.html">People's Choice vote</a></li>
+          <li><a class="on-dark transition hover:text-white" href="awards.html#past-years">Awards archive</a></li>
+          <li><a class="on-dark transition hover:text-white" href="professionals.html">SEO Professionals</a></li>
+          <li><a class="on-dark transition hover:text-white" href="companies.html">SEO Companies</a></li>
+          <li><a class="on-dark transition hover:text-white" href="resources.html">Resources</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Information">
+        <h2 class="text-sm font-bold text-white">Information</h2>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li><a class="on-dark transition hover:text-white" href="methodology.html">Award methodology</a></li>
+          <li><a class="on-dark transition hover:text-white" href="verification.html">Verification</a></li>
+          <li><a class="on-dark transition hover:text-white" href="about.html">About &amp; transparency</a></li>
+          <li><a class="on-dark transition hover:text-white" href="about.html#corrections">Corrections &amp; appeals</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="mx-auto flex max-w-[1200px] flex-col gap-2 px-5 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+        <p>© <span id="year">2026</span> BD SEO Award · bdseoaward.com</p>
+        <p>Independent awards · Placement is not for sale</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142B45">
+  <meta name="description" content="How the BD SEO Awards are decided: eligibility, the seven weighted criteria, the 0–5 rating scale, evidence quality levels, the minimum evidence gate, review cycle and appeals.">
+  <title>Award Methodology — BD SEO Award</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/tailwind.config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body class="bg-[#F1F5F9] text-[#172B3A] antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-4 focus:py-3 focus:text-navy-900 focus:shadow-soft">Skip to content</a>
+
+  <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-5 py-3.5 lg:px-8">
+      <a href="index.html" class="flex items-center gap-2.5" aria-label="BD SEO Award — home">
+        <span class="grid h-10 w-10 place-items-center rounded-xl bg-navy-900 text-[13px] font-extrabold tracking-tight text-white">BD</span>
+        <span class="leading-tight">
+          <span class="block text-[15px] font-extrabold tracking-tight text-navy-900">BD SEO Award</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-[.18em] text-slate-500">Bangladesh</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-0.5 lg:flex" aria-label="Main navigation">
+        <a class="rounded-lg px-2.5 py-2 text-[13px] font-semibold text-slate-600 transition hover:bg-slate-50 hover:text-brand-700 xl:px-3 xl:text-sm" href="index.html">Home</a>
+        <a class="rounded-lg bg-slate-50 px-2.5 py-2 text-[13px] font-semibold text-navy-900 xl:px-3 xl:text-sm" href="awards.html" aria-current="page">Awards</a>
+        <a class="rounded-lg px-2.5 py-2 text-[13px] font-semibold text-slate-600 transition hover:bg-slate-50 hover:text-brand-700 xl:px-3 xl:text-sm" href="professionals.html">SEO Professionals</a>
+        <a class="rounded-lg px-2.5 py-2 text-[13px] font-semibold text-slate-600 transition hover:bg-slate-50 hover:text-brand-700 xl:px-3 xl:text-sm" href="companies.html">SEO Companies</a>
+        <a class="rounded-lg px-2.5 py-2 text-[13px] font-semibold text-slate-600 transition hover:bg-slate-50 hover:text-brand-700 xl:px-3 xl:text-sm" href="resources.html">Resources</a>
+        <a class="rounded-lg px-2.5 py-2 text-[13px] font-semibold text-slate-600 transition hover:bg-slate-50 hover:text-brand-700 xl:px-3 xl:text-sm" href="about.html">About</a>
+      </nav>
+
+      <div class="hidden items-center gap-2 lg:flex">
+        <a href="claim-profile.html" class="hidden rounded-lg px-3 py-2 text-sm font-semibold text-navy-900 transition hover:bg-slate-50 hover:text-brand-700 xl:inline-flex">Claim a Profile</a>
+        <a href="submit-listing.html" class="inline-flex rounded-lg bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700">Submit a Listing</a>
+      </div>
+
+      <button id="menuButton" type="button" class="grid h-11 w-11 place-items-center rounded-lg border border-slate-200 text-navy-900 transition hover:bg-slate-50 lg:hidden" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg id="menuOpenIcon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="menuCloseIcon" hidden aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+
+    <div id="mobileMenu" hidden class="border-t border-slate-100 bg-white px-5 py-4 lg:hidden">
+      <nav class="mx-auto flex max-w-[1200px] flex-col gap-1" aria-label="Mobile navigation">
+        <a class="rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" href="index.html">Home</a>
+        <a class="rounded-lg bg-slate-50 px-3 py-3 text-sm font-semibold text-navy-900" href="awards.html" aria-current="page">Awards</a>
+        <a class="rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" href="professionals.html">SEO Professionals</a>
+        <a class="rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" href="companies.html">SEO Companies</a>
+        <a class="rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" href="resources.html">Resources</a>
+        <a class="rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" href="about.html">About &amp; transparency</a>
+        <a class="rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" href="claim-profile.html">Claim a Profile</a>
+        <a class="mt-2 rounded-lg bg-brand-600 px-4 py-3 text-center text-sm font-semibold text-white hover:bg-brand-700" href="submit-listing.html">Submit a Listing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="border-b border-slate-200 bg-white">
+      <div class="mx-auto max-w-[1200px] px-5 pt-8 pb-10 lg:px-8">
+        <nav aria-label="Breadcrumb" class="text-[13px] text-slate-600">
+          <ol class="flex flex-wrap items-center gap-2">
+            <li><a class="transition hover:text-brand-700" href="index.html">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a class="transition hover:text-brand-700" href="awards.html">Awards 2026</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page" class="font-semibold text-navy-900">Methodology</li>
+          </ol>
+        </nav>
+        <div class="mt-6 grid gap-8 lg:grid-cols-[1.2fr_.8fr] lg:items-end">
+          <div class="max-w-3xl">
+            <p class="text-xs font-bold uppercase tracking-[.16em] text-brand-600">Award methodology</p>
+            <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-navy-900 sm:text-4xl lg:text-5xl">How the BD SEO Awards are decided</h1>
+            <p class="mt-4 text-base leading-7 text-slate-600">Every award is an editorial assessment of documented work. This page explains who is eligible, what is scored, how evidence is classified, and how results are reviewed, corrected and appealed.</p>
+          </div>
+          <dl class="grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-5 text-sm sm:grid-cols-2">
+            <div>
+              <dt class="text-[11px] font-bold uppercase tracking-wide text-slate-500">Version</dt>
+              <dd class="mt-1 font-semibold text-navy-900">1.0 · draft</dd>
+            </div>
+            <div>
+              <dt class="text-[11px] font-bold uppercase tracking-wide text-slate-500">Applies to</dt>
+              <dd class="mt-1 font-semibold text-navy-900">2026 individual awards</dd>
+            </div>
+            <div>
+              <dt class="text-[11px] font-bold uppercase tracking-wide text-slate-500">Last reviewed</dt>
+              <dd class="mt-1 font-semibold text-navy-900">5 Dec 2026</dd>
+            </div>
+            <div>
+              <dt class="text-[11px] font-bold uppercase tracking-wide text-slate-500">Next review</dt>
+              <dd class="mt-1 font-semibold text-navy-900">June 2027</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <div class="mx-auto max-w-[1200px] px-5 py-10 lg:px-8">
+      <div class="flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-[13px] leading-5 text-amber-900" role="note">
+        <svg class="mt-0.5 h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v4m0 4h.01M10.3 4.2 2.7 17.4A1.8 1.8 0 0 0 4.3 20h15.4a1.8 1.8 0 0 0 1.6-2.6L13.7 4.2a1.9 1.9 0 0 0-3.4 0Z"/></svg>
+        <p><span class="font-bold">Proposed methodology:</span> weights, thresholds and procedures on this page are a draft for owner approval. They are not active policy, and scores shown elsewhere on this template are fictional samples.</p>
+      </div>
+
+      <div class="mt-10 grid gap-10 lg:grid-cols-[260px_1fr] lg:items-start">
+        <nav aria-label="On this page" class="rounded-2xl border border-slate-200 bg-white p-5 lg:sticky lg:top-24">
+          <h2 class="text-[11px] font-bold uppercase tracking-wide text-slate-500">On this page</h2>
+          <ol class="mt-3 space-y-2 text-[13px] leading-5">
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#purpose">Purpose &amp; principles</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#what-it-means">What a score means</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#eligibility">Eligibility</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#criteria">Criteria &amp; weights</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#scoring">Rating scale</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#calculation">Calculation</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#evidence">Evidence quality</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#gate">Minimum evidence gate</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#fields">Field awards</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#ties">Ties &amp; close scores</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#cycle">Review cycle</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#appeals">Corrections &amp; appeals</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#independence">Commercial independence</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#limitations">Limitations</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#company">Company awards</a></li>
+            <li><a class="text-slate-600 transition hover:text-brand-700" href="#status">Approval status</a></li>
+          </ol>
+        </nav>
+
+        <article class="min-w-0 space-y-10">
+          <section id="purpose" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Purpose &amp; principles</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">The awards exist to recognise documented SEO capability in Bangladesh and to help businesses understand who is doing strong work in each field. They are editorial, not a marketplace.</p>
+            <ul class="mt-4 space-y-2.5 text-sm leading-6 text-slate-600">
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Prioritise demonstrated ability and evidence over popularity.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Compare like with like, field by field, where possible.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Publish the criteria, evidence expectations, dates and limitations.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Keep awards independent of paid listings, advertising and sponsorship.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Never imply that a score guarantees future results or predicts search rankings.</li>
+            </ul>
+          </section>
+
+          <section id="what-it-means" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">What a score means — and what it does not</h2>
+            <div class="mt-4 rounded-2xl border border-blue-100 bg-blue-50 p-5 text-sm leading-7 text-navy-900">
+              A score is an editorial assessment of the evidence available for a defined evaluation period. It is not a certification, a prediction of future performance, or a guarantee of service quality. A missing criterion rating means evidence was unavailable — not that the professional lacks that ability.
+            </div>
+            <p class="mt-4 text-base leading-7 text-slate-600">Awards recognise the work documented in the evaluation period. They do not assess every service a professional offers, every client engagement, or the professional's conduct outside the reviewed material.</p>
+          </section>
+
+          <section id="eligibility" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Eligibility</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">Before a professional is assessed, all of the following must be true:</p>
+            <ul class="mt-4 space-y-2.5 text-sm leading-6 text-slate-600">
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>A profile that meets the published individual listing rules.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>A credible connection to Bangladesh under the approved geographic policy.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>At least one relevant project, work sample or substantive evidence of practice in the field.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Agreement to the evidence, privacy and editorial rules.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>No unresolved material issue that prevents fair evaluation.</li>
+            </ul>
+            <p class="mt-4 text-sm leading-6 text-slate-600">Freelance, in-house, early-career and Bangla-first professionals are not excluded. If evidence is insufficient, the outcome is “insufficient evidence for this field”, not a negative judgment.</p>
+          </section>
+
+          <section id="criteria" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Criteria &amp; weights</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">Each field uses the same seven criteria, so scores are comparable within a field. Field specialists are assessed on field-specific evidence.</p>
+            <div class="mt-4 overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+              <table class="w-full min-w-[600px] text-left text-sm">
+                <caption class="sr-only">Award criteria, weights and what each criterion evaluates</caption>
+                <thead class="bg-slate-50 text-[11px] uppercase tracking-wide text-slate-500">
+                  <tr>
+                    <th scope="col" class="px-5 py-3 font-bold">Criterion</th>
+                    <th scope="col" class="px-5 py-3 text-right font-bold">Weight</th>
+                    <th scope="col" class="px-5 py-3 font-bold">What is evaluated</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 align-top">
+                  <tr><th scope="row" class="px-5 py-3 font-semibold text-navy-900">Proven SEO results</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">30</td><td class="px-5 py-3 leading-6 text-slate-600">Documented outcomes, problem resolution and credible organic performance changes.</td></tr>
+                  <tr><th scope="row" class="px-5 py-3 font-semibold text-navy-900">Technical &amp; strategic expertise</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">20</td><td class="px-5 py-3 leading-6 text-slate-600">Ability to diagnose, explain and prioritise SEO work across technical and content areas.</td></tr>
+                  <tr><th scope="row" class="px-5 py-3 font-semibold text-navy-900">Case studies &amp; project experience</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">15</td><td class="px-5 py-3 leading-6 text-slate-600">Complexity, clarity, relevance and verifiability of completed projects.</td></tr>
+                  <tr><th scope="row" class="px-5 py-3 font-semibold text-navy-900">Professional experience</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">10</td><td class="px-5 py-3 leading-6 text-slate-600">Relevant responsibilities, depth of hands-on work and consistency of practice.</td></tr>
+                  <tr><th scope="row" class="px-5 py-3 font-semibold text-navy-900">Knowledge &amp; industry contribution</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">10</td><td class="px-5 py-3 leading-6 text-slate-600">Original research, useful writing, talks, teaching and constructive community work.</td></tr>
+                  <tr><th scope="row" class="px-5 py-3 font-semibold text-navy-900">Professional reputation</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">10</td><td class="px-5 py-3 leading-6 text-slate-600">Credible references, checkable feedback and substantiated concerns handled fairly.</td></tr>
+                  <tr><th scope="row" class="px-5 py-3 font-semibold text-navy-900">Transparency &amp; conduct</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">5</td><td class="px-5 py-3 leading-6 text-slate-600">Accuracy of claims, disclosure of limits, permissions and conflicts of interest.</td></tr>
+                </tbody>
+                <tfoot class="bg-slate-50">
+                  <tr><th scope="row" colspan="2" class="px-5 py-3 text-left font-bold text-navy-900">Total</th><td class="px-5 py-3 font-bold text-navy-900">100</td></tr>
+                </tfoot>
+              </table>
+            </div>
+            <p class="mt-3 text-sm leading-6 text-slate-600">Results carry the highest weight because the award is about demonstrated work. Followers, domain authority, backlink counts, certificates, client logos and years of experience are not scored on their own.</p>
+          </section>
+
+          <section id="scoring" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Rating scale</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">Reviewers assign an evidence rating from 0 to 5 for each criterion.</p>
+            <div class="mt-4 overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+              <table class="w-full min-w-[560px] text-left text-sm">
+                <caption class="sr-only">Evidence rating scale used by reviewers</caption>
+                <thead class="bg-slate-50 text-[11px] uppercase tracking-wide text-slate-500">
+                  <tr>
+                    <th scope="col" class="px-5 py-3 font-bold">Rating</th>
+                    <th scope="col" class="px-5 py-3 font-bold">Label</th>
+                    <th scope="col" class="px-5 py-3 font-bold">Interpretation</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 align-top">
+                  <tr><td class="px-5 py-3 tabular-nums text-slate-600">0</td><td class="px-5 py-3 font-semibold text-navy-900">No evidence</td><td class="px-5 py-3 leading-6 text-slate-600">No usable evidence was submitted or found; not proof of inability.</td></tr>
+                  <tr><td class="px-5 py-3 tabular-nums text-slate-600">1</td><td class="px-5 py-3 font-semibold text-navy-900">Very limited</td><td class="px-5 py-3 leading-6 text-slate-600">Unsupported assertion or weak, incomplete evidence.</td></tr>
+                  <tr><td class="px-5 py-3 tabular-nums text-slate-600">2</td><td class="px-5 py-3 font-semibold text-navy-900">Basic</td><td class="px-5 py-3 leading-6 text-slate-600">Some relevant evidence, but important context or corroboration is missing.</td></tr>
+                  <tr><td class="px-5 py-3 tabular-nums text-slate-600">3</td><td class="px-5 py-3 font-semibold text-navy-900">Good</td><td class="px-5 py-3 leading-6 text-slate-600">Relevant evidence with reasonable context and a clear explanation.</td></tr>
+                  <tr><td class="px-5 py-3 tabular-nums text-slate-600">4</td><td class="px-5 py-3 font-semibold text-navy-900">Strong</td><td class="px-5 py-3 leading-6 text-slate-600">Detailed, consistent evidence with meaningful corroboration.</td></tr>
+                  <tr><td class="px-5 py-3 tabular-nums text-slate-600">5</td><td class="px-5 py-3 font-semibold text-navy-900">Excellent</td><td class="px-5 py-3 leading-6 text-slate-600">High-quality, specific evidence with strong independent corroboration where feasible.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="mt-3 text-sm leading-6 text-slate-600">A 5 is not a reward for fame or seniority. It requires unusually strong evidence against the criterion.</p>
+          </section>
+
+          <section id="calculation" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Calculation</h2>
+            <div class="mt-4 rounded-2xl border border-slate-200 bg-white p-5">
+              <p class="text-sm font-semibold text-navy-900">Criterion points = (rating ÷ 5) × criterion weight</p>
+              <p class="mt-2 text-sm leading-6 text-slate-600">Example: a rating of 4 for Proven SEO results, weighted 30, gives (4 ÷ 5) × 30 = 24 points. The seven criterion points are added to produce a total out of 100.</p>
+              <p class="mt-2 text-sm leading-6 text-slate-600">Reviewers retain every criterion rating, the evidence references and a written rationale. A score sheet containing only a total is incomplete and cannot be published.</p>
+            </div>
+            <div class="mt-4 overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+              <table class="w-full min-w-[480px] text-left text-sm">
+                <caption class="sr-only">Worked example score sheet</caption>
+                <thead class="bg-slate-50 text-[11px] uppercase tracking-wide text-slate-500">
+                  <tr>
+                    <th scope="col" class="px-5 py-3 font-bold">Example criterion</th>
+                    <th scope="col" class="px-5 py-3 text-right font-bold">Weight</th>
+                    <th scope="col" class="px-5 py-3 text-right font-bold">Rating</th>
+                    <th scope="col" class="px-5 py-3 text-right font-bold">Points</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  <tr><th scope="row" class="px-5 py-3 font-medium text-slate-700">Proven SEO results</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">30</td><td class="px-5 py-3 text-right tabular-nums text-slate-600">4/5</td><td class="px-5 py-3 text-right font-semibold tabular-nums text-navy-900">24</td></tr>
+                  <tr><th scope="row" class="px-5 py-3 font-medium text-slate-700">Technical &amp; strategic expertise</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">20</td><td class="px-5 py-3 text-right tabular-nums text-slate-600">4/5</td><td class="px-5 py-3 text-right font-semibold tabular-nums text-navy-900">16</td></tr>
+                  <tr><th scope="row" class="px-5 py-3 font-medium text-slate-700">Case studies &amp; project experience</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">15</td><td class="px-5 py-3 text-right tabular-nums text-slate-600">3/5</td><td class="px-5 py-3 text-right font-semibold tabular-nums text-navy-900">9</td></tr>
+                  <tr><th scope="row" class="px-5 py-3 font-medium text-slate-700">Professional experience</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">10</td><td class="px-5 py-3 text-right tabular-nums text-slate-600">3/5</td><td class="px-5 py-3 text-right font-semibold tabular-nums text-navy-900">6</td></tr>
+                  <tr><th scope="row" class="px-5 py-3 font-medium text-slate-700">Knowledge &amp; industry contribution</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">10</td><td class="px-5 py-3 text-right tabular-nums text-slate-600">4/5</td><td class="px-5 py-3 text-right font-semibold tabular-nums text-navy-900">8</td></tr>
+                  <tr><th scope="row" class="px-5 py-3 font-medium text-slate-700">Professional reputation</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">10</td><td class="px-5 py-3 text-right tabular-nums text-slate-600">3/5</td><td class="px-5 py-3 text-right font-semibold tabular-nums text-navy-900">6</td></tr>
+                  <tr><th scope="row" class="px-5 py-3 font-medium text-slate-700">Transparency &amp; conduct</th><td class="px-5 py-3 text-right tabular-nums text-slate-600">5</td><td class="px-5 py-3 text-right tabular-nums text-slate-600">5/5</td><td class="px-5 py-3 text-right font-semibold tabular-nums text-navy-900">5</td></tr>
+                </tbody>
+                <tfoot class="bg-slate-50">
+                  <tr><th scope="row" colspan="3" class="px-5 py-3 text-left font-bold text-navy-900">Total</th><td class="px-5 py-3 text-right font-extrabold tabular-nums text-navy-900">74</td></tr>
+                </tfoot>
+              </table>
+            </div>
+            <p class="mt-3 text-sm leading-6 text-slate-600">This is an arithmetic example, not an assessment of a real candidate.</p>
+          </section>
+
+          <section id="evidence" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Evidence quality</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">Every material claim is recorded with its source, date, the professional's stated role and the reviewer's limitations. Evidence is classified as:</p>
+            <div class="mt-4 grid gap-3 sm:grid-cols-2">
+              <div class="rounded-2xl border border-slate-200 bg-white p-5">
+                <h3 class="text-sm font-bold text-navy-900">Self-reported</h3>
+                <p class="mt-1.5 text-sm leading-6 text-slate-600">Supplied by the professional without corroboration. Recorded as a claim, never as independently verified.</p>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-white p-5">
+                <h3 class="text-sm font-bold text-navy-900">Document-supported</h3>
+                <p class="mt-1.5 text-sm leading-6 text-slate-600">Supported by exports, records, work samples or documents. Reviewed for authenticity, context, date and attribution.</p>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-white p-5">
+                <h3 class="text-sm font-bold text-navy-900">Independently corroborated</h3>
+                <p class="mt-1.5 text-sm leading-6 text-slate-600">Confirmed by a credible independent source or authorised client reference. The corroborated scope is recorded.</p>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-white p-5">
+                <h3 class="text-sm font-bold text-navy-900">Publicly verifiable</h3>
+                <p class="mt-1.5 text-sm leading-6 text-slate-600">Checkable through a reliable public source, with the URL and review date recorded.</p>
+              </div>
+            </div>
+            <p class="mt-4 text-sm leading-6 text-slate-600">Evidence labels describe the evidence, not the person's overall quality. A screenshot alone may not prove the full context of a result. Private evidence is never published.</p>
+          </section>
+
+          <section id="gate" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Minimum evidence gate</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">A numerical score is published only when reviewers can:</p>
+            <ul class="mt-4 space-y-2.5 text-sm leading-6 text-slate-600">
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Identify the professional and the relevant SEO work.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Review at least one meaningful project or work sample.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Understand the professional's own contribution.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Assess the major criteria fairly and note material contradictions.</li>
+            </ul>
+            <p class="mt-4 text-sm leading-6 text-slate-600">A proposed launch rule, still to be approved, requires evidence for Proven SEO results and at least three other criteria, including one project or technical work sample. When the gate is not met, no score or position is published and the professional can submit more evidence.</p>
+          </section>
+
+          <section id="fields" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Field awards</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">Technical SEO, Local SEO, E-commerce SEO, Content SEO, International SEO and AI Search / GEO are assessed as separate awards. Each uses the same criteria, but field-specific evidence is assessed more deeply and at least one relevant project in that field is required.</p>
+            <p class="mt-3 text-base leading-7 text-slate-600">A professional may appear in more than one field only when the evidence supports each field. Winning one field does not imply a position in another. A field award is published only when enough eligible candidates and comparable evidence exist.</p>
+          </section>
+
+          <section id="ties" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Ties &amp; close scores</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">When two candidates have equal or nearly equal scores, reviewers compare evidence quality and corroboration, the Proven SEO results criterion and the relevant field evidence. A second reviewer independently assesses both candidates.</p>
+            <p class="mt-3 text-base leading-7 text-slate-600">If a meaningful distinction cannot be supported, a shared position or alphabetical order is published instead of inventing a difference. Paid status, follower counts and submission dates are never used as tie-breakers.</p>
+          </section>
+
+          <section id="cycle" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Review cycle</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">Published awards are reviewed at least every six months, and sooner when credible new evidence, a material correction or a substantiated complaint could affect eligibility or scoring.</p>
+            <ul class="mt-4 space-y-2.5 text-sm leading-6 text-slate-600">
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Every award page displays its evaluation period and last-reviewed date.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Score changes and methodology versions are dated and recorded.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>A published score is never changed silently.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>An entry is suspended or removed when its evidence can no longer be supported.</li>
+            </ul>
+          </section>
+
+          <section id="appeals" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Corrections &amp; appeals</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">A professional can correct factual errors, submit missing evidence, challenge an inaccurate description and request reconsideration of a result.</p>
+            <ol class="mt-4 space-y-2.5 text-sm leading-6 text-slate-600">
+              <li class="flex gap-3"><span class="font-bold text-brand-600">1.</span>The request and the exact decision being challenged are recorded.</li>
+              <li class="flex gap-3"><span class="font-bold text-brand-600">2.</span>The issue is classified as factual, evidentiary, procedural or methodological.</li>
+              <li class="flex gap-3"><span class="font-bold text-brand-600">3.</span>An independent reviewer assesses it where practical, using the governing methodology version.</li>
+              <li class="flex gap-3"><span class="font-bold text-brand-600">4.</span>The outcome and rationale are recorded and communicated, and the public record is updated if a correction is approved.</li>
+            </ol>
+            <p class="mt-4 text-sm leading-6 text-slate-600">An appeal is not a negotiation over a preferred score. <a class="font-semibold text-brand-600 hover:text-brand-700" href="about.html#corrections">Request a correction or appeal →</a></p>
+          </section>
+
+          <section id="independence" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Commercial independence</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">The following never increase a score, change a shortlist or secure a position:</p>
+            <ul class="mt-4 grid gap-2.5 text-sm leading-6 text-slate-600 sm:grid-cols-2">
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-400"></span>Paid subscription or premium profile</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-400"></span>Sponsored or featured placement</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-400"></span>Advertising spend or referral commissions</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-400"></span>Reciprocal links or exchange arrangements</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-400"></span>Follower counts or raw engagement</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-400"></span>Domain rating, authority or backlink counts alone</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-400"></span>Profile views or directory reviews</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-400"></span>Personal relationships with reviewers or the owner</li>
+            </ul>
+            <p class="mt-4 text-sm leading-6 text-slate-600">If promotion is ever sold, it is clearly labelled and displayed separately from editorial results. The same scoring rules apply to paying and non-paying candidates. Reviewers recuse themselves from cases where impartiality could reasonably be affected.</p>
+          </section>
+
+          <section id="limitations" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Limitations</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">SEO outcomes depend on client resources, site history, competition, implementation capacity, market conditions and search-engine changes. A professional may make strong contributions without controlling the final outcome.</p>
+            <ul class="mt-4 space-y-2.5 text-sm leading-6 text-slate-600">
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Assess the quality of reasoning and work as well as outcomes.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Allow redacted evidence and private review.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Avoid bias toward large agencies, famous clients, English-only publishing or high public visibility.</li>
+              <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>Monitor scoring patterns for systematic bias and adjust the rubric rather than force agreement.</li>
+            </ul>
+          </section>
+
+          <section id="company" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Company awards</h2>
+            <p class="mt-3 text-base leading-7 text-slate-600">Company awards use a separate methodology because the unit is a team and its processes, not one person's expertise. Draft criteria include documented client outcomes, team capability and specialist coverage, delivery process and quality assurance, relevant experience, client references, communication and ethical conduct, and business legitimacy.</p>
+            <p class="mt-3 text-base leading-7 text-slate-600">Company size, office size, advertising budget and brand recognition do not increase a score. No company scores or positions are published until the methodology is approved.</p>
+            <p class="mt-3 text-sm leading-6 text-slate-600"><a class="font-semibold text-brand-600 hover:text-brand-700" href="awards.html#companies-title">See the company award status →</a></p>
+          </section>
+
+          <section id="status" class="scroll-mt-24">
+            <h2 class="text-2xl font-extrabold tracking-tight text-navy-900">Approval status</h2>
+            <div class="mt-4 rounded-2xl border border-amber-200 bg-amber-50 p-5">
+              <p class="text-sm font-bold text-amber-900">Draft methodology — not active</p>
+              <p class="mt-1.5 text-sm leading-6 text-amber-900">Before any award is published, the owner must approve the final weights and criterion definitions, eligibility rules, the minimum evidence gate, public score display, accepted evidence, reviewer independence rules, appeal procedure, review cadence and the company methodology. Until then, this page is a planning document.</p>
+            </div>
+          </section>
+        </article>
+      </div>
+    </div>
+
+    <section class="border-t border-slate-200 bg-white">
+      <div class="mx-auto flex max-w-[1200px] flex-col gap-6 px-5 py-12 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+        <div class="max-w-3xl">
+          <h2 class="text-xl font-bold text-navy-900 sm:text-2xl">Questions about the methodology?</h2>
+          <p class="mt-2 text-sm leading-6 text-slate-600">Read how verification and status labels work, or request a correction to a published award.</p>
+        </div>
+        <div class="flex shrink-0 flex-col gap-3 sm:flex-row">
+          <a href="verification.html" class="inline-flex min-h-11 items-center justify-center rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-brand-700">Verification policy</a>
+          <a href="about.html#corrections" class="inline-flex min-h-11 items-center justify-center rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-bold text-navy-900 transition hover:border-brand-600 hover:text-brand-700">Request a correction</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#10243A] text-slate-300">
+    <div class="mx-auto grid max-w-[1200px] gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_.7fr_.7fr] lg:px-8">
+      <div>
+        <a href="index.html" class="on-dark inline-flex items-center gap-3 text-white">
+          <span class="grid h-10 w-10 place-items-center rounded-xl bg-white/10 text-[13px] font-extrabold">BD</span>
+          <span><span class="block font-extrabold tracking-tight">BD SEO Award</span><span class="block text-[10px] font-semibold uppercase tracking-[.18em] text-slate-400">Bangladesh</span></span>
+        </a>
+        <p class="mt-4 max-w-sm text-sm leading-6 text-slate-400">Independent editorial awards and a national directory of SEO professionals and companies.</p>
+        <p class="mt-3 text-[13px] leading-5 text-slate-500">Template preview — winners, profiles and articles are fictional samples.</p>
+      </div>
+      <nav aria-label="Explore">
+        <h2 class="text-sm font-bold text-white">Explore</h2>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li><a class="on-dark transition hover:text-white" href="awards.html">Awards 2026</a></li>
+          <li><a class="on-dark transition hover:text-white" href="professionals.html">SEO Professionals</a></li>
+          <li><a class="on-dark transition hover:text-white" href="companies.html">SEO Companies</a></li>
+          <li><a class="on-dark transition hover:text-white" href="resources.html">Resources</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Information">
+        <h2 class="text-sm font-bold text-white">Information</h2>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li><a class="on-dark transition hover:text-white" href="methodology.html">Award methodology</a></li>
+          <li><a class="on-dark transition hover:text-white" href="verification.html">Verification</a></li>
+          <li><a class="on-dark transition hover:text-white" href="about.html">About &amp; transparency</a></li>
+          <li><a class="on-dark transition hover:text-white" href="about.html#corrections">Corrections &amp; appeals</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="mx-auto flex max-w-[1200px] flex-col gap-2 px-5 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+        <p>© <span id="year">2026</span> BD SEO Award · bdseoaward.com</p>
+        <p>Independent awards · Placement is not for sale</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

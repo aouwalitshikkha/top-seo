@@ -392,6 +392,33 @@
     });
   }
 
+  /* ------------------------------------------------------ resource filter */
+  var resourceButtons = document.querySelectorAll("[data-resource-filter]");
+  if (resourceButtons.length) {
+    var resourceCards = Array.prototype.slice.call(document.querySelectorAll("[data-resource-card]"));
+
+    resourceButtons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        var value = button.getAttribute("data-resource-filter");
+
+        resourceButtons.forEach(function (other) {
+          var active = other === button;
+          other.setAttribute("aria-pressed", String(active));
+          other.classList.toggle("bg-navy-900", active);
+          other.classList.toggle("border-navy-900", active);
+          other.classList.toggle("border-slate-300", !active);
+          other.classList.toggle("text-white", active);
+          other.classList.toggle("bg-white", !active);
+          other.classList.toggle("text-slate-700", !active);
+        });
+
+        resourceCards.forEach(function (card) {
+          card.hidden = value !== "all" && card.getAttribute("data-category") !== value;
+        });
+      });
+    });
+  }
+
   /* -------------------------------------------------- correction request */
   var correctionForm = document.getElementById("correctionForm");
   if (correctionForm) {

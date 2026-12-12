@@ -274,6 +274,27 @@
 
     listingForm.addEventListener("submit", function (event) {
       event.preventDefault();
+
+      function validateGroup(name, message) {
+        var boxes = Array.prototype.slice.call(
+          document.querySelectorAll('input[name="' + name + '"]')
+        ).filter(function (box) { return !box.disabled; });
+        if (!boxes.length) return true;
+        var anyChecked = boxes.some(function (box) { return box.checked; });
+        boxes[0].setCustomValidity(anyChecked ? "" : message);
+        return anyChecked;
+      }
+
+      var individualOk = validateGroup("individualSpec", "Select at least one specialization.");
+      var companyOk = validateGroup("companyService", "Select at least one SEO service.");
+
+      if (!individualOk || !companyOk) {
+        listingForm.reportValidity();
+        var invalid = listingForm.querySelector("input:invalid");
+        if (invalid) invalid.focus({ preventScroll: true });
+        return;
+      }
+
       listingForm.hidden = true;
       if (!confirmation) return;
       confirmation.hidden = false;
@@ -283,6 +304,15 @@
         heading.focus({ preventScroll: true });
       }
       confirmation.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    ["individualSpec", "companyService"].forEach(function (name) {
+      var boxes = document.querySelectorAll('input[name="' + name + '"]');
+      boxes.forEach(function (box) {
+        box.addEventListener("change", function () {
+          boxes.forEach(function (other) { other.setCustomValidity(""); });
+        });
+      });
     });
 
     document.querySelectorAll("[data-back-to-listing]").forEach(function (button) {
@@ -349,6 +379,17 @@
         claimConfirmation.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     }
+
+    document.querySelectorAll("[data-claim-reset]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        if (claimPanel) claimPanel.hidden = true;
+        if (claimConfirmation) claimConfirmation.hidden = true;
+        if (claimSearch) {
+          claimSearch.scrollIntoView({ behavior: "smooth", block: "center" });
+          claimSearch.focus({ preventScroll: true });
+        }
+      });
+    });
   }
 
   /* -------------------------------------------------- correction request */

@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+  --navy: #142B45;
+  --blue: #2563EB;
+  --page: #F1F5F9;
+  --border: #E2E8F0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  font-family: Inter, "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+/* The hidden attribute must always win, even over display utilities. */
+[hidden] {
+  display: none !important;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(37, 99, 235, .055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, .055) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: linear-gradient(to bottom, black, transparent 88%);
+}
+
+/* Light focus ring on navy and other dark surfaces. */
+.on-dark:focus-visible {
+  outline-color: #FFFFFF;
+}
+
+/* Keep line lengths comfortable on long-form editorial pages. */
+.prose-width {
+  max-width: 68ch;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

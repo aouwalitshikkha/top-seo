@@ -1,0 +1,367 @@
+(function () {
+  "use strict";
+
+  /* ---------------------------------------------------------------- year */
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* -------------------------------------------------------- mobile menu */
+  var menuButton = document.getElementById("menuButton");
+  var mobileMenu = document.getElementById("mobileMenu");
+  var menuOpenIcon = document.getElementById("menuOpenIcon");
+  var menuCloseIcon = document.getElementById("menuCloseIcon");
+
+  if (menuButton && mobileMenu) {
+    var setMenu = function (open) {
+      mobileMenu.hidden = !open;
+      if (menuOpenIcon) menuOpenIcon.hidden = open;
+      if (menuCloseIcon) menuCloseIcon.hidden = !open;
+      menuButton.setAttribute("aria-expanded", String(open));
+      menuButton.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+    };
+
+    menuButton.addEventListener("click", function () {
+      setMenu(menuButton.getAttribute("aria-expanded") !== "true");
+    });
+
+    mobileMenu.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () { setMenu(false); });
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
+        setMenu(false);
+        menuButton.focus();
+      }
+    });
+
+    window.addEventListener("resize", function () {
+      if (window.innerWidth >= 1024 && menuButton.getAttribute("aria-expanded") === "true") {
+        setMenu(false);
+      }
+    });
+  }
+
+  /* ---------------------------------------------------- homepage search */
+  var homeSearch = document.getElementById("directorySearch");
+  if (homeSearch) {
+    homeSearch.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var input = document.getElementById("directorySearchInput");
+      var type = homeSearch.querySelector('input[name="directoryType"]:checked');
+      var query = input ? input.value.trim() : "";
+      var target = type && type.value === "companies" ? "companies.html" : "professionals.html";
+      window.location.href = query ? target + "?q=" + encodeURIComponent(query) : target;
+    });
+  }
+
+  /* ------------------------------------------------ directory filtering */
+  function initDirectory(root) {
+    var grid = root.querySelector("[data-dir-grid]");
+    if (!grid) return;
+
+    var search = root.querySelector("[data-dir-search]");
+    var searchForm = root.querySelector("[data-dir-search-form]");
+    var sortSelect = root.querySelector("[data-dir-sort]");
+    var countEl = root.querySelector("[data-dir-count]");
+    var chipsEl = root.querySelector("[data-dir-chips]");
+    var emptyEl = root.querySelector("[data-dir-empty]");
+    var paginationEl = root.querySelector("[data-dir-pagination]");
+    var noun = root.getAttribute("data-noun") || "results";
+    var cards = Array.prototype.slice.call(grid.querySelectorAll("[data-card]"));
+
+    function readSelects() {
+      var filters = {};
+      root.querySelectorAll("select[data-filter]").forEach(function (select) {
+        filters[select.getAttribute("data-filter")] = select.value;
+      });
+      return filters;
+    }
+
+    function readCheckboxes() {
+      var filters = {};
+      root.querySelectorAll('input[type="checkbox"][data-filter]').forEach(function (box) {
+        if (!box.checked) return;
+        var name = box.getAttribute("data-filter");
+        (filters[name] = filters[name] || []).push(box.value);
+      });
+      return filters;
+    }
+
+    function cardValues(card, key) {
+      return (card.getAttribute("data-" + key) || "").split("|").filter(Boolean);
+    }
+
+    function matches(card) {
+      var query = search ? search.value.trim().toLowerCase() : "";
+      if (query) {
+        var haystack = [
+          card.getAttribute("data-name"),
+          card.getAttribute("data-headline"),
+          card.getAttribute("data-summary")
+        ].join(" ").toLowerCase();
+        if (haystack.indexOf(query) === -1) return false;
+      }
+
+      var selects = readSelects();
+      for (var key in selects) {
+        if (!selects[key]) continue;
+        if (cardValues(card, key).indexOf(selects[key]) === -1) return false;
+      }
+
+      var checks = readCheckboxes();
+      for (var name in checks) {
+        var values = cardValues(card, name);
+        var ok = checks[name].some(function (value) { return values.indexOf(value) !== -1; });
+        if (!ok) return false;
+      }
+
+      return true;
+    }
+
+    function clearControls() {
+      if (search) search.value = "";
+      root.querySelectorAll("select[data-filter]").forEach(function (select) { select.value = ""; });
+      root.querySelectorAll('input[type="checkbox"][data-filter]').forEach(function (box) { box.checked = false; });
+      if (sortSelect) sortSelect.value = "name";
+    }
+
+    function renderChips() {
+      if (!chipsEl) return;
+
+      var active = [];
+      root.querySelectorAll("select[data-filter]").forEach(function (select) {
+        if (!select.value) return;
+        active.push({
+          label: select.options[select.selectedIndex].text,
+          clear: function () { select.value = ""; }
+        });
+      });
+
+      root.querySelectorAll('input[type="checkbox"][data-filter]').forEach(function (box) {
+        if (!box.checked) return;
+        active.push({
+          label: box.value,
+          clear: function () { box.checked = false; }
+        });
+      });
+
+      chipsEl.innerHTML = "";
+      chipsEl.hidden = active.length === 0;
+
+      active.forEach(function (chip) {
+        var button = document.createElement("button");
+        button.type = "button";
+        button.className = "inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3 py-1 text-[12px] font-semibold text-slate-700 transition hover:border-slate-400 hover:text-navy-900";
+        button.setAttribute("aria-label", "Remove filter: " + chip.label);
+        button.appendChild(document.createTextNode(chip.label));
+
+        var close = document.createElement("span");
+        close.setAttribute("aria-hidden", "true");
+        close.textContent = "×";
+        button.appendChild(close);
+
+        button.addEventListener("click", function () {
+          chip.clear();
+          render();
+        });
+
+        chipsEl.appendChild(button);
+      });
+    }
+
+    function render() {
+      var visible = 0;
+
+      cards.forEach(function (card) {
+        var show = matches(card);
+        card.hidden = !show;
+        if (show) visible += 1;
+      });
+
+      if (sortSelect) {
+        var mode = sortSelect.value;
+        cards.slice().sort(function (a, b) {
+          if (mode === "updated") {
+            return (b.getAttribute("data-updated") || "").localeCompare(a.getAttribute("data-updated") || "");
+          }
+          return (a.getAttribute("data-name") || "").localeCompare(b.getAttribute("data-name") || "");
+        }).forEach(function (card) { grid.appendChild(card); });
+      }
+
+      if (countEl) {
+        countEl.textContent = "Showing " + visible + " of " + cards.length + " " + noun;
+      }
+
+      grid.hidden = visible === 0;
+      if (emptyEl) emptyEl.hidden = visible !== 0;
+      if (paginationEl) paginationEl.hidden = visible === 0;
+
+      renderChips();
+    }
+
+    root.querySelectorAll("[data-filter]").forEach(function (control) {
+      control.addEventListener("change", render);
+    });
+
+    if (search) search.addEventListener("input", render);
+    if (searchForm) {
+      searchForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        render();
+      });
+    }
+    if (sortSelect) sortSelect.addEventListener("change", render);
+
+    root.querySelectorAll("[data-dir-reset]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        clearControls();
+        render();
+      });
+    });
+
+    var params = new URLSearchParams(window.location.search);
+
+    var query = params.get("q");
+    if (query && search) search.value = query;
+
+    var spec = params.get("spec");
+    if (spec) {
+      root.querySelectorAll('input[data-filter="spec"]').forEach(function (box) {
+        if (box.value === spec) box.checked = true;
+      });
+    }
+
+    var location = params.get("location");
+    if (location) {
+      var locationSelect = root.querySelector('select[data-filter="location"]');
+      if (locationSelect) locationSelect.value = location;
+    }
+
+    render();
+  }
+
+  document.querySelectorAll("[data-directory]").forEach(initDirectory);
+
+  /* -------------------------------------------------- listing submission */
+  var listingForm = document.getElementById("listingForm");
+  if (listingForm) {
+    var typeGroups = {
+      individual: document.getElementById("individualFields"),
+      company: document.getElementById("companyFields")
+    };
+    var confirmation = document.getElementById("listingConfirmation");
+
+    function syncListingType() {
+      var checked = document.querySelector('input[name="listingType"]:checked');
+      var type = checked ? checked.value : "individual";
+
+      Object.keys(typeGroups).forEach(function (key) {
+        var group = typeGroups[key];
+        if (!group) return;
+        var active = key === type;
+        group.hidden = !active;
+        group.querySelectorAll("input, select, textarea").forEach(function (field) {
+          field.disabled = !active;
+        });
+      });
+    }
+
+    document.querySelectorAll('input[name="listingType"]').forEach(function (radio) {
+      radio.addEventListener("change", syncListingType);
+    });
+    syncListingType();
+
+    listingForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      listingForm.hidden = true;
+      if (!confirmation) return;
+      confirmation.hidden = false;
+      var heading = confirmation.querySelector("h2");
+      if (heading) {
+        heading.setAttribute("tabindex", "-1");
+        heading.focus({ preventScroll: true });
+      }
+      confirmation.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    document.querySelectorAll("[data-back-to-listing]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        if (confirmation) confirmation.hidden = true;
+        listingForm.hidden = false;
+        listingForm.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+  }
+
+  /* ----------------------------------------------------------- claim flow */
+  var claimList = document.getElementById("claimResults");
+  if (claimList) {
+    var claimSearch = document.getElementById("claimSearch");
+    var claimPanel = document.getElementById("claimPanel");
+    var claimForm = document.getElementById("claimForm");
+    var claimConfirmation = document.getElementById("claimConfirmation");
+    var claimEmpty = document.getElementById("claimEmpty");
+    var claimSelectedName = document.getElementById("claimSelectedName");
+    var claimSelectedMeta = document.getElementById("claimSelectedMeta");
+    var claimItems = Array.prototype.slice.call(claimList.querySelectorAll("[data-claim-item]"));
+
+    function filterClaimItems() {
+      var query = claimSearch ? claimSearch.value.trim().toLowerCase() : "";
+      var visible = 0;
+
+      claimItems.forEach(function (item) {
+        var show = !query || item.textContent.toLowerCase().indexOf(query) !== -1;
+        item.hidden = !show;
+        if (show) visible += 1;
+      });
+      if (claimEmpty) claimEmpty.hidden = visible !== 0;
+    }
+
+    if (claimSearch) claimSearch.addEventListener("input", filterClaimItems);
+
+    claimItems.forEach(function (item) {
+      var button = item.querySelector("[data-claim-select]");
+      if (!button) return;
+      button.addEventListener("click", function () {
+        if (claimSelectedName) claimSelectedName.textContent = item.getAttribute("data-claim-name") || "";
+        if (claimSelectedMeta) claimSelectedMeta.textContent = item.getAttribute("data-claim-meta") || "";
+        if (claimPanel) {
+          claimPanel.hidden = false;
+          claimPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        if (claimForm) claimForm.hidden = false;
+        if (claimConfirmation) claimConfirmation.hidden = true;
+        var firstField = claimForm ? claimForm.querySelector("input, select, textarea") : null;
+        if (firstField) firstField.focus({ preventScroll: true });
+      });
+    });
+
+    if (claimForm) {
+      claimForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        claimForm.hidden = true;
+        if (!claimConfirmation) return;
+        claimConfirmation.hidden = false;
+        var heading = claimConfirmation.querySelector("h2");
+        if (heading) heading.setAttribute("tabindex", "-1");
+        if (heading) heading.focus({ preventScroll: true });
+        claimConfirmation.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
+  }
+
+  /* -------------------------------------------------- correction request */
+  var correctionForm = document.getElementById("correctionForm");
+  if (correctionForm) {
+    var correctionSuccess = document.getElementById("correctionSuccess");
+    correctionForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      correctionForm.hidden = true;
+      if (!correctionSuccess) return;
+      correctionSuccess.hidden = false;
+      correctionSuccess.setAttribute("tabindex", "-1");
+      correctionSuccess.focus({ preventScroll: true });
+    });
+  }
+})();

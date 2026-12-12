@@ -1,566 +1,428 @@
-# Top SEO Bangladesh — MVP Low-Fidelity Wireframes
+# BD SEO Award — Page Inventory & Wireframe Notes
 
-**Document type:** Low-fidelity page layouts and interaction flows  
-**Status:** Proposed for owner review  
-**Scope:** Phase 1 Directory MVP only  
-**Related documents:** [agent.md](./agent.md) · [moderatorguideline.md](./moderatorguideline.md) · [designspec.md](./designspec.md)
+**Document type:** Low-fidelity page layouts, flows and interaction requirements  
+**Status:** Matches the implemented Phase 1–3 static template; Django conversion next  
+**Last updated:** 12 December 2026  
+**Related documents:** [agent.md](./agent.md) · [designspec.md](./designspec.md) · [moderatorguideline.md](./moderatorguideline.md)
 
 ---
 
-## 1. Wireframe rules
+## 1. Purpose and rules
 
-These wireframes define content order, page structure, and key interactions. They are not final visual designs or implementation specifications.
-
-- Use neutral grey boxes and text labels; do not finalize colors, icons, imagery, or brand assets here.
-- Use realistic content lengths in later design work, but do not invent real people, companies, testimonials, statistics, or results.
-- Use clearly marked fictional sample data only in prototype demonstrations.
-- Keep the MVP focused on finding and evaluating directory listings.
-- Do not include rankings, ranking scores, a resources hub, or community features.
-- Keep professional and company page types distinct.
-- Make all core journeys usable on mobile as well as desktop.
-
-## 2. MVP sitemap
-
-```mermaid
-flowchart TD
-    H[Home]
-    H --> P[SEO Professionals]
-    H --> C[SEO Companies]
-    H --> S[Submit a Listing]
-    H --> CL[Claim a Profile]
-    H --> A[About / Transparency]
-    P --> PP[Professional Profile]
-    C --> CP[Company Profile]
-    S --> ST{Listing type}
-    ST --> SI[Individual submission]
-    ST --> SC[Company submission]
-    CL --> CF[Find existing profile]
-    CF --> CR[Claim request]
-```
-
-The primary public navigation contains Home, SEO Professionals, SEO Companies, Submit a Listing, Claim a Profile, and About / Transparency. Categories and locations are filters or contextual links, not mandatory top-level navigation items.
-
-## 3. Shared desktop shell
-
-```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│ TOP SEO BANGLADESH     Professionals  Companies  Submit  Claim  About   │
-├─────────────────────────────────────────────────────────────────────────┤
-│                                                                         │
-│                         PAGE CONTENT                                   │
-│                                                                         │
-├─────────────────────────────────────────────────────────────────────────┤
-│ About / Transparency | Policies | Contact | Correction request         │
-└─────────────────────────────────────────────────────────────────────────┘
-```
-
-Header behavior:
-- Wordmark links to Home.
-- Navigation links lead only to live MVP pages.
-- Submit and Claim remain easy to locate without overpowering discovery.
-- On narrow screens, collapse navigation into an accessible menu.
-- No Rankings, Resources, or Community menu item in MVP.
-
-## 4. Homepage wireframe
-
-### Desktop
-
-```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│ HEADER: Wordmark | Professionals | Companies | Submit | Claim | About   │
-├─────────────────────────────────────────────────────────────────────────┤
-│                                                                         │
-│  Find SEO professionals and companies in Bangladesh                    │
-│  A clear, independent directory to explore SEO expertise.              │
-│                                                                         │
-│  [ Search by name, service, specialization or location          ][Go]  │
-│                                                                         │
-│  [ Browse Professionals ]              [ Browse Companies ]            │
-│                                                                         │
-├─────────────────────────────────────────────────────────────────────────┤
-│  EXPLORE THE DIRECTORY                                                  │
-│  ┌────────────────────────────┐  ┌────────────────────────────┐         │
-│  │ SEO PROFESSIONALS          │  │ SEO COMPANIES              │         │
-│  │ Short explanation          │  │ Short explanation          │         │
-│  │ [Explore professionals]    │  │ [Explore companies]        │         │
-│  └────────────────────────────┘  └────────────────────────────┘         │
-├─────────────────────────────────────────────────────────────────────────┤
-│  DIRECTORY PROFILES (only if approved listings exist)                   │
-│  [Profile card]       [Profile card]       [Profile card]               │
-├─────────────────────────────────────────────────────────────────────────┤
-│  HOW THE DIRECTORY WORKS                                                │
-│  1. Discover listings  2. Review profile information  3. Contact direct │
-│  Short explanation of listing and claim labels.                         │
-├─────────────────────────────────────────────────────────────────────────┤
-│  ARE YOU AN SEO PROFESSIONAL OR COMPANY?                                │
-│  [Submit a listing]                         [Claim an existing profile] │
-├─────────────────────────────────────────────────────────────────────────┤
-│  TRANSPARENCY: Independent directory • Clear status meanings            │
-│  [About / Transparency]                                                 │
-├─────────────────────────────────────────────────────────────────────────┤
-│  FOOTER                                                                  │
-└─────────────────────────────────────────────────────────────────────────┘
-```
-
-### Homepage behavior
-- Search submits to the relevant directory/search results view.
-- Browse Professionals and Browse Companies open their respective directories.
-- Profile cards appear only when there are approved public listings.
-- If there are not enough listings, omit the profile row rather than showing empty placeholders.
-- No ranking sections, “top SEO” lists, community previews, resource teasers, or fabricated counters.
-
-### Mobile stacking order
-1. Compact header.
-2. Headline and short description.
-3. Search field and search action.
-4. Two directory entry cards stacked vertically.
-5. Approved profile cards, if available.
-6. How it works.
-7. Submit and claim actions.
-8. Transparency link and footer.
-
-## 5. SEO Professionals directory
-
-### Desktop
-
-```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│ HEADER                                                                  │
-├─────────────────────────────────────────────────────────────────────────┤
-│ SEO Professionals                                                       │
-│ Browse individual SEO professionals based in Bangladesh.               │
-│ [ Search professionals by name, service or skill                 ][Go] │
-├───────────────────────┬─────────────────────────────────────────────────┤
-│ FILTERS               │  Results: [actual count]                        │
-│                       │  Sort: [Name v] [Recently updated v]            │
-│ Location              │                                                 │
-│ [Select location]     │  ┌───────────────────────────────────────────┐  │
-│                       │  │ [Photo] Name                              │  │
-│ Specialization        │  │         Professional headline              │  │
-│ [ ] Technical SEO     │  │         Location                            │  │
-│ [ ] Local SEO         │  │         Short profile summary                │  │
-│ [ ] E-commerce SEO    │  │         [Specialization] [Specialization]   │  │
-│                       │  │         [Status explanation] [View profile] │  │
-│ Services              │  └───────────────────────────────────────────┘  │
-│ [Select services]     │                                                 │
-│                       │  ┌───────────────────────────────────────────┐  │
-│ Industry              │  │ [Photo] Name ...                          │  │
-│ [Select industry]     │  └───────────────────────────────────────────┘  │
-│                       │                                                 │
-│ Experience            │  [Previous]  Page 1 of N  [Next]                │
-│ [Select range]        │                                                 │
-│                       │                                                 │
-│ [Apply filters]       │                                                 │
-│ [Reset filters]       │                                                 │
-└───────────────────────┴─────────────────────────────────────────────────┘
-```
-
-### Interactions and states
-- Search and filters update the result set and visible result count.
-- Active filters are shown as removable chips above results.
-- Sort choices must not imply a quality ranking. MVP options: name and recently updated.
-- Empty state: “No professionals match these filters.” Include Reset filters and a route to browse all professionals.
-- A temporary loading state should preserve the page structure and announce that results are loading.
-- If a filter has no reliable data, do not expose it merely to make the filter panel look complete.
-
-### Mobile
-- Search appears before filters.
-- Filters open in a labelled drawer or expandable panel.
-- Show active-filter count and selected chips.
-- One profile card per row.
-- Keep result count and sort control visible without crowding.
-
-## 6. SEO Companies directory
-
-Use the same overall directory structure as the professional directory, with company-specific filters and card content.
-
-### Desktop
-
-```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│ HEADER                                                                  │
-├─────────────────────────────────────────────────────────────────────────┤
-│ SEO Companies                                                           │
-│ Explore SEO companies operating from Bangladesh.                        │
-│ [ Search companies by name, service or industry                   ][Go]│
-├───────────────────────┬─────────────────────────────────────────────────┤
-│ FILTERS               │  Results: [actual count]                        │
-│                       │  Sort: [Company name v] [Recently updated v]    │
-│ Location              │                                                 │
-│ [Select location]     │  ┌───────────────────────────────────────────┐  │
-│                       │  │ [Logo] Company name                        │  │
-│ Services              │  │        Location                             │  │
-│ [Select services]     │  │        Short company description            │  │
-│                       │  │        [SEO service] [Specialization]       │  │
-│ Specialization        │  │        [Status explanation] [View company]   │  │
-│ [Select]              │  └───────────────────────────────────────────┘  │
-│                       │                                                 │
-│ Industries            │  ┌───────────────────────────────────────────┐  │
-│ [Select industries]   │  │ [Logo] Company name ...                    │  │
-│                       │  └───────────────────────────────────────────┘  │
-│ Markets served        │                                                 │
-│ [Select markets]      │  [Previous]  Page 1 of N  [Next]                │
-│                       │                                                 │
-│ [Apply filters]       │                                                 │
-│ [Reset filters]       │                                                 │
-└───────────────────────┴─────────────────────────────────────────────────┘
-```
-
-Do not show star ratings, review counts, team-size comparisons, rank positions, or paid placement as a quality signal.
-
-## 7. Individual professional profile
-
-### Desktop
-
-```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│ HEADER                                                                  │
-├─────────────────────────────────────────────────────────────────────────┤
-│ [Profile image]  Full Name                                               │
-│                  Professional headline                                  │
-│                  Location                                               │
-│                  [Accurate status label + What this means]              │
-│                  [Website] [LinkedIn] [Contact, if selected for public]  │
-├─────────────────────────────────────────────────────────────────────────┤
-│ MAIN CONTENT                                      │ OPTIONAL SIDEBAR    │
-│                                                   ┌───────────────────┐ │
-│ About                                              │ Key information   │ │
-│ Short biography                                    │ Location          │ │
-│                                                   │ Specializations  │ │
-│ Specializations                                    │ Services          │ │
-│ [Technical SEO] [Local SEO] ...                    │ Markets served    │ │
-│                                                   └───────────────────┘ │
-│ Services                                                                  │
-│ Clear list of services                                                   │
-│                                                                           │
-│ Industries and markets served                                             │
-│                                                                           │
-│ Experience and work history                                               │
-│ Only supplied and appropriately labelled information                     │
-│                                                                           │
-│ Portfolio and case studies                                                │
-│ [Case study title / short context / source link]                          │
-│                                                                           │
-│ Articles, talks, teaching or contributions                                │
-│ Only where supported by public links                                      │
-│                                                                           │
-│ Last updated / reviewed: [date, if available]                             │
-│ [Report an issue] [Request a correction]                                  │
-├─────────────────────────────────────────────────────────────────────────┤
-│ FOOTER                                                                  │
-└─────────────────────────────────────────────────────────────────────────┘
-```
+These wireframes define content order, page structure and key interactions. They are not pixel specifications; the implemented HTML/Tailwind template is the visual reference.
 
 Rules:
-- The primary column carries the professional story; the sidebar is supplementary and may move below the content on mobile.
-- Status label must open a clear explanation.
-- Clearly distinguish professional-provided information from information independently reviewed.
-- Do not display a score, rank, rating, review count, or “top professional” badge.
 
-## 8. Company profile
+- Awards come first; the directory supports discovery and does not drive results.
+- Present winners field by field; never invent an overall ranking across fields.
+- Archive each edition; do not mix years on one result view.
+- Keep People's Choice visually and verbally separate from editorial awards.
+- Label sample data in the template.
+- Design mobile-first; all flows must work at 390px.
+- Do not add community, messaging, Q&A or member feeds.
 
-### Desktop
+---
 
-```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│ HEADER                                                                  │
-├─────────────────────────────────────────────────────────────────────────┤
-│ [Company logo] Company Name                                              │
-│                Location / Bangladesh operating base                      │
-│                [Accurate business/listing status + explanation]          │
-│                [Official website] [Public contact links]                 │
-├─────────────────────────────────────────────────────────────────────────┤
-│ Company overview                                                         │
-│ Company-provided description                                             │
-│                                                                           │
-│ SEO services and specializations                                         │
-│ [Technical SEO] [E-commerce SEO] ...                                     │
-│                                                                           │
-│ Industries and markets served                                             │
-│                                                                           │
-│ Team information                                                         │
-│ Only when supplied and appropriate to publish                            │
-│                                                                           │
-│ Portfolio and case studies                                                │
-│ [Case study title / scope / source link]                                  │
-│                                                                           │
-│ Last updated / reviewed: [date, if available]                             │
-│ [Report an issue] [Request a correction]                                  │
-├─────────────────────────────────────────────────────────────────────────┤
-│ FOOTER                                                                  │
-└─────────────────────────────────────────────────────────────────────────┘
+## 2. Sitemap
+
+```
+Home
+├── Awards (current edition)
+│   ├── Award field × 6
+│   ├── People's Choice vote
+│   ├── Methodology
+│   └── Awards archive
+│       ├── 2025 archive
+│       └── 2024 archive
+├── SEO Professionals
+│   └── Professional profile
+├── SEO Companies
+│   └── Company profile
+├── Submit a Listing
+├── Claim a Profile
+├── Resources
+│   ├── Article
+│   └── Events
+└── About / Transparency
+    └── Verification
 ```
 
-Do not imply that every team member, service, client, or result has been independently verified. No ranking score or company position in MVP.
+Year switching appears on the awards hub and archive pages. Field pages show current results plus a past-winners table; separate archive pages hold each year's six winners.
 
-## 9. Submit a Listing flow
+Primary navigation: Home · Awards · SEO Professionals · SEO Companies · Resources · About.  
+Secondary actions: Claim a Profile · Submit a Listing.  
+People's Choice is promoted from the awards page, homepage and footer.
 
-### Flow
+---
 
-```mermaid
-flowchart TD
-    A[Submit a Listing page] --> B{Choose listing type}
-    B --> C[Individual professional form]
-    B --> D[SEO company form]
-    C --> E[Review public information and consent]
-    D --> E
-    E --> F{Form valid?}
-    F -->|No| G[Show field-level errors]
-    G --> C
-    F -->|Yes| H[Submission received]
-    H --> I[Pending review explanation]
+## 3. Shared shell
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│ BD SEO Award    Home Awards Professionals Companies Resources About │
+│                                    Claim a Profile  [Submit Listing]│
+├─────────────────────────────────────────────────────────────────────┤
+│                         PAGE CONTENT                                │
+├─────────────────────────────────────────────────────────────────────┤
+│ Explore: Awards 2026 · People's Choice · Archive · Directory · ...  │
+│ Information: Methodology · Verification · About · Corrections       │
+│ © BD SEO Award · bdseoaward.com                                     │
+└─────────────────────────────────────────────────────────────────────┘
 ```
 
-### Step 1 — Choose listing type
+Mobile: wordmark + menu button; vertical menu with all links; menu closes on link click or Escape; focus returns to the button.
 
-```text
-┌───────────────────────────────────────────────────────────────┐
-│ Submit a Listing                                               │
-│ Add an SEO professional or SEO company to the directory.      │
-│                                                               │
-│ ┌────────────────────────────┐ ┌────────────────────────────┐ │
-│ │ Individual professional    │ │ SEO company                │ │
-│ │ For a person offering SEO  │ │ For an SEO business        │ │
-│ │ services or expertise.     │ │ operating in Bangladesh.   │ │
-│ │ [Continue]                 │ │ [Continue]                 │ │
-│ └────────────────────────────┘ └────────────────────────────┘ │
-│                                                               │
-│ Explain review and publication process.                       │
-└───────────────────────────────────────────────────────────────┘
+---
+
+## 4. Homepage
+
+Order:
+
+1. Header.
+2. Hero (left): eyebrow "Bangladesh SEO Awards 2026"; H1 "The top SEO professionals in Bangladesh, field by field."; supporting copy; "See the 2026 awards" + "Browse the directory"; independence note.
+3. Hero (right): 2026 winners panel — six rows (field, winner, score), "View all award fields", "Past awards", sample note.
+4. Value strip: curated directory, clear listing process, transparent information, Bangladesh focused.
+5. Awards by field: six cards with winner and field link; "2026 edition · Past award years"; "Vote — People's Choice" and methodology links.
+6. How the awards work: four steps: eligibility, evidence, independent scoring, publication; methodology/verification buttons.
+7. Directory: professional and company cards; "listing is not a ranking" note.
+8. Resources: three article cards.
+9. Independence band (navy).
+10. Listing-owner CTA.
+11. Footer.
+
+Mobile stacking: copy → actions → note → winners panel → value strip → fields → process → directory → resources → independence → CTA → footer.
+
+---
+
+## 5. Awards hub (2026)
+
+```
+Breadcrumb Home / Awards 2026
+Editorial awards
+BD SEO Awards 2026
+[copy] [year pills: 2026 current | 2025 | 2024]
+[Vote — People's Choice]
+                         [Fact card: evaluation period, last reviewed,
+                          fields, methodology version, methodology link]
+[Sample notice]
+2026 award winners                    Scores out of 100
+[Technical] [Local] [E-commerce]
+[Content] [International] [AI Search / GEO]
+   each: field · winner · score · view field
+Previous award years
+[2025 archive card] [2024 archive card]
+Award cycle (4 steps)
+Company awards (separate, in preparation)
+Award integrity band
+Correction CTA
 ```
 
-### Step 2A — Individual form structure
+Interactions:
 
-```text
-┌───────────────────────────────────────────────────────────────┐
-│ Individual professional listing                               │
-│                                                               │
-│ BASIC INFORMATION                                             │
-│ Full name *                 [____________________________]    │
-│ Professional headline       [____________________________]    │
-│ Location in Bangladesh *    [____________________________]    │
-│ Short biography *           [____________________________]    │
-│                                                               │
-│ SEO PROFILE                                                   │
-│ Specializations *           [Select one or more__________]    │
-│ Services offered            [____________________________]    │
-│ Industries served           [____________________________]    │
-│ Markets served              [____________________________]    │
-│ Experience                  [Select / enter range________]    │
-│                                                               │
-│ PUBLIC LINKS                                                  │
-│ Website                     [____________________________]    │
-│ LinkedIn                    [____________________________]    │
-│ Portfolio / case studies    [____________________________]    │
-│                                                               │
-│ CONTACT AND CONSENT                                            │
-│ Public contact preference   [____________________________]    │
-│ [ ] I agree to the listing terms and public display notice.    │
-│ [ ] I confirm the information is accurate to the best of me.  │
-│                                                               │
-│ [Review submission]                                            │
-└───────────────────────────────────────────────────────────────┘
+- Year pills link to `awards-2025.html` / `awards-2024.html`.
+- Field cards link to the relevant field page.
+- Vote button links to `vote.html`.
+- No live vote totals or company scores.
+
+---
+
+## 6. Archive page (2025 / 2024)
+
+```
+Breadcrumb Home / Awards / 2025 archive
+Past awards · archive
+BD SEO Awards 2025
+[year pills, 2025 active]
+[copy: archived edition]
+                         [Fact card: evaluation period, last reviewed,
+                          six fields, status Archived]
+[Archive notice: past edition, sample data, link to 2026]
+2025 winners (six cards, score, "Archived result")
+About archived results (not re-scored; corrections allowed)
+Browse other years [pills, current year active]
 ```
 
-### Step 2B — Company form structure
+Archived winners are not linked to current field pages, to avoid implying they are current results. Field pages link back to the relevant archive.
 
-```text
-┌───────────────────────────────────────────────────────────────┐
-│ SEO company listing                                           │
-│                                                               │
-│ COMPANY INFORMATION                                           │
-│ Company name *              [____________________________]    │
-│ Official website *          [____________________________]    │
-│ Bangladesh location *       [____________________________]    │
-│ Company description *       [____________________________]    │
-│ Founded year                [____________]                    │
-│ Team-size range             [Select / optional___________]    │
-│                                                               │
-│ SERVICES AND MARKETS                                           │
-│ SEO services *              [Select one or more__________]    │
-│ Specializations             [Select one or more__________]    │
-│ Industries served           [____________________________]    │
-│ Markets served              [____________________________]    │
-│                                                               │
-│ PUBLIC LINKS AND CONTACT                                       │
-│ LinkedIn / business profile  [____________________________]    │
-│ Portfolio / case studies     [____________________________]    │
-│ Public contact preference    [____________________________]    │
-│                                                               │
-│ [ ] I am authorized to submit this company information.       │
-│ [ ] I agree to the listing terms and public display notice.   │
-│                                                               │
-│ [Review submission]                                            │
-└───────────────────────────────────────────────────────────────┘
+---
+
+## 7. Award field page
+
+```
+Breadcrumb Home / Awards / Technical SEO
+2026 award · Technical SEO
+Top Technical SEO Professionals in Bangladesh
+[copy]
+                         [Fact card: evaluation period, last reviewed,
+                          candidates reviewed, methodology]
+[Sample notice]
+[Winner card: 2026 winner badge · initials · name · headline · location
+ status labels · summary · View profile / How scoring works
+ overall score card: 86/100, evidence, period, reviewed, second review]
+How the 86 was scored
+[Criterion | Weight | Rating | Points table + total]
+Runner-up & shortlist
+[Runner-up card] [Shortlist card]
+What was reviewed                    Award scope & limits
+[evidence bullets]                   [limits + eligibility link]
+Past winners — Technical SEO
+[2025 winner · score · view archive]
+[2024 winner · score · view archive]
+Other 2026 fields                    [All awards]
+Correction band
 ```
 
-These field groups are a wireframe proposal, not a final approved data-collection policy. Required fields, consent wording, validation, and retention must be reviewed before implementation. Do not request NID/passport details, confidential client files, or sensitive identity evidence in these forms.
+No winner name may appear without the year and field context. Scores are shown only when the evidence gate is met.
 
-### Step 3 — Review and confirmation
+---
 
-Before final submission, show:
-- A readable summary of the information that may be published.
-- Which fields are public.
-- Consent and accuracy confirmations.
-- Edit/back action.
-- Final submit action.
+## 8. People's Choice vote
 
-After submission, show a confirmation page:
-- “Your listing submission has been received.”
-- A neutral “Pending review” state.
-- What happens next and how the user can request a correction.
-- Do not say “approved”, “verified”, or “published” until those actions actually occur.
-
-## 10. Claim a Profile flow
-
-### Flow
-
-```mermaid
-flowchart TD
-    A[Claim a Profile page] --> B[Search for existing profile]
-    B --> C{Correct profile found?}
-    C -->|No| D[Offer Submit a Listing route]
-    C -->|Yes| E[Select profile]
-    E --> F[Explain claim and proof requirements]
-    F --> G[Submit claim request]
-    G --> H[Claim pending review]
-    H --> I[Decision and next steps]
+```
+Breadcrumb Home / Awards / People's Choice vote
+Audience vote
+People's Choice 2026
+[copy: separate from editorial awards]
+                         [Fact card: voting period 10–31 Dec 2026,
+                          one vote per person, results 8 Jan 2027,
+                          six nominees]
+[Template notice]
+Choose one nominee
+[6 nominee cards: field · 2026 winner, name, headline, location]
+Email address [ required, privacy note ]
+[ ] consent
+One verified vote · closes 31 Dec      [Cast your vote]
 ```
 
-### Claim page
+Confirmation state:
 
-```text
-┌───────────────────────────────────────────────────────────────┐
-│ Claim a Profile                                                │
-│ Claiming requests control of an existing directory record.    │
-│ It does not certify SEO skill or guarantee a ranking.         │
-│                                                               │
-│ Find your profile                                              │
-│ [Search name or company name____________________________]      │
-│ [Search]                                                       │
-│                                                               │
-│ Matching profiles                                              │
-│ [Profile result: Name / type / location] [Select]              │
-│                                                               │
-│ If you cannot find the profile: [Submit a new listing]        │
-└───────────────────────────────────────────────────────────────┘
+```
+Vote received (preview)
+Nominee: [name]   Field: [field]
+In production: verification email required; duplicates rejected.
+[Back to awards] [Voting rules]
 ```
 
-### Claim request form and confirmation
+Sidebar: voting rules; "separate from the awards"; previous People's Choice winners linked to archives; privacy.
 
-After selecting a profile:
-- Show the selected profile so the claimant can confirm it is correct.
-- Ask for claimant name and a contact channel.
-- Ask the claimant to explain their relationship to the individual or company.
-- Use only the proof method approved for the MVP.
-- Do not introduce document upload or sensitive identity collection without an approved secure process.
-- Explain that the request is pending and does not change the public profile immediately.
+States:
 
-## 11. About / Transparency page
+- No nominee → native validation blocks submit, first radio focused.
+- Invalid email → field error.
+- Consent missing → field error.
+- Success → form hidden, confirmation shown and focused.
 
-```text
-┌───────────────────────────────────────────────────────────────┐
-│ About Top SEO Bangladesh                                       │
-│ What the directory is, who it serves, and its Bangladesh focus│
-│                                                               │
-│ OUR PURPOSE                                                    │
-│ Short, factual explanation                                     │
-│                                                               │
-│ HOW THE DIRECTORY WORKS                                        │
-│ Listing → Review → Publication → Correction                    │
-│                                                               │
-│ WHAT STATUS LABELS MEAN                                        │
-│ Listed / Claimed / Unverified / Claim pending                  │
-│ Each with a plain-language explanation                         │
-│                                                               │
-│ WHAT WE CHECK — AND WHAT WE DO NOT CLAIM                       │
-│ Clear limitations; no implied expertise certification         │
-│                                                               │
-│ INDEPENDENCE AND PAID PROMOTION                                │
-│ Explain separation of commercial promotion and editorial      │
-│ decisions.                                                     │
-│                                                               │
-│ CORRECTIONS AND REPORTS                                        │
-│ [Request a correction] [Report an issue]                       │
-└───────────────────────────────────────────────────────────────┘
+---
+
+## 9. Directories
+
+```
+SEO Professionals
+[copy] [Search] [Sort]
+┌ Filters ─┐ ┌ Results ──────────────────────┐
+│ Location │ │ Showing 6 of 6 · chips · reset│
+│ Specs    │ │ [Profile card]               │
+│ Services │ │ [Profile card]               │
+│ Industry │ │ ...                          │
+│ Exp.     │ │ [Empty state] [Pagination]   │
+└──────────┘ └──────────────────────────────┘
 ```
 
-Do not publish provisional ranking weights here as an active ranking methodology. Rankings are a Phase 2 feature and require separate approval.
+- Search matches name, headline and summary.
+- Filters: any-of within checkbox groups; exact match within season selects.
+- Chips remove individual filters; reset clears all.
+- URL parameters (`?q=`, `?spec=`, `?location=`) prefill the page.
+- Sort by name or recently updated; never "rank".
+- Every sample card has a "Sample" badge.
+- Empty state offers reset; pagination hidden when no results.
 
-## 12. Shared interaction states
+Companies mirror the structure with industry and markets filters and company cards.
 
-Design the following states for relevant pages and components:
+---
 
-| State | Expected treatment |
+## 10. Profiles
+
+Professional:
+
+```
+Breadcrumb Home / Professionals / Name
+[initials] Name [Sample]
+Headline · Location
+[Listed] [Evidence reviewed]
+[Website] [Claim this profile]
+[Award banner: 2026 winner · field · score · view award]
+[Sample notice]
+Main column                          Sidebar
+About                                Award recognition + history
+Specializations & services           Key information
+Industries & markets                 Public links
+Experience                           Manage this profile
+Portfolio & case studies
+Articles, talks, contributions
+Last updated · report/correction
+```
+
+Company:
+
+```
+[logo] Company [Sample]
+Descriptor · location · founded
+[Listed] [Business details unverified]
+[Website] [Claim this company]
+Main: overview, services, industries/markets, team capability,
+case studies, last updated
+Sidebar: key information, public links, company awards status,
+manage this profile
+```
+
+Attribution labels distinguish provided and reviewed information. No ranking score outside award context.
+
+---
+
+## 11. Submit and claim flows
+
+### Submit a listing
+
+```
+Submit a listing
+[copy] [Template notice]
+What are you listing?
+[Individual] [SEO company]      ← radio cards
+Fields marked * required
+Individual: Basic information → SEO profile → Public links → Consent
+Company:    Company info → Services & markets → Public links → Consent
+[Back to directory]             [Submit for review]
+```
+
+- Hidden type group is `hidden` and its controls disabled.
+- At least one specialization (individual) and one service (company) required.
+- Confirmation replaces the form and states review is pending; back action restores the form.
+
+### Claim a profile
+
+```
+Claim a profile
+[copy: claim ≠ expertise or award]
+Find your profile [search]
+[Ayesha Rahman] [Select]
+[Northline SEO] [Select]
+[Tanvir Hossain] [Select]
+[Delta Search Labs] [Select]
+No match: submit a new listing
+
+[Claim panel: selected name/meta]
+Name · Email · Relationship · Verification method · Notes
+[ ] consent
+[Choose a different profile] [Submit claim request]
+```
+
+- Selecting a profile reveals the panel and focuses the first field.
+- Successful submit shows a pending-review confirmation.
+- "Choose a different profile" hides the panel and returns focus to search.
+
+---
+
+## 12. Policy, resources and events
+
+About: purpose, listing flow, awards and evidence, status labels, independence, privacy, correction form with success state, FAQ.
+
+Methodology: sticky contents; purpose, score meaning, eligibility, criteria table, 0–5 scale, calculation example, evidence tiers, gate, field awards, ties, review cycle, appeals, independence, limitations, company status, approval status.
+
+Verification: separate decisions, profile labels, identity levels, business verification, evidence labels, what is checked/not claimed, privacy, request flow.
+
+Resources: featured article, working type filters, article grid, events teaser, editorial policy.
+
+Article: category, title, standfirst, author/date/reading time, sticky contents, body with headings/lists/table/callout, sources, related links, correction route.
+
+Events: upcoming/past cards with date block, type, location, organiser, sample labels; "submissions not open" panel.
+
+---
+
+## 13. Shared states
+
+| State | Treatment |
 |---|---|
 | Default | Clear labels, visible actions, readable content |
-| Hover | Subtle feedback; never the only way to reveal information |
-| Keyboard focus | Strong visible focus indicator |
-| Loading | Preserve layout and communicate that work is in progress |
-| Empty search | Explain no matches and offer reset/browse-all action |
-| No approved listings | Explain that no public listings are currently available; do not invent content |
-| Validation error | Field-level message plus clear summary where needed |
-| Submission received | Confirmation and next-step explanation |
+| Hover | Subtle border/background feedback |
+| Keyboard focus | Strong visible outline; white on dark surfaces |
+| Disabled | Muted styling plus explanatory text |
+| Empty search | Reason, reset and browse-all actions |
+| No approved listings | Honest explanation; no invented profiles |
+| Validation error | Field-level message and clear summary |
+| Submission received | Confirmation and next steps; never "approved" |
 | Claim pending | Neutral status; no implication of approval |
-| Unavailable profile | Explain unavailable state and provide a report/correction route |
-| Error | Human-readable message and safe retry route |
+| Archived edition | "Archived" badge; link to current edition |
+| Vote received | Selected nominee/field; verification explanation |
+| Unavailable content | Explanation and correction route |
 
-## 13. Responsive wireframe rules
+---
 
-### Mobile
-- Single-column page layout.
-- Compact header with accessible menu.
-- Search input full width.
-- Filters in a drawer or disclosure panel, with selected filters summarized.
-- Profile cards stacked vertically.
-- Profile sidebars become sections in the main content flow.
-- Forms use one field per row with comfortable tap targets.
-- Avoid sticky elements that obscure content or actions.
+## 14. Responsive behaviour
 
-### Tablet
-- Two-column cards only where there is sufficient width.
-- Filters may be a top panel or a narrow side panel.
-- Maintain readable content widths.
+Mobile:
 
-### Desktop
-- Directory filters may occupy a left sidebar.
-- Results use the remaining content width.
-- Profile content may use a main column and a modest supporting column.
-- Forms use a readable maximum width and clear sections.
+- Single column; header menu; full-width primary actions.
+- Winners panel and award cards stack.
+- Tables scroll inside their own container; page does not scroll horizontally.
+- Filters stack above results.
+- Forms one field per row where practical.
+- Vote nominee cards single column.
 
-## 14. Content and sample-data rules
+Tablet: two-column grids where space permits.
 
-- Use placeholder labels such as “Sample Professional” only in internal mockups.
-- Never publish prototype sample data to the real directory.
+Desktop: 1200px grid; filter sidebar; profile main + sidebar; sticky contents on policy pages.
+
+---
+
+## 15. URL and SEO notes
+
+Static template files map to future Django routes:
+
+| Static file | Planned route |
+|---|---|
+| `index.html` | `/` |
+| `awards.html` | `/awards/` |
+| `awards-2025.html` | `/awards/2025/` |
+| `technical-seo.html` | `/awards/2026/technical-seo/` |
+| `vote.html` | `/vote/` |
+| `professionals.html` | `/professionals/` |
+| `professional-profile.html` | `/professionals/<slug>/` |
+| `companies.html` | `/companies/` |
+| `company-profile.html` | `/companies/<slug>/` |
+| `methodology.html` | `/awards/methodology/` |
+| `verification.html` | `/verification/` |
+| `resources.html` | `/resources/` |
+| `resource-article.html` | `/resources/<slug>/` |
+| `events.html` | `/events/` |
+
+- One canonical URL per result and profile.
+- Archive URLs remain stable.
+- Avoid indexable filter combinations; canonicalise directory results.
+- Do not mark up unsupported ratings or awards.
+
+---
+
+## 16. Sample data rules
+
+- Use "Sample" badges on cards and notices on pages with fictional content.
 - Do not use real people's images or company logos without permission.
-- Do not fabricate case studies, traffic growth, client names, testimonials, review counts, or credentials.
-- Use “Not provided” or omit optional fields instead of inventing values.
-- Avoid fake ranking badges and star ratings.
-- Use Bangla names and text samples in visual QA to ensure correct font and line wrapping, without assuming the sample belongs to a real person.
+- Do not fabricate case-study outcomes, traffic, clients, testimonials or credentials.
+- Clearly distinguish 2026 current results from 2025/2024 archives.
+- Replace every sample name, score, date and vote with approved records before launch.
 
-## 15. Wireframe review checklist
+---
 
-- [ ] Homepage clearly directs visitors to professional or company discovery.
-- [ ] Directory pages make search and filters easy to use.
-- [ ] Professional and company cards show distinct, relevant information.
-- [ ] Profile pages prioritize useful information and avoid unsupported claims.
-- [ ] Status labels have clear explanations.
-- [ ] Submission forms show public-display and consent information.
-- [ ] Claim flow explains that a claim is not an expertise endorsement.
-- [ ] No insecure identity-document upload is proposed.
-- [ ] Empty, loading, error, pending, and confirmation states are covered.
-- [ ] Mobile layout is defined for every MVP page type.
-- [ ] No rankings, resources hub, or community UI appears in MVP.
-- [ ] All prototype content is clearly fictional or owner-approved.
+## 17. Review checklist
 
-## 16. Next design activity
-
-After owner review of these low-fidelity wireframes:
-1. Resolve structural feedback and confirm the MVP page flows.
-2. Confirm exact form fields and public/private field rules.
-3. Confirm the visual identity direction and basic design tokens.
-4. Produce high-fidelity desktop and mobile designs.
-5. Review accessibility, content clarity, and responsive behavior.
-6. Obtain written design approval before any frontend implementation.
-
-**Authorization boundary:** This document is a planning artifact. It does not authorize application code, live data collection, public listing publication, or deployment.
+- [ ] Awards are presented field by field and year by year.
+- [ ] Year switcher and archived notices are clear.
+- [ ] Field pages show current result, breakdown and past winners.
+- [ ] People's Choice is visibly separate from editorial awards.
+- [ ] Voting requires a nominee, verification email and consent.
+- [ ] Directory filters, chips, count and empty state work.
+- [ ] Profiles distinguish provided and reviewed information.
+- [ ] Submission and claim flows explain what happens next.
+- [ ] Correction routes exist on every result and profile.
+- [ ] No community or messaging UI exists.
+- [ ] Mobile layouts are complete and usable.
+- [ ] All sample data is labelled.

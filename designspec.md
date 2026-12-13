@@ -191,12 +191,39 @@ Empty state explains the cause and offers reset.
 
 ### 4.7 Profiles
 
-- Header: initials/logo, name, headline, location, status labels, website, claim action.
-- Individual: award banner, about, specializations/services, industries/markets, experience, portfolio, contributions, last updated, correction links.
-- Company: overview, services, industries/markets, team capability, portfolio, last updated.
+**Individual profile (implemented as a tabbed evidence portfolio)**
+
+- Header: initials/photo, name, headline, location, experience with source, languages, availability, featured specializations, profile/claim status labels, and a verification snapshot (identity, experience, projects, skills, achievements).
+- Optional website and public links (LinkedIn, GitHub, YouTube); a website is never required.
+- Award banner for the current year, linked to the field page.
+- Section tabs: **Overview · Skills · Projects · Resources · Open source · Events · Reviews · Ranking**.
+- Overview: about, current positions (including multiple and non-traditional arrangements), previous experience timeline with verification states, ranking summary by field, services/industries/markets/languages, credentials (self-declared vs verified), platform contribution history.
+- Skills: controlled taxonomy grouped by the six fields; self-assessed vs verified levels, per-skill status and evidence links.
+- Projects: anonymised or named case studies with problem, role, work, outcome, period, evidence state and privacy note.
+- Resources: original vs curated items, creator/curator attribution, verification state and usefulness ratings (separate from editorial awards).
+- Open source: original tools and substantive contributions with role, evidence and verification; no stars, forks or commit counts as credibility.
+- Events: participation and organising roles kept distinct, with evidence and verification.
+- Reviews: three independent received categories (Community Help, Content & Resources, Professional Services) with separate averages, counts, distributions and responses; reviews given; external reputation listings shown separately and never merged.
+- Ranking: overall and specialist ranks, current/previous/highest, score, confidence, "not ranked"/"insufficient evidence" states, calculation date, methodology link and history.
 - Sidebar: award recognition with history, key information, public links, manage-profile card.
-- Attribution labels: "Provided by the professional/company".
-- No ranking position or score outside the award context.
+- Attribution labels: "Provided by the professional/company"; verification labels are claim-specific.
+- No popularity, follower or engagement metrics; no private evidence.
+
+**Company profile**
+
+- Header: logo, company name, descriptor, location, founded year, website, status labels.
+- Overview, services, industries/markets, team capability, portfolio, last updated.
+- Sidebar: key information, public links, company-award status, manage-profile card.
+- Company awards remain a separate, unpublished methodology.
+- No company score or position in the current template.
+
+### 4.7.1 Profile information model
+
+- Specialisations: Technical, Local, E-commerce, Content, International, AI Search / GEO.
+- Verification states: Verified, Partially verified, Pending, Self-declared/Not verified, Rejected, Re-verification required, Insufficient evidence.
+- Ranking states: Ranked, Not ranked (no field evidence), Insufficient evidence (gate not met).
+- Reviews and external reputation are never combined into a single score or used as automatic ranking points.
+- Skills are claims until evidence is reviewed; self-assessed levels are never displayed as verified endorsements.
 
 ### 4.8 Submit and claim
 
@@ -228,6 +255,11 @@ Both policy pages carry a visible "proposed/draft" notice where rules are not ye
 - Footer with explore/information columns and archive/vote links.
 - Primary and secondary buttons; disabled state.
 - Cards: winner, award field, nominee, profile, article, event, archive.
+- Profile section tabs with keyboard support and deep links.
+- Verification snapshot chips and claim-level status labels.
+- Skill matrix grouped by field with self-assessed/verified levels.
+- Project, resource, open-source and event evidence cards.
+- Review category cards (separate averages/counts/distributions) and external reputation cards.
 - Year pills with active state and `aria-current`.
 - Status labels: Listed, Claim pending, Claimed, Unverified, Evidence reviewed.
 - Winner badge (amber) and sample badge.
@@ -262,6 +294,8 @@ Specific confirmed behaviours:
 - Correction form confirms without sending.
 - Vote form requires a nominee, email and consent; confirmation names the selection.
 - Resource filters toggle categories with `aria-pressed`.
+- Profile tabs switch panels, update the hash, accept `ArrowLeft`/`ArrowRight`/`Home`/`End`, and open the correct panel from a deep link or `hashchange`.
+- Skill evidence links jump to the relevant profile tab and focus the panel.
 
 ---
 

@@ -451,6 +451,92 @@
     });
   }
 
+  /* ------------------------------------------------------- profile tabs */
+  var profileTabs = Array.prototype.slice.call(document.querySelectorAll("[data-profile-tab]"));
+  if (profileTabs.length) {
+    var profilePanels = Array.prototype.slice.call(document.querySelectorAll("[data-profile-panel]"));
+
+    function activateProfileTab(tab, updateHash) {
+      var targetId = tab.getAttribute("aria-controls");
+
+      profileTabs.forEach(function (other) {
+        var selected = other === tab;
+        other.setAttribute("aria-selected", String(selected));
+        other.setAttribute("tabindex", selected ? "0" : "-1");
+        other.classList.toggle("border-brand-600", selected);
+        other.classList.toggle("border-transparent", !selected);
+        other.classList.toggle("text-navy-900", selected);
+        other.classList.toggle("text-slate-600", !selected);
+      });
+
+      profilePanels.forEach(function (panel) {
+        panel.hidden = panel.id !== targetId;
+      });
+
+      if (updateHash && window.history && window.history.replaceState) {
+        window.history.replaceState(null, "", "#" + targetId);
+      }
+
+      return document.getElementById(targetId);
+    }
+
+    profileTabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        activateProfileTab(tab, true);
+      });
+
+      tab.addEventListener("keydown", function (event) {
+        var index = profileTabs.indexOf(tab);
+        var next = null;
+
+        if (event.key === "ArrowRight") next = profileTabs[(index + 1) % profileTabs.length];
+        else if (event.key === "ArrowLeft") next = profileTabs[(index - 1 + profileTabs.length) % profileTabs.length];
+        else if (event.key === "Home") next = profileTabs[0];
+        else if (event.key === "End") next = profileTabs[profileTabs.length - 1];
+
+        if (next) {
+          event.preventDefault();
+          next.focus();
+          activateProfileTab(next, true);
+        }
+      });
+    });
+
+    document.querySelectorAll("[data-profile-jump]").forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        var targetId = link.getAttribute("data-profile-jump");
+        var tab = profileTabs.filter(function (candidate) {
+          return candidate.getAttribute("aria-controls") === targetId;
+        })[0];
+
+        if (!tab) return;
+
+        var panel = activateProfileTab(tab, true);
+        if (panel) {
+          panel.setAttribute("tabindex", "-1");
+          panel.scrollIntoView({ behavior: "smooth", block: "start" });
+          panel.focus({ preventScroll: true });
+        }
+      });
+    });
+
+    var initialProfileHash = window.location.hash.slice(1);
+    var initialProfileTab = profileTabs.filter(function (tab) {
+      return tab.getAttribute("aria-controls") === initialProfileHash;
+    })[0];
+
+    activateProfileTab(initialProfileTab || profileTabs[0], false);
+
+    window.addEventListener("hashchange", function () {
+      var hash = window.location.hash.slice(1);
+      var tab = profileTabs.filter(function (candidate) {
+        return candidate.getAttribute("aria-controls") === hash;
+      })[0];
+      if (tab) activateProfileTab(tab, false);
+    });
+  }
+
   /* -------------------------------------------------- correction request */
   var correctionForm = document.getElementById("correctionForm");
   if (correctionForm) {

@@ -107,7 +107,7 @@ Additional fields may be added in a later edition after the owner approves the d
 | `technical-seo.html`, `local-seo.html`, `ecommerce-seo.html`, `content-seo.html`, `international-seo.html`, `ai-search-geo.html` | Field detail: winner, score breakdown, shortlist, evidence, past winners |
 | `vote.html` | People's Choice voting: nominees, one verified vote, confirmation |
 | `professionals.html`, `companies.html` | Directory with search, filters, sorting and empty states |
-| `professional-profile.html`, `company-profile.html` | Profile detail with status labels, evidence, contact and correction routes |
+| `professional-profile.html`, `company-profile.html` | Individual profile is a tabbed evidence portfolio (overview, skills, projects, resources, open source, events, reviews, ranking); company profile covers overview, services, team capability, case studies and status |
 | `submit-listing.html` | Individual/company submission with validation and confirmation |
 | `claim-profile.html` | Find profile, submit claim, pending confirmation |
 | `about.html` | Purpose, status labels, independence, correction form and FAQ |
@@ -270,17 +270,41 @@ CriterionScore(award_result, criterion, weight, rating, points, rationale)
 
 Nominee(award_year, field, profile, is_active)
 Vote(nominee, email_hash, token, verified_at, created_at, ip_hash)
-```
 
-- `/awards/` resolves the current edition.
-- `/awards/<year>/` resolves an archived edition.
-- `/awards/<year>/<field>/` resolves a field result.
-- `/vote/` handles nomination display, verification and confirmation.
-- Directory and profile routes follow the existing page names.
+ProfilePosition(profile, title, employer, employment_type,
+                start_date, end_date, is_current, verification_state,
+                public_visibility)
+
+Skill(slug, name, field, taxonomy_version, is_active)
+SkillClaim(profile, skill, self_level, verified_level, status,
+           evidence_note)
+
+Project(profile, title, industry, market, period, problem, role, work,
+        outcome, evidence_state, public_summary, private_evidence_ref)
+
+Resource(profile, title, type, platform, published_on, role,
+         original_or_curated, verification_state)
+OpenSourceContribution(profile, project, role, summary, dates,
+                       verification_state, evidence_url)
+
+EventParticipation(profile, event, role, session, evidence_state)
+
+ReviewReceived(profile, category, rating, body, reviewer_visibility,
+               verification_state, published_at)
+ReviewGiven(profile, reviewed_profile, category, rating, published_at)
+ExternalReputation(profile, platform, listing_type, rating_scale, rating,
+                   review_count, verified, last_checked_at, source_url)
+
+RankingSnapshot(profile, award_year, field, rank, previous_rank,
+                highest_rank, score, confidence, calculated_at)
+```
 
 Requirements:
 
 - Keep private evidence and votes out of public templates, static builds and logs.
+- Enforce visibility permissions server-side for positions, projects, resources, events, reviews and ranking history.
+- Store reviewer identities privately; never expose anonymous-public reviewer identity.
+- Treat external reputation as separate from platform reviews; never merge scores.
 - Use server-side validation and CSRF protection for all forms.
 - Enforce one verified vote per edition per person at the database level.
 - Do not show unpublished scores, votes or statuses.

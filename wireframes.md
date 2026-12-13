@@ -247,20 +247,59 @@ Professional:
 ```
 Breadcrumb Home / Professionals / Name
 [initials] Name [Sample]
-Headline · Location
-[Listed] [Evidence reviewed]
-[Website] [Claim this profile]
+Headline · Location · Experience (source) · Languages · Availability
+[Listed] [Claimed] [Identity verified]
+[Website] [LinkedIn] [GitHub] [Claim this profile]
 [Award banner: 2026 winner · field · score · view award]
+[Verification snapshot: Identity · Experience · Projects · Skills · Achievements]
 [Sample notice]
-Main column                          Sidebar
-About                                Award recognition + history
-Specializations & services           Key information
-Industries & markets                 Public links
-Experience                           Manage this profile
-Portfolio & case studies
-Articles, talks, contributions
+
+Tab bar: Overview · Skills · Projects · Resources · Open source · Events · Reviews · Ranking
+
+OVERVIEW
+About
+Current position(s)                    Sidebar
+Previous experience timeline           Award recognition + history
+Ranking summary by field               Key information
+Services / industries / markets        Public links
+Credentials (self-declared/verified)   Manage this profile
+Platform contribution history
 Last updated · report/correction
+
+SKILLS
+Six field groups; each skill shows self-assessed level,
+verified level (if any), status and evidence links.
+
+PROJECTS
+Case cards: problem, role, work, outcome, period,
+evidence state, privacy note.
+
+RESOURCES
+Original vs curated badges, creator/curator, verification,
+usefulness rating labelled as sample.
+
+OPEN SOURCE
+Original tools and substantive contributions; role, dates,
+evidence and verification. No stars/forks/commit counts.
+
+EVENTS
+Speaker / panelist / organiser / attendee kept distinct,
+with date, location, evidence and verification.
+
+REVIEWS
+Reviews received: three independent categories with separate
+averages, counts, distributions, responses, dispute state.
+Reviews given list.
+External reputation: each platform separate, with rating scale,
+listing type, verification and last-checked date. Never merged.
+
+RANKING
+Overall + six fields: current, previous, highest, score,
+confidence. "Not ranked" and "Insufficient evidence" states.
+Calculation date, methodology, history, achievements.
 ```
+
+Tabs support arrow keys, Home/End, hash deep links and jump links from the skills evidence. Only one panel is visible at a time.
 
 Company:
 
@@ -275,7 +314,7 @@ Sidebar: key information, public links, company awards status,
 manage this profile
 ```
 
-Attribution labels distinguish provided and reviewed information. No ranking score outside award context.
+Attribution labels distinguish provided and reviewed information. Individual profiles may show ranking context and award history; company profiles must not display a company score until a company methodology is approved.
 
 ---
 

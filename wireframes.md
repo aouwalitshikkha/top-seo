@@ -283,13 +283,14 @@ Original tools and substantive contributions; role, dates,
 evidence and verification. No stars/forks/commit counts.
 
 EVENTS
-Compact timeline, newest first: date block, event name, location,
-role label and verification status (verified / pending / self-reported).
+Compact timeline of verified events only, newest first: date block,
+event name, location, role label (no verification badges).
 Role-group filters: all, speaking, organisation, participation, support.
 
 REVIEWS
-Reviews received: three independent categories with separate
-averages, counts, distributions, responses, dispute state.
+Reviews received: overall summary card (score, stars, count, category
+bars) plus three independent categories with separate averages, counts,
+full 5-to-1 distributions, verification labels, responses and dispute state.
 Reviews given list.
 External reputation: each platform separate, with rating scale,
 listing type, verification and last-checked date. Never merged.

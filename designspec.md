@@ -196,12 +196,12 @@ Empty state explains the cause and offers reset.
 - Header: cover band, overlapping identity card, initials/photo, name, headline, location, experience with source, languages, availability, featured specializations, profile/claim status labels, award score badges, and a verification snapshot (identity, experience, projects, skills, achievements).
 - Optional website and public links (LinkedIn, GitHub, YouTube); a website is never required.
 - Award banner for the current year, linked to the field page, with prior-year history.
-- Sticky section navigation (scrollspy + deep links): **Overview · Skills · Projects · Resources · Open source · Events · Reviews · Ranking**. All sections are on one page; navigation scrolls to each section rather than hiding content.
+- Sticky section navigation (scrollspy + deep links): **Overview · Expertise · Open source · Projects · Resources · Events · Reviews · Ranking**. All sections are on one page; navigation scrolls to each section rather than hiding content.
 - Overview: an editorial card with a "How I work" article and key facts (two columns on desktop, stacked on mobile), plus an always-visible career history. Location, experience, specialisations, reviews and contact links are not repeated from the header card.
-- Skills: controlled taxonomy grouped by the six fields; self-assessed vs verified levels, per-skill status and evidence links, plus an accurate status count.
+- Area of expertise: controlled taxonomy grouped by the six fields as a plain capability list per field (icon, short description, capability names). No verification status, level badge or evidence link is shown in this list; detailed evidence review and reviewer notes stay in the verification system.
 - Projects: anonymised or named case studies with a visual header, problem, role, work, outcome, period, evidence state and privacy note.
 - Resources: original vs curated items, creator/curator attribution, verification state and usefulness ratings (separate from editorial awards).
-- Open source: original tools and substantive contributions with role, evidence and verification; no stars, forks or commit counts as credibility.
+- Open source: two-column cards with image, contribution type and role badges (for example original tool, accepted pull request, script, WordPress plugin), field, period and a contribution link. No stars, forks or commit counts as credibility.
 - Events: participation and organising roles kept distinct, with evidence and verification.
 - Reviews: an overall rating and review count, a category strip, three independent received categories with separate distributions and responses, reviews given, and external reputation per platform.
 - Ranking: overall and specialist ranks, current/previous/highest, score, confidence, "not ranked"/"insufficient evidence" states, calculation date, methodology link, collapsible full table and history.
@@ -224,7 +224,7 @@ Empty state explains the cause and offers reset.
 - Verification states: Verified, Partially verified, Pending, Self-declared/Not verified, Rejected, Re-verification required, Insufficient evidence.
 - Ranking states: Ranked, Not ranked (no field evidence), Insufficient evidence (gate not met).
 - External reputation is never merged with platform reviews or used as a ranking point. The overall review rating summarises the three review categories, and category averages remain visible separately.
-- Skills are claims until evidence is reviewed; self-assessed levels are never displayed as verified endorsements.
+- The expertise list describes capabilities declared by the professional; it is not presented as verified endorsement and never creates ranking points.
 
 ### 4.8 Submit and claim
 
@@ -258,7 +258,7 @@ Both policy pages carry a visible "proposed/draft" notice where rules are not ye
 - Cards: winner, award field, nominee, profile, article, event, archive.
 - Profile section navigation with scrollspy, keyboard-accessible anchors and deep links.
 - Verification snapshot chips and claim-level status labels.
-- Skill matrix grouped by field with self-assessed/verified levels and level bars.
+- Expertise cards grouped by field with icon, description and a plain capability list.
 - Project, resource, open-source and event evidence cards.
 - Review category cards (separate averages/counts/distributions) and external reputation cards.
 - Year pills with active state and `aria-current`.

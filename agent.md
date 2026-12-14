@@ -276,8 +276,11 @@ ProfilePosition(profile, title, employer, employment_type,
                 public_visibility)
 
 Skill(slug, name, field, taxonomy_version, is_active)
-SkillClaim(profile, skill, self_level, verified_level, status,
-           evidence_note)
+SkillClaim(profile, skill, competency_level,
+           status,                # self_assessed | partially_verified | verified
+           evidence_group)        # optional FK; null for self-assessed
+EvidenceGroup(profile, label, summary, private_evidence_refs, reviewed_at)
+SkillVerificationNote(claim, reviewer, note, created_at)  # internal only
 
 Project(profile, title, industry, market, period, problem, role, work,
         outcome, evidence_state, public_summary, private_evidence_ref)

@@ -254,7 +254,7 @@ Headline · Location · Experience (source) · Languages · Availability
 [Verification snapshot: Identity · Experience · Projects · Skills · Achievements]
 [Sample notice]
 
-Sticky section navigation: Overview · Expertise · Open source · Projects · Resources · Events · Reviews · Ranking
+Sticky section navigation: Overview · Expertise · Open source · Projects · Events · Reviews · Ranking
 All sections appear on one page; the navigation anchors to each section.
 
 OVERVIEW (single card)

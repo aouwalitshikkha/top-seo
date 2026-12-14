@@ -451,90 +451,128 @@
     });
   }
 
-  /* ------------------------------------------------------- profile tabs */
-  var profileTabs = Array.prototype.slice.call(document.querySelectorAll("[data-profile-tab]"));
-  if (profileTabs.length) {
-    var profilePanels = Array.prototype.slice.call(document.querySelectorAll("[data-profile-panel]"));
+  /* ----------------------------------------------------- copy profile link */
+  var copyProfileLink = document.getElementById("copyProfileLink");
+  if (copyProfileLink) {
+    copyProfileLink.addEventListener("click", function () {
+      var label = document.getElementById("copyProfileLabel");
+      var showCopied = function () {
+        if (!label) return;
+        label.textContent = "Copied";
+        window.setTimeout(function () { label.textContent = "Copy link"; }, 1800);
+      };
+      var showFailed = function () {
+        if (label) label.textContent = "Copy failed";
+        window.prompt("Copy this profile link:", window.location.href);
+        window.setTimeout(function () { if (label) label.textContent = "Copy link"; }, 1800);
+      };
 
-    function activateProfileTab(tab, updateHash) {
-      var targetId = tab.getAttribute("aria-controls");
-
-      profileTabs.forEach(function (other) {
-        var selected = other === tab;
-        other.setAttribute("aria-selected", String(selected));
-        other.setAttribute("tabindex", selected ? "0" : "-1");
-        other.classList.toggle("border-brand-600", selected);
-        other.classList.toggle("border-transparent", !selected);
-        other.classList.toggle("text-navy-900", selected);
-        other.classList.toggle("text-slate-600", !selected);
-      });
-
-      profilePanels.forEach(function (panel) {
-        panel.hidden = panel.id !== targetId;
-      });
-
-      if (updateHash && window.history && window.history.replaceState) {
-        window.history.replaceState(null, "", "#" + targetId);
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(window.location.href).then(showCopied).catch(showFailed);
+      } else {
+        var temp = document.createElement("textarea");
+        temp.value = window.location.href;
+        temp.setAttribute("readonly", "");
+        temp.style.position = "fixed";
+        temp.style.opacity = "0";
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand("copy");
+          showCopied();
+        } catch (error) {
+          showFailed();
+        }
+        document.body.removeChild(temp);
       }
+    });
+  }
 
-      return document.getElementById(targetId);
+  /* --------------------------------------------------- profile section nav */
+  var profileNavLinks = Array.prototype.slice.call(document.querySelectorAll("[data-profile-nav]"));
+  if (profileNavLinks.length) {
+    var profileSections = profileNavLinks.map(function (link) {
+      return document.getElementById(link.getAttribute("href").slice(1));
+    }).filter(Boolean);
+
+    var setProfileNavActive = function (id) {
+      profileNavLinks.forEach(function (link) {
+        var active = link.getAttribute("href") === "#" + id;
+        link.classList.toggle("bg-navy-900", active);
+        link.classList.toggle("text-white", active);
+        link.classList.toggle("text-slate-600", !active);
+        if (active) link.setAttribute("aria-current", "true");
+        else link.removeAttribute("aria-current");
+      });
+    };
+
+    var profileNavTicking = false;
+    var updateProfileNav = function () {
+      profileNavTicking = false;
+      var offset = 170;
+      var current = profileSections[0];
+      profileSections.forEach(function (section) {
+        if (section.getBoundingClientRect().top <= offset) current = section;
+      });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+        current = profileSections[profileSections.length - 1];
+      }
+      if (current) setProfileNavActive(current.id);
+    };
+
+    window.addEventListener("scroll", function () {
+      if (!profileNavTicking) {
+        profileNavTicking = true;
+        window.requestAnimationFrame(updateProfileNav);
+      }
+    }, { passive: true });
+
+    var profileNavOffset = 144;
+    profileNavLinks.forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        var target = document.getElementById(link.getAttribute("href").slice(1));
+        if (!target) return;
+        event.preventDefault();
+        window.scrollTo({
+          top: target.getBoundingClientRect().top + window.scrollY - profileNavOffset,
+          behavior: "auto"
+        });
+        if (window.history && window.history.replaceState) {
+          window.history.replaceState(null, "", "#" + target.id);
+        }
+        setProfileNavActive(target.id);
+        target.setAttribute("tabindex", "-1");
+        target.focus({ preventScroll: true });
+      });
+    });
+
+    if (window.location.hash) {
+      var profileHashTarget = document.getElementById(window.location.hash.slice(1));
+      if (profileHashTarget && profileSections.indexOf(profileHashTarget) !== -1) {
+        window.requestAnimationFrame(function () {
+          window.scrollTo({
+            top: profileHashTarget.getBoundingClientRect().top + window.scrollY - profileNavOffset,
+            behavior: "auto"
+          });
+        });
+      }
     }
 
-    profileTabs.forEach(function (tab) {
-      tab.addEventListener("click", function () {
-        activateProfileTab(tab, true);
-      });
+    window.addEventListener("resize", updateProfileNav);
+    updateProfileNav();
+  }
 
-      tab.addEventListener("keydown", function (event) {
-        var index = profileTabs.indexOf(tab);
-        var next = null;
-
-        if (event.key === "ArrowRight") next = profileTabs[(index + 1) % profileTabs.length];
-        else if (event.key === "ArrowLeft") next = profileTabs[(index - 1 + profileTabs.length) % profileTabs.length];
-        else if (event.key === "Home") next = profileTabs[0];
-        else if (event.key === "End") next = profileTabs[profileTabs.length - 1];
-
-        if (next) {
-          event.preventDefault();
-          next.focus();
-          activateProfileTab(next, true);
-        }
-      });
+  /* --------------------------------------------------------- back to top */
+  var backToTop = document.getElementById("backToTop");
+  if (backToTop) {
+    var toggleBackToTop = function () {
+      backToTop.hidden = window.scrollY < 700;
+    };
+    window.addEventListener("scroll", toggleBackToTop, { passive: true });
+    backToTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
     });
-
-    document.querySelectorAll("[data-profile-jump]").forEach(function (link) {
-      link.addEventListener("click", function (event) {
-        event.preventDefault();
-        var targetId = link.getAttribute("data-profile-jump");
-        var tab = profileTabs.filter(function (candidate) {
-          return candidate.getAttribute("aria-controls") === targetId;
-        })[0];
-
-        if (!tab) return;
-
-        var panel = activateProfileTab(tab, true);
-        if (panel) {
-          panel.setAttribute("tabindex", "-1");
-          panel.scrollIntoView({ behavior: "smooth", block: "start" });
-          panel.focus({ preventScroll: true });
-        }
-      });
-    });
-
-    var initialProfileHash = window.location.hash.slice(1);
-    var initialProfileTab = profileTabs.filter(function (tab) {
-      return tab.getAttribute("aria-controls") === initialProfileHash;
-    })[0];
-
-    activateProfileTab(initialProfileTab || profileTabs[0], false);
-
-    window.addEventListener("hashchange", function () {
-      var hash = window.location.hash.slice(1);
-      var tab = profileTabs.filter(function (candidate) {
-        return candidate.getAttribute("aria-controls") === hash;
-      })[0];
-      if (tab) activateProfileTab(tab, false);
-    });
+    toggleBackToTop();
   }
 
   /* -------------------------------------------------- correction request */

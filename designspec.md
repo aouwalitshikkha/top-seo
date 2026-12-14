@@ -191,21 +191,21 @@ Empty state explains the cause and offers reset.
 
 ### 4.7 Profiles
 
-**Individual profile (implemented as a tabbed evidence portfolio)**
+**Individual profile (implemented as a single-page evidence portfolio)**
 
-- Header: initials/photo, name, headline, location, experience with source, languages, availability, featured specializations, profile/claim status labels, and a verification snapshot (identity, experience, projects, skills, achievements).
+- Header: cover band, overlapping identity card, initials/photo, name, headline, location, experience with source, languages, availability, featured specializations, profile/claim status labels, award score badges, and a verification snapshot (identity, experience, projects, skills, achievements).
 - Optional website and public links (LinkedIn, GitHub, YouTube); a website is never required.
-- Award banner for the current year, linked to the field page.
-- Section tabs: **Overview · Skills · Projects · Resources · Open source · Events · Reviews · Ranking**.
-- Overview: about, current positions (including multiple and non-traditional arrangements), previous experience timeline with verification states, ranking summary by field, services/industries/markets/languages, credentials (self-declared vs verified), platform contribution history.
-- Skills: controlled taxonomy grouped by the six fields; self-assessed vs verified levels, per-skill status and evidence links.
-- Projects: anonymised or named case studies with problem, role, work, outcome, period, evidence state and privacy note.
+- Award banner for the current year, linked to the field page, with prior-year history.
+- Sticky section navigation (scrollspy + deep links): **Overview · Skills · Projects · Resources · Open source · Events · Reviews · Ranking**. All sections are on one page; navigation scrolls to each section rather than hiding content.
+- Overview: summary metrics, about, unified career timeline with current roles grouped and previous roles below, ranking summary by field, services/industries/markets/languages, credentials (self-declared vs verified), platform contribution history.
+- Skills: controlled taxonomy grouped by the six fields; self-assessed vs verified levels, per-skill status and evidence links, plus an accurate status count.
+- Projects: anonymised or named case studies with a visual header, problem, role, work, outcome, period, evidence state and privacy note.
 - Resources: original vs curated items, creator/curator attribution, verification state and usefulness ratings (separate from editorial awards).
 - Open source: original tools and substantive contributions with role, evidence and verification; no stars, forks or commit counts as credibility.
 - Events: participation and organising roles kept distinct, with evidence and verification.
-- Reviews: three independent received categories (Community Help, Content & Resources, Professional Services) with separate averages, counts, distributions and responses; reviews given; external reputation listings shown separately and never merged.
-- Ranking: overall and specialist ranks, current/previous/highest, score, confidence, "not ranked"/"insufficient evidence" states, calculation date, methodology link and history.
-- Sidebar: award recognition with history, key information, public links, manage-profile card.
+- Reviews: a review summary strip (count and category averages, never a combined score), three independent received categories with separate distributions and responses, reviews given, and external reputation per platform.
+- Ranking: overall and specialist ranks, current/previous/highest, score, confidence, "not ranked"/"insufficient evidence" states, calculation date, methodology link, collapsible full table and history.
+- Sidebar (sticky): contact card, key information, public links.
 - Attribution labels: "Provided by the professional/company"; verification labels are claim-specific.
 - No popularity, follower or engagement metrics; no private evidence.
 
@@ -255,9 +255,9 @@ Both policy pages carry a visible "proposed/draft" notice where rules are not ye
 - Footer with explore/information columns and archive/vote links.
 - Primary and secondary buttons; disabled state.
 - Cards: winner, award field, nominee, profile, article, event, archive.
-- Profile section tabs with keyboard support and deep links.
+- Profile section navigation with scrollspy, keyboard-accessible anchors and deep links.
 - Verification snapshot chips and claim-level status labels.
-- Skill matrix grouped by field with self-assessed/verified levels.
+- Skill matrix grouped by field with self-assessed/verified levels and level bars.
 - Project, resource, open-source and event evidence cards.
 - Review category cards (separate averages/counts/distributions) and external reputation cards.
 - Year pills with active state and `aria-current`.
@@ -294,8 +294,8 @@ Specific confirmed behaviours:
 - Correction form confirms without sending.
 - Vote form requires a nominee, email and consent; confirmation names the selection.
 - Resource filters toggle categories with `aria-pressed`.
-- Profile tabs switch panels, update the hash, accept `ArrowLeft`/`ArrowRight`/`Home`/`End`, and open the correct panel from a deep link or `hashchange`.
-- Skill evidence links jump to the relevant profile tab and focus the panel.
+- Profile section navigation scrolls to the relevant section, updates the hash, highlights the active section on scroll (scrollspy), and works without JavaScript as in-page anchors.
+- Skill evidence links jump to the relevant section and focus it.
 
 ---
 

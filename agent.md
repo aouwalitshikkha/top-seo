@@ -107,7 +107,7 @@ Additional fields may be added in a later edition after the owner approves the d
 | `technical-seo.html`, `local-seo.html`, `ecommerce-seo.html`, `content-seo.html`, `international-seo.html`, `ai-search-geo.html` | Field detail: winner, score breakdown, shortlist, evidence, past winners |
 | `vote.html` | People's Choice voting: nominees, one verified vote, confirmation |
 | `professionals.html`, `companies.html` | Directory with search, filters, sorting and empty states |
-| `professional-profile.html`, `company-profile.html` | Individual profile is a tabbed evidence portfolio (overview, skills, projects, resources, open source, events, reviews, ranking); company profile covers overview, services, team capability, case studies and status |
+| `professional-profile.html`, `company-profile.html` | Individual profile is a single-page evidence portfolio with sticky section navigation (overview, skills, projects, resources, open source, events, reviews, ranking); company profile covers overview, services, team capability, case studies and status |
 | `submit-listing.html` | Individual/company submission with validation and confirmation |
 | `claim-profile.html` | Find profile, submit claim, pending confirmation |
 | `about.html` | Purpose, status labels, independence, correction form and FAQ |

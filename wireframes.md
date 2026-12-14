@@ -254,7 +254,8 @@ Headline · Location · Experience (source) · Languages · Availability
 [Verification snapshot: Identity · Experience · Projects · Skills · Achievements]
 [Sample notice]
 
-Tab bar: Overview · Skills · Projects · Resources · Open source · Events · Reviews · Ranking
+Sticky section navigation: Overview · Skills · Projects · Resources · Open source · Events · Reviews · Ranking
+All sections appear on one page; the navigation anchors to each section.
 
 OVERVIEW
 About
@@ -299,7 +300,7 @@ confidence. "Not ranked" and "Insufficient evidence" states.
 Calculation date, methodology, history, achievements.
 ```
 
-Tabs support arrow keys, Home/End, hash deep links and jump links from the skills evidence. Only one panel is visible at a time.
+The sticky navigation highlights the current section (scrollspy), supports hash deep links and jump links from the skills evidence, and works as plain anchors without JavaScript. All sections are visible in the page; nothing is hidden behind a tab.
 
 Company:
 

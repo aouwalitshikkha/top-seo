@@ -203,7 +203,7 @@ Empty state explains the cause and offers reset.
 - Open source: two-column cards with image, contribution type and role badges (for example original tool, accepted pull request, script, WordPress plugin), field, period and a contribution link. No stars, forks or commit counts as credibility.
 - Events: a compact timeline list of verified events only, newest first, with a date block, event name, location, role label (speaker, panelist, organiser, attendee, volunteer) and an optional event link. No verification status badges, posters, evidence URLs, long descriptions or separate per-role sections. Role-group filters (all, speaking, organisation, participation, support) are supported.
 - Reviews: an overall summary card (score, stars, received count and an overall 5-to-1 distribution), three independent received categories with separate 5-to-1 distributions and a one-line explanation of each category, and verified individual review cards (reviewer name and role, category, score, date, source such as a Facebook comment, resource page or client engagement, quote, and context fields). Six collapsible criteria ratings appear only where a service engagement applies; free community help omits them. External reputation shows verified listings only, separated from BD SEO Award reviews. No reviews-given list is shown.
-- Ranking: overall and specialist ranks, current/previous/highest, score, confidence, "not ranked"/"insufficient evidence" states, calculation date, methodology link, collapsible full table and history.
+- Ranking: a current-position dashboard with an overall Bangladesh rank and six specialist ranks, including not-ranked and verification-pending states; an overall ranking-history chart with current, previous, highest and last-calculation date; and a compact ranking assessment (eligibility plus assessed evidence areas). Detailed methodology lives on the methodology page. No numeric score, evidence weights or fabricated positions are published.
 - Sidebar (sticky): contact card, key information, public links.
 - Attribution labels: "Provided by the professional/company"; verification labels are claim-specific.
 - No popularity, follower or engagement metrics; no private evidence.
@@ -221,7 +221,7 @@ Empty state explains the cause and offers reset.
 
 - Specialisations: Technical, Local, E-commerce, Content, International, AI Search / GEO.
 - Verification states: Verified, Partially verified, Pending, Self-declared/Not verified, Rejected, Re-verification required, Insufficient evidence.
-- Ranking states: Ranked, Not ranked (no field evidence), Insufficient evidence (gate not met).
+- Ranking states: Ranked, Not ranked (no field evidence), Insufficient evidence (gate not met), Eligible · Awaiting ranking, and Verification in progress. Never show a blank, zero or fabricated position.
 - External reputation is never merged with platform reviews or used as a ranking point. The overall review rating summarises the three review categories, and category averages remain visible separately.
 - The expertise list describes capabilities declared by the professional; it is not presented as verified endorsement and never creates ranking points.
 

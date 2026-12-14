@@ -495,15 +495,30 @@
       return document.getElementById(link.getAttribute("href").slice(1));
     }).filter(Boolean);
 
+    var activeProfileNavId = null;
     var setProfileNavActive = function (id) {
       profileNavLinks.forEach(function (link) {
         var active = link.getAttribute("href") === "#" + id;
         link.classList.toggle("bg-navy-900", active);
         link.classList.toggle("text-white", active);
         link.classList.toggle("text-slate-600", !active);
-        if (active) link.setAttribute("aria-current", "true");
-        else link.removeAttribute("aria-current");
+        if (active) {
+          link.setAttribute("aria-current", "true");
+          if (activeProfileNavId !== id) {
+            var nav = link.parentElement;
+            var navRect = nav.getBoundingClientRect();
+            var linkRect = link.getBoundingClientRect();
+            var margin = 16;
+            if (linkRect.left < navRect.left + margin || linkRect.right > navRect.right - margin) {
+              var targetLeft = nav.scrollLeft + (linkRect.left - navRect.left) - ((nav.clientWidth - link.offsetWidth) / 2);
+              nav.scrollTo({ left: Math.max(0, targetLeft), behavior: "smooth" });
+            }
+          }
+        } else {
+          link.removeAttribute("aria-current");
+        }
       });
+      activeProfileNavId = id;
     };
 
     var profileNavTicking = false;

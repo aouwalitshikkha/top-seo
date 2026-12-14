@@ -208,6 +208,7 @@ Empty state explains the cause and offers reset.
 - Sidebar (sticky): contact card, key information, public links.
 - Attribution labels: "Provided by the professional/company"; verification labels are claim-specific.
 - No popularity, follower or engagement metrics; no private evidence.
+- Project, resource and open-source cards use illustrative stock photography stored locally in `assets/img`; replace with owned or appropriately licensed images before launch.
 
 **Company profile**
 

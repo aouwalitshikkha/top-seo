@@ -578,6 +578,29 @@
     updateProfileNav();
   }
 
+  /* ----------------------------------------------- profile event filters */
+  var eventFilterButtons = Array.prototype.slice.call(document.querySelectorAll("[data-event-filter]"));
+  var eventRows = Array.prototype.slice.call(document.querySelectorAll("[data-event-group]"));
+  if (eventFilterButtons.length && eventRows.length) {
+    eventFilterButtons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        var group = button.getAttribute("data-event-filter");
+        eventFilterButtons.forEach(function (other) {
+          var active = other === button;
+          other.setAttribute("aria-pressed", active ? "true" : "false");
+          other.classList.toggle("bg-navy-900", active);
+          other.classList.toggle("text-white", active);
+          other.classList.toggle("shadow-sm", active);
+          other.classList.toggle("text-slate-600", !active);
+          other.classList.toggle("hover:bg-slate-100", !active);
+        });
+        eventRows.forEach(function (row) {
+          row.hidden = group !== "all" && row.getAttribute("data-event-group") !== group;
+        });
+      });
+    });
+  }
+
   /* --------------------------------------------------------- back to top */
   var backToTop = document.getElementById("backToTop");
   if (backToTop) {

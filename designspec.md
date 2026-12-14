@@ -48,7 +48,7 @@ Final logo, favicon and social assets remain open; the current monogram is a wor
 | Text primary | `#172B3A` | Body text and metadata |
 | Text secondary | `#475569` / `#64748B` | Supporting text |
 | Border | `#E2E8F0` | Card edges, dividers, inputs |
-| Amber 50/700 | `#FFFBEB` / `#B45309` | Winner marks, sample badges, archive notices |
+| Amber 50/700 | `#FFFBEB` / `#B45309` | Winner marks, claim badges, archive notices |
 | Emerald | Tailwind emerald | Confirmation states only |
 
 Typography:
@@ -132,7 +132,7 @@ Do not add invented counts, testimonials, client logos or unlabelled sample prof
 - Fact card: evaluation period, last reviewed, fields, methodology version.
 - Year pills: 2026 current, 2025, 2024.
 - Primary "Vote — People's Choice" button.
-- Template/sample notice.
+- Template-preview notice.
 - Winners grid: field, winner, score, link to field page.
 - Previous award years: archive summary cards.
 - Award cycle: eligibility, review, publication, reassessment.
@@ -158,7 +158,7 @@ Order:
 1. Breadcrumb Home / Awards / Field.
 2. Field title ("Top Technical SEO Professionals in Bangladesh").
 3. Fact card (evaluation period, last reviewed, methodology).
-4. Sample notice.
+4. Template-preview notice.
 5. Winner card: winner badge, initials, name, headline, location, status labels, profile/award actions, overall score, review facts.
 6. Score breakdown table: criterion, weight, rating, points, total.
 7. Runner-up and shortlist cards with scores.
@@ -185,7 +185,7 @@ Mobile: search first, filters in a labelled panel, single-column cards.
 
 Filters: location, specialization, services, industry, experience (professionals); location, specialization, industry, markets (companies). Filters only where data is consistent. Sort by name or recently updated; never by "rank".
 
-Card content: initials/logo, name, headline, location, summary, specializations, status, view link. Sample listings carry a "Sample" badge.
+Card content: initials/logo, name, headline, location, summary, specializations, status, view link. Fictional listings are labelled by the page-level template-preview notice; cards do not carry a "Sample" badge.
 
 Empty state explains the cause and offers reset.
 
@@ -201,7 +201,7 @@ Empty state explains the cause and offers reset.
 - Area of expertise: controlled taxonomy grouped by the six fields as a plain capability list per field (icon, short description, capability names). No verification status, level badge or evidence link is shown in this list; detailed evidence review and reviewer notes stay in the verification system.
 - Projects & case studies: anonymised or named case-study cards with a visual header, role, work, outcome, period, evidence state and privacy note. The same section contains a Published resources subsection: a two-column grid with image, type badge, attribution badge (Provided by professional / Provided by moderator / Collected by moderator), title, summary, creator/curator line, optional usefulness rating and a source link. Moderators may collect resources from any source or provide their own.
 - Open source: two-column cards with image, contribution type and role badges (for example original tool, accepted pull request, script, WordPress plugin), field, period and a contribution link. No stars, forks or commit counts as credibility.
-- Events: participation and organising roles kept distinct, with evidence and verification.
+- Events: a compact timeline list, newest first, with a date block, event name, location, role label (speaker, panelist, organiser, attendee, volunteer) and verification status (verified, pending, self-reported). Role-group filters (all, speaking, organisation, participation, support) are supported. No posters, evidence URLs, long descriptions or separate per-role sections.
 - Reviews: an overall rating and review count, a category strip, three independent received categories with separate distributions and responses, reviews given, and external reputation per platform.
 - Ranking: overall and specialist ranks, current/previous/highest, score, confidence, "not ranked"/"insufficient evidence" states, calculation date, methodology link, collapsible full table and history.
 - Sidebar (sticky): contact card, key information, public links.
@@ -229,7 +229,7 @@ Empty state explains the cause and offers reset.
 
 Submit: type selector (individual/company) with field switch; grouped fields; required markers; inline help; consent; confirmation state that explains review. Hidden sections are disabled to preserve native validation.
 
-Claim: search sample profiles, select one, show claim form (name, email, relationship, proof method, consent), confirmation explains "claim pending" and separation from expertise/awards.
+Claim: search fictional profiles, select one, show claim form (name, email, relationship, proof method, consent), confirmation explains "claim pending" and separation from expertise/awards.
 
 ### 4.9 About, methodology, verification
 
@@ -245,7 +245,7 @@ Both policy pages carry a visible "proposed/draft" notice where rules are not ye
 
 - Resources: featured article, type filters (working), article grid, events teaser, editorial policy.
 - Article: category, title, standfirst, author/date/reading time, sticky contents, body with lists/tables/callouts, sources, correction route, related links.
-- Events: upcoming and past event cards with date block, type, location, organiser, sample labels; "event submissions not open yet" panel.
+- Events: upcoming and past event cards with date block, type, location, organiser and role; "event submissions not open yet" panel.
 
 ---
 
@@ -262,7 +262,7 @@ Both policy pages carry a visible "proposed/draft" notice where rules are not ye
 - Review category cards (separate averages/counts/distributions) and external reputation cards.
 - Year pills with active state and `aria-current`.
 - Status labels: Listed, Claim pending, Claimed, Unverified, Evidence reviewed.
-- Winner badge (amber) and sample badge.
+- Winner badge (amber).
 - Score chip and score table.
 - Filter chips, selects, checkboxes, reset.
 - Directory search with live result count.
@@ -341,7 +341,7 @@ Verified at 390px and 1366px for all pages: no page-level horizontal overflow.
 - Never say "best", "top-rated" or "verified expert" unless the exact claim is supported.
 - Prefer "winner, 2026 Technical SEO", "scored 86/100", "evaluation period".
 - Explain scores as assessments, not certifications or predictions.
-- Label sample data wherever it appears.
+- Label fictional data once per page with the template-preview notice instead of per-card badges.
 - Keep archived editions in their original context.
 - State that People's Choice votes do not affect editorial awards.
 - Use "listing is not a ranking or endorsement" in directory contexts.

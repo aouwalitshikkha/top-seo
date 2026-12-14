@@ -233,7 +233,7 @@ SEO Professionals
 - Chips remove individual filters; reset clears all.
 - URL parameters (`?q=`, `?spec=`, `?location=`) prefill the page.
 - Sort by name or recently updated; never "rank".
-- Every sample card has a "Sample" badge.
+- Cards carry no "Sample" badge; one template-preview notice per page labels fictional content.
 - Empty state offers reset; pagination hidden when no results.
 
 Companies mirror the structure with industry and markets filters and company cards.
@@ -246,7 +246,7 @@ Professional:
 
 ```
 Breadcrumb Home / Professionals / Name
-[initials] Name [Sample]
+[initials] Name [Award Winner]
 Headline · Location · Experience (source) · Languages · Availability
 [Listed] [Claimed] [Identity verified]
 [Website] [LinkedIn] [GitHub] [Claim this profile]
@@ -265,25 +265,27 @@ Correction link
 No repeated location, experience, specialisations, reviews, links or award badge from the header card
 Last updated · report/correction
 
-SKILLS
-Six field groups; each skill shows self-assessed level,
-verified level (if any), status and evidence links.
+AREA OF EXPERTISE
+Six field groups as a plain capability list (icon, short description,
+capability names). No verification status, level or evidence link.
 
-PROJECTS
-Case cards: problem, role, work, outcome, period,
-evidence state, privacy note.
+PROJECTS & CASE STUDIES
+Case cards: role, work, outcome, period, evidence state, privacy note.
+Published resources subsection: two-column cards with type, attribution
+(provided/collected by professional or moderator), creator/curator and link.
 
-RESOURCES
+RESOURCES (inside Projects & case studies)
 Original vs curated badges, creator/curator, verification,
-usefulness rating labelled as sample.
+optional usefulness rating.
 
 OPEN SOURCE
 Original tools and substantive contributions; role, dates,
 evidence and verification. No stars/forks/commit counts.
 
 EVENTS
-Speaker / panelist / organiser / attendee kept distinct,
-with date, location, evidence and verification.
+Compact timeline, newest first: date block, event name, location,
+role label and verification status (verified / pending / self-reported).
+Role-group filters: all, speaking, organisation, participation, support.
 
 REVIEWS
 Reviews received: three independent categories with separate
@@ -303,7 +305,7 @@ The sticky navigation highlights the current section (scrollspy), supports hash 
 Company:
 
 ```
-[logo] Company [Sample]
+[logo] Company
 Descriptor · location · founded
 [Listed] [Business details unverified]
 [Website] [Claim this company]
@@ -372,7 +374,7 @@ Resources: featured article, working type filters, article grid, events teaser, 
 
 Article: category, title, standfirst, author/date/reading time, sticky contents, body with headings/lists/table/callout, sources, related links, correction route.
 
-Events: upcoming/past cards with date block, type, location, organiser, sample labels; "submissions not open" panel.
+Events: upcoming/past cards with date block, type, location, organiser and role; "submissions not open" panel.
 
 ---
 
@@ -442,11 +444,11 @@ Static template files map to future Django routes:
 
 ## 16. Sample data rules
 
-- Use "Sample" badges on cards and notices on pages with fictional content.
+- Use one template-preview notice per page instead of per-card "Sample" badges.
 - Do not use real people's images or company logos without permission.
 - Do not fabricate case-study outcomes, traffic, clients, testimonials or credentials.
 - Clearly distinguish 2026 current results from 2025/2024 archives.
-- Replace every sample name, score, date and vote with approved records before launch.
+- Replace every fictional name, score, date and vote with approved records before launch.
 
 ---
 
@@ -463,4 +465,4 @@ Static template files map to future Django routes:
 - [ ] Correction routes exist on every result and profile.
 - [ ] No community or messaging UI exists.
 - [ ] Mobile layouts are complete and usable.
-- [ ] All sample data is labelled.
+- [ ] All fictional data is labelled by the page-level template-preview notice.

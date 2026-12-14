@@ -257,14 +257,12 @@ Headline · Location · Experience (source) · Languages · Availability
 Sticky section navigation: Overview · Skills · Projects · Resources · Open source · Events · Reviews · Ranking
 All sections appear on one page; the navigation anchors to each section.
 
-OVERVIEW
-About
-Current position(s)                    Sidebar
-Previous experience timeline           Award recognition + history
-Ranking summary by field               Key information
-Services / industries / markets        Public links
-Credentials (self-declared/verified)   Manage this profile
-Platform contribution history
+OVERVIEW (single card)
+"How I work" article (two columns with key facts on desktop)
+Key facts: current role, services, markets, availability, ranking
+Career history (always visible)
+Correction link
+No repeated location, experience, specialisations, reviews, links or award badge from the header card
 Last updated · report/correction
 
 SKILLS

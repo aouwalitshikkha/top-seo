@@ -197,7 +197,7 @@ Empty state explains the cause and offers reset.
 - Optional website and public links (LinkedIn, GitHub, YouTube); a website is never required.
 - Award banner for the current year, linked to the field page, with prior-year history.
 - Sticky section navigation (scrollspy + deep links): **Overview · Skills · Projects · Resources · Open source · Events · Reviews · Ranking**. All sections are on one page; navigation scrolls to each section rather than hiding content.
-- Overview: summary metrics, about, unified career timeline with current roles grouped and previous roles below, ranking summary by field, services/industries/markets/languages, credentials (self-declared vs verified), platform contribution history.
+- Overview: an editorial card with a "How I work" article and key facts (two columns on desktop, stacked on mobile), plus an always-visible career history. Location, experience, specialisations, reviews and contact links are not repeated from the header card.
 - Skills: controlled taxonomy grouped by the six fields; self-assessed vs verified levels, per-skill status and evidence links, plus an accurate status count.
 - Projects: anonymised or named case studies with a visual header, problem, role, work, outcome, period, evidence state and privacy note.
 - Resources: original vs curated items, creator/curator attribution, verification state and usefulness ratings (separate from editorial awards).

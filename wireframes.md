@@ -299,8 +299,8 @@ listing type, verification and last-checked date. Never merged.
 RANKING
 Current dashboard: overall Bangladesh rank plus six specialist ranks
 (ranked / not ranked / verification pending). Ranking history chart with
-current, previous, highest and last-calculation date. Compact ranking
-assessment. No numeric score or evidence weights. Methodology is a separate page.
+current, previous, highest and last-calculation date. No numeric score,
+assessment checklist or evidence weights. Methodology is a separate page.
 
 The sticky navigation highlights the current section (scrollspy), supports hash deep links and jump links from the skills evidence, and works as plain anchors without JavaScript. All sections are visible in the page; nothing is hidden behind a tab.
 

@@ -288,10 +288,11 @@ event name, location, role label (no verification badges).
 Role-group filters: all, speaking, organisation, participation, support.
 
 REVIEWS
-Reviews received: overall summary card (score, stars, count, category
-bars) plus three independent categories with separate averages, counts,
-full 5-to-1 distributions, verification labels, responses and dispute state.
-Reviews given list.
+Reviews received: overall summary card (score, stars, received count and
+overall 5-to-1 distribution), three independent categories with full
+5-to-1 distributions and a short explanation each, and verified individual
+review cards with reviewer, source, context and criteria ratings. Criteria
+apply only to service engagements, not free Facebook help. No reviews-given list.
 External reputation: each platform separate, with rating scale,
 listing type, verification and last-checked date. Never merged.
 

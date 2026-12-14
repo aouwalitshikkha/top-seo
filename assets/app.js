@@ -502,8 +502,9 @@
         link.classList.toggle("bg-navy-900", active);
         link.classList.toggle("text-white", active);
         link.classList.toggle("text-slate-600", !active);
+        link.classList.toggle("shadow-sm", active);
         if (active) {
-          link.setAttribute("aria-current", "true");
+          link.setAttribute("aria-current", "location");
           if (activeProfileNavId !== id) {
             var nav = link.parentElement;
             var navRect = nav.getBoundingClientRect();

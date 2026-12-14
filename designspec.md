@@ -203,7 +203,7 @@ Empty state explains the cause and offers reset.
 - Resources: original vs curated items, creator/curator attribution, verification state and usefulness ratings (separate from editorial awards).
 - Open source: original tools and substantive contributions with role, evidence and verification; no stars, forks or commit counts as credibility.
 - Events: participation and organising roles kept distinct, with evidence and verification.
-- Reviews: a review summary strip (count and category averages, never a combined score), three independent received categories with separate distributions and responses, reviews given, and external reputation per platform.
+- Reviews: an overall rating and review count, a category strip, three independent received categories with separate distributions and responses, reviews given, and external reputation per platform.
 - Ranking: overall and specialist ranks, current/previous/highest, score, confidence, "not ranked"/"insufficient evidence" states, calculation date, methodology link, collapsible full table and history.
 - Sidebar (sticky): contact card, key information, public links.
 - Attribution labels: "Provided by the professional/company"; verification labels are claim-specific.
@@ -223,7 +223,7 @@ Empty state explains the cause and offers reset.
 - Specialisations: Technical, Local, E-commerce, Content, International, AI Search / GEO.
 - Verification states: Verified, Partially verified, Pending, Self-declared/Not verified, Rejected, Re-verification required, Insufficient evidence.
 - Ranking states: Ranked, Not ranked (no field evidence), Insufficient evidence (gate not met).
-- Reviews and external reputation are never combined into a single score or used as automatic ranking points.
+- External reputation is never merged with platform reviews or used as a ranking point. The overall review rating summarises the three review categories, and category averages remain visible separately.
 - Skills are claims until evidence is reviewed; self-assessed levels are never displayed as verified endorsements.
 
 ### 4.8 Submit and claim

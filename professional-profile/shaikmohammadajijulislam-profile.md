@@ -1,0 +1,10 @@
+Shaik Mohammad Ajijul Islam
+Founder and CEO of Holistic SEO Agency — data scientist and semantic SEO strategist based in Mirpur, Dhaka
+
+Shaik Mohammad Ajijul Islam, also known as Ajijul Islam Nishat, is a Bangladeshi digital creator, data scientist and SEO strategist, and the founder and CEO of Holistic SEO Agency, which he operates from Mirpur, Dhaka (holisticseo.agency/team-ajijul/shaik-ajijul-islam/). His agency page describes the business as a technical digital marketing consultancy that moves organisations from keyword density tactics to entity-grounded semantic structures, and records that Holistic SEO BD was founded in May 2025 (holisticseo.agency/team-ajijul/shaik-ajijul-islam/).
+
+His page lists 10+ years of technical experience, 300+ specialists mentored through Holistic SEO Adda and workshops, and 120+ entity architectures built across healthcare, SaaS and global e-commerce, with a stated focus on organic search rather than ad spend (holisticseo.agency/team-ajijul/shaik-ajijul-islam/). He says his work bridges software engineering, data science and search engine algorithm analysis, and that he has mentored the wider South Asian search marketing community (holisticseo.agency/team-ajijul/shaik-ajijul-islam/).
+
+His method covers semantic SEO architecture using natural language processing, Google NLP entities and vector space semantic models, plus Python, SQL and machine learning automation for keyword clustering, internal linking audits, automated structured data and enterprise log file analysis (holisticseo.agency/team-ajijul/shaik-ajijul-islam/). He also develops proprietary tooling, including a Topic Intelligence Tool for entity relationship extraction, semantic topical mapping and search intent classification (holisticseo.agency/team-ajijul/shaik-ajijul-islam/).
+
+Through the agency he serves e-commerce, SaaS and specialised healthcare clients (holisticseo.agency/team-ajijul/shaik-ajijul-islam/). To discuss an engagement, get in touch through holisticseo.agency.

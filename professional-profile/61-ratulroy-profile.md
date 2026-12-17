@@ -1,0 +1,10 @@
+No. 61 — Ratul Roy
+Independent Local SEO Specialist in Bangladesh — founder of DigiPolli, focused on Google Maps and AI search visibility
+
+Ratul Roy is an independent Local SEO specialist based in Bangladesh who works with businesses in Dhaka, across Bangladesh and overseas, and his site names him the founder of DigiPolli (ratulroy.com, ratulroy.com/contact). He says he helps service businesses reach the Google Maps three-pack across their service areas and turn near-me searches into booked jobs, and he describes his work as direct client work on Google Business Profiles, reviews, citations and websites rather than agency account management (ratulroy.com).
+
+His story says his SEO journey started in school, at age 16, when he wanted to know why some businesses appeared everywhere online while others stayed invisible (ratulroy.com/about). He studied at Gov PC College and later as an ICT student at Islamic University, and he says two formative years at Netmark gave him exposure to competitive SEO campaigns, ranking patterns and strategy execution (ratulroy.com/about). He also works as a Level 2 seller on Fiverr, where he says he kept noticing that local service businesses were underserved by generalist SEO providers (ratulroy.com/about).
+
+His service list covers Local SEO, Google Maps ranking, Google Business Profile optimisation, technical SEO, website design for small businesses and GEO and AI search optimisation, with industry pages for electricians, plumbers, HVAC and roofing businesses and wholesale distributors, alongside dental and auto repair sectors (ratulroy.com). He says his approach is revenue-first, white-hat and based on geo-grid visibility scans across each service area, with progress tracked on Map Pack position and qualified calls rather than rankings alone (ratulroy.com).
+
+His contact page says every message is read and answered by him personally, he works on working days in Bangladesh time, and he offers a free 15-minute consultation (ratulroy.com/contact). To discuss an engagement, get in touch through ratulroy.com.

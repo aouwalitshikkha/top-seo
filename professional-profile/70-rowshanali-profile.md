@@ -1,0 +1,10 @@
+No. 70 — Rowshan Ali
+Founder and CEO of Rowshan Digital — AI automation, lead generation and SEO specialist based in Chattogram
+
+Rowshan Ali is the founder and CEO of Rowshan Digital, an independent digital growth, AI automation and verified lead generation agency based in Chattogram, Bangladesh, and his site also describes him as an AI automation expert, lead generation expert, AI SEO expert and website developer (rowshandigital.netlify.app). He says he started his freelance career in 2017 doing manual B2B contact verification and reports 6+ years of hands-on experience (rowshandigital.netlify.app/about).
+
+His site reports 180+ global clients served across the United States, United Kingdom, Canada, Australia, Sweden, Ireland and Bangladesh, with 95%+ verified phone and email accuracy and direct one-on-one founder accountability (rowshandigital.netlify.app/about). His core areas of work are AI automation and workflows using Make, n8n and Zapier with CRM setups and sync for HubSpot, GoHighLevel, Pipedrive and Notion, real estate off-market lead lists and skip tracing with PropStream, hand-checked B2B prospect lists, and Google Maps business extraction with Apify (rowshandigital.netlify.app/about).
+
+His digital marketing offering covers Google Ads, Facebook and Instagram campaigns, local SEO, on-page SEO, Google Business Profile optimisation, YouTube SEO, conversion tracking and landing pages using Google Analytics 4, Google Search Console and Semrush, and his website work covers custom sites built with React and Next.js, including lead forms and calendar booking integrations (rowshandigital.netlify.app). He also lists 24/7 website and app chatbots, and connected business tools through WhatsApp, Slack and Gmail (rowshandigital.netlify.app).
+
+He states the core promises of his agency as 100% checked and genuine contacts, reliable on-time delivery, and client results and trust first (rowshandigital.netlify.app/about). To discuss an engagement, get in touch through rowshandigital.netlify.app.

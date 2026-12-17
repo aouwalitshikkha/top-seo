@@ -1,0 +1,10 @@
+No. 68 — Tahijul Islam Fahim
+SEO, GEO and AI Search Specialist in Sylhet — working one to one with businesses worldwide
+
+Tahijul Islam Fahim is a digital marketing strategist and SEO specialist based in Sylhet, Bangladesh, working with businesses around the world on a one-to-one basis with no account managers in between (tahijulislamfahim.com/about). His site describes him as an SEO, GEO and AI search specialist, and says he helps companies in the USA, UK, Europe, the Middle East, Australia and Bangladesh rank on Google, show up on Google Maps and get recommended by ChatGPT, Gemini and Perplexity (tahijulislamfahim.com).
+
+He says most of his work sits at the intersection of technical SEO that gets a business found and marketing strategy that makes people stay, and that every plan starts with real research into how the audience searches, scrolls and buys wherever they are, rather than playbooks copied from other markets (tahijulislamfahim.com/about). He states his two-part standard clearly, that a website ranking well while nobody remembers the brand is a problem, and that a brand people like but that is invisible on Google is also a problem, and that his job is to fix both at once (tahijulislamfahim.com/about).
+
+His service list covers search engine optimisation, answer engine optimisation, generative engine optimisation, AI search optimisation, local SEO and Google Maps, technical SEO audits, paid media across Google Ads, Meta Ads, YouTube Ads and TikTok Ads, content marketing, web development, landing page design, conversion optimization and analytics and tracking (tahijulislamfahim.com). He says his hours are flexible with overlap for US, UK and EU, Gulf and Australian working hours, and that he works in English and Bangla from Sylhet at GMT+6 (tahijulislamfahim.com).
+
+His site reports that fewer than ten businesses have worked with him so far, with direct access and a typical response time of 24 hours, and he offers a free website audit with a short written report within one business day (tahijulislamfahim.com/about). To discuss an engagement, get in touch through tahijulislamfahim.com.
